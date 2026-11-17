@@ -17,6 +17,8 @@ export async function Footer() {
     { href: "/services", labelKey: "services" },
     { href: "/about", labelKey: "about" },
     { href: "/showroom", labelKey: "showroom" },
+    // Lokale landingspagina — sitebrede interne link geeft hem gewicht in Google.
+    { href: "/building-materials-javea", labelKey: "buildingMaterials" },
     { href: "/contact", labelKey: "contact" },
   ];
 

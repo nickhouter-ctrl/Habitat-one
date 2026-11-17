@@ -1,8 +1,8 @@
 {
   "meta": {
     "siteName": "Habitat One",
-    "title": "Habitat One — Transparent building & materials in Jávea/Xàbia",
-    "description": "Habitat One is an experience center for innovative, high-quality building materials in Jávea/Xàbia. Full transparency on products, suppliers, prices and margins — plus a trusted network of architects, contractors, lawyers and gestors."
+    "title": "Building materials supplier in Jávea/Xàbia — Habitat One",
+    "description": "Building materials supplier and showroom in Jávea/Xàbia, Costa Blanca: flexible stone, SPC floors, wall cladding, Brauer taps and more. Transparent prices. Visit by appointment."
   },
   "nav": {
     "home": "Home",
@@ -22,6 +22,7 @@
     "openMenu": "Open menu",
     "searchPlaceholder": "Search products, collections, spaces…",
     "location": "Location",
+    "buildingMaterials": "Building materials in Jávea",
     "inspiration": "Inspiration",
     "inspEvents": "Events",
     "inspInspireren": "Get inspired",
@@ -60,6 +61,7 @@
     "scroll": "Scroll",
     "badge": "Experience center · Jávea/Xàbia, Costa Blanca",
     "title": "See, Feel & Experience.",
+    "h1": "Building materials in Jávea/Xàbia · Costa Blanca",
     "subtitle": "Habitat One is an experience center for innovative, high-quality building materials. See, feel and compare — with full transparency on products, suppliers, prices and margins, and a trusted network that supports your entire project.",
     "ctaPrimary": "Discover the materials"
   },
@@ -267,6 +269,30 @@
     "featured": "Featured",
     "colour": "Colours",
     "i18n": {
+      "spc-vloer-licht-eiken-visgraat": {"name":"SPC floor Light oak herringbone","description":"SPC floor with a wood look in light oak herringbone. Wear-resistant, waterproof and easy to install — suitable for homes and commercial spaces."},
+      "spc-vloer-gerookt-eiken": {"name":"SPC floor Smoked oak","description":"SPC floor with a wood look in smoked oak. Wear-resistant, waterproof and easy to install — suitable for homes and commercial spaces."},
+      "spc-vloer-honing-eiken": {"name":"SPC floor Honey oak","description":"SPC floor with a wood look in honey oak. Wear-resistant, waterproof and easy to install — suitable for homes and commercial spaces."},
+      "spc-vloer-naturel-eiken": {"name":"SPC floor Natural oak","description":"SPC floor with a wood look in natural oak. Wear-resistant, waterproof and easy to install — suitable for homes and commercial spaces."},
+      "spc-vloer-greige-eiken": {"name":"SPC floor Greige oak","description":"SPC floor with a wood look in greige oak. Wear-resistant, waterproof and easy to install — suitable for homes and commercial spaces."},
+      "spc-vloer-natuur-eiken": {"name":"SPC floor Nature oak","description":"SPC floor with a wood look in nature oak. Wear-resistant, waterproof and easy to install — suitable for homes and commercial spaces."},
+      "spc-vloer-grijs-eiken": {"name":"SPC floor Grey oak","description":"SPC floor with a wood look in grey oak. Wear-resistant, waterproof and easy to install — suitable for homes and commercial spaces."},
+      "spc-vloer-teak-goudbruin": {"name":"SPC floor Golden-brown teak","description":"SPC floor with a wood look in golden-brown teak. Wear-resistant, waterproof and easy to install — suitable for homes and commercial spaces."},
+      "spc-vloer-greige-eiken-visgraat": {"name":"SPC floor Greige oak herringbone","description":"SPC floor with a wood look in greige oak herringbone. Wear-resistant, waterproof and easy to install — suitable for homes and commercial spaces."},
+      "magnetic-track-floodlight": {"description":"Ultra Thin Magnetic Track system — 3000K · DC48V · Sanan LED · CRI>90 · 120°."},
+      "magnetic-track-grille-light": {"description":"Ultra Thin Magnetic Track system — 3000K · DC48V · Sanan LED · CRI>90 · 24°."},
+      "magnetic-track-honeycomb-grille-light": {"description":"Ultra Thin Magnetic Track system — 3000K · DC48V · Sanan LED · CRI>90 · 24°."},
+      "magnetic-track-folding-floodlight": {"description":"Ultra Thin Magnetic Track system — 3000K · DC48V · Sanan LED · CRI>90 · 120°."},
+      "magnetic-track-folding-grille-light": {"description":"Ultra Thin Magnetic Track system — 3000K · DC48V · Sanan LED · CRI>90 · 24°."},
+      "magnetic-track-folding-honeycomb-grille": {"description":"Ultra Thin Magnetic Track system — 3000K · DC48V · Sanan LED · CRI>90 · 24°."},
+      "magnetic-track-spotlight": {"description":"Ultra Thin Magnetic Track system — 3000K · DC48V · Sanan LED · CRI>90 · 24°."},
+      "magnetic-track-double-spotlight": {"description":"Ultra Thin Magnetic Track system — 3000K · DC48V · Sanan LED · CRI>90 · 24° · available in white and black."},
+      "magnetic-track-flexible-light": {"description":"Ultra Thin Magnetic Track system — 3000K · DC48V · Sanan LED · CRI>90 · 360°."},
+      "power-supply-220v-dc48v": {"description":"Ultra Thin Magnetic Track system — input 180-245V · output DC48V · available in white and black."},
+      "ultra-thin-surface-mounted-track": {"description":"Ultra Thin Magnetic Track system."},
+      "track-connector": {"description":"Ultra Thin Magnetic Track system — surface-mounted."},
+      "magnetic-track-pendant-light": {"description":"Ultra Thin Magnetic Track system — 3000K · DC48V · Sanan LED · CRI>90 · 24°."},
+      "wire-cover-box": {"description":"Ultra Thin Magnetic Track system."},
+      "track-feed-box-5a": {"description":"Ultra Thin Magnetic Track system — 5A."},
       "shower-tray-drainage-match-with-the-shower-trays-1765881447305": {
         "name": "Shower tray drain",
         "short": "Shower tray drain, matching the shower trays."
@@ -1190,7 +1216,7 @@
     "errorEmail": "Please enter a valid email address.",
     "infoTitle": "Habitat One",
     "addressLabel": "Showroom & studio",
-    "address": "Camí de la Fontana 3, Locales 2, 3 en 5, 03730 Jávea/Xàbia (Alicante), Spain",
+    "address": "Camí de la Fontana 3, Locales 2, 3 y 5, 03730 Jávea/Xàbia (Alicante), Spain",
     "phoneLabel": "Phone",
     "emailLabel": "Email",
     "hoursLabel": "Opening hours",
@@ -1292,6 +1318,8 @@
     "eyebrow": "Where to find us",
     "title": "Our location in Jávea/Xàbia",
     "intro": "The Habitat One experience center sits in the heart of Jávea/Xàbia, on the Costa Blanca. Drop by to see, touch and compare materials for real — with free parking right outside.",
+    "metaTitle": "Building materials showroom in Jávea/Xàbia — address & visits",
+    "metaDescription": "Building materials showroom at Camí de la Fontana 3, Jávea/Xàbia (Alicante). Free parking, visits by appointment Monday to Saturday.",
     "addressTitle": "Address",
     "hoursTitle": "Visit by appointment",
     "gettingHereTitle": "How to get here",
@@ -2228,6 +2256,7 @@
     "empty": "No products in this combination.",
     "moreInfo": "brand information",
     "brauerTitle": "BRAUER at Habitat One",
+    "brauerMetaTitle": "BRAUER taps & bathroom furniture in Jávea (Xàbia)",
     "brauerLead": "Taps, shower drains, bathroom furniture and glass in six finishes — from chrome and matt black to brushed copper, gold, gunmetal and stainless steel. Pick a series and a colour, and carry it through the whole bathroom.",
     "brauerStoryTitle": "About BRAUER",
     "brauerStory": "BRAUER is a German brand from the Ruhr region, in Dutch hands since 2020 and based in Tiel. The taps are made of solid brass with an extra nickel layer, finished with a high-grade PVD coating that deepens the colour and hardens the surface. Cartridges and aerators come from Kerox, Neoperl and Vernet.",
@@ -2351,5 +2380,98 @@
     "cta": "Discover Flexible Stone",
     "beursloopTitle": "The stand loop",
     "beursloopText": "The film that ran on our stand all day: the range, the applications and the feel of it."
+  },
+  "basinAccessories": {
+    "title": "Complete your basin",
+    "intro": "Optionally add a click-clack waste and siphon. Choose a finish for each accessory.",
+    "waste": "Click-clack waste",
+    "siphon": "Siphon",
+    "none": "Do not add",
+    "selected": "The basin and {count, plural, one {your chosen accessory} other {your # chosen accessories}} will be added to your quote as separate items."
+  },
+  "localSeo": {
+    "metaTitle": "Building materials supplier in Jávea (Xàbia), Costa Blanca",
+    "metaDescription": "Building materials in Jávea/Xàbia: flexible stone, SPC floors, wall panels, doors, fireplaces and Brauer taps. Showroom at Camí de la Fontana 3. Visits by appointment.",
+    "breadcrumb": "Building materials in Jávea",
+    "eyebrow": "Jávea/Xàbia · Marina Alta · Costa Blanca",
+    "h1": "Building materials in Jávea (Xàbia)",
+    "intro": "Habitat One is a building materials and finishes supplier with its own showroom in Jávea/Xàbia. See, touch and compare materials before you decide — with transparent prices and advice for homeowners, builders, renovators and architects across the Costa Blanca.",
+    "ctaVisit": "Book your visit",
+    "ctaDirections": "Directions",
+    "whyTitle": "Why buy your building materials at Habitat One",
+    "why": [
+      {
+        "t": "See and touch before you choose",
+        "d": "Real samples and full panels in our Jávea showroom. No choosing a finish from a photo alone."
+      },
+      {
+        "t": "Transparent prices",
+        "d": "You see where each material comes from, what it costs and how our price is built up. No surprises in the quote."
+      },
+      {
+        "t": "One point of contact for your build",
+        "d": "Materials for floors, walls, bathrooms and outdoors, plus a trusted network of architects, builders, lawyers and gestors."
+      }
+    ],
+    "rangeTitle": "What you'll find",
+    "rangeIntro": "A selection of building materials and finishes from manufacturers we know well, suited to the Mediterranean climate.",
+    "range": {
+      "wall-panels": "Flexible stone: thin sheets of natural stone for façades, interior walls and bathrooms.",
+      "spc-vloeren": "Waterproof, stable SPC floors that install easily over the existing floor.",
+      "acrylpanelen": "Acrylic panels for bathrooms and kitchens: seamless, hygienic and easy to clean.",
+      "backer-boards": "XPS backer boards for tiling, waterproofing and building showers, benches and built-in furniture.",
+      "doors": "Interior doors and door hardware.",
+      "sfeerhaarden": "Fireplaces and stoves for indoors and outdoors.",
+      "verlichting": "Lighting for indoors and outdoors.",
+      "schakelmateriaal": "Designer switches and sockets.",
+      "bloempotten": "Planters for terraces, gardens and patios.",
+      "bathroom": "Brauer taps, showers and bathroom accessories."
+    },
+    "audienceTitle": "For homeowners and professionals",
+    "audience": [
+      {
+        "t": "Homeowners",
+        "d": "Renovating or building in Jávea? Bring your plans or photos and we'll compare options with you — in English, Spanish, Dutch or German."
+      },
+      {
+        "t": "Builders and renovators",
+        "d": "Show materials to your clients in the showroom and request a quote per project."
+      },
+      {
+        "t": "Architects and interior designers",
+        "d": "Technical sheets, samples and a place to present finishes to your clients."
+      }
+    ],
+    "areaTitle": "Area we serve",
+    "areaText": "Our showroom is in Jávea/Xàbia. We work with clients and professionals throughout the Marina Alta and the Costa Blanca, including:",
+    "visitTitle": "Visit our showroom in Jávea",
+    "visitText": "Camí de la Fontana 3, Locales 2, 3 y 5, 03730 Jávea/Xàbia (Alicante). Free parking at the door. Visits by appointment, Monday to Saturday.",
+    "faqTitle": "Frequently asked questions",
+    "faq": [
+      {
+        "q": "Where can I buy building materials in Jávea?",
+        "a": "At Habitat One, Camí de la Fontana 3 in Jávea/Xàbia. In our showroom you can see and compare flexible stone, SPC floors, acrylic panels, XPS boards, doors, fireplaces, lighting and Brauer taps. Visits are by appointment."
+      },
+      {
+        "q": "What kind of building materials do you supply?",
+        "a": "Mainly finishing materials for walls, floors, bathrooms and outdoor spaces: flexible stone, SPC floors, acrylic panels, XPS tile backer boards, doors, fireplaces, lighting, switches, planters and Brauer taps."
+      },
+      {
+        "q": "Do you also work with builders and architects?",
+        "a": "Yes. Builders, renovators, architects and interior designers can visit the showroom with their clients, request samples and technical sheets, and ask for a quote per project."
+      },
+      {
+        "q": "Do I need an appointment to visit the showroom?",
+        "a": "Yes, visits are always by appointment, Monday to Saturday, so we can give your project our full attention. Book online or give us a call."
+      },
+      {
+        "q": "Do you serve areas outside Jávea?",
+        "a": "Yes. We work throughout the Marina Alta and the Costa Blanca, including Dénia, Benitachell, Moraira, Teulada, Benissa, Calpe, Pedreguer and Gata de Gorgos."
+      },
+      {
+        "q": "How does your pricing work?",
+        "a": "Fully transparent: we show you where each material comes from, what it costs and how our price is built up. Ask for a no-obligation quote for your project."
+      }
+    ]
   }
 }

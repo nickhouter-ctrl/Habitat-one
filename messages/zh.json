@@ -1,8 +1,8 @@
 {
   "meta": {
     "siteName": "Habitat One",
-    "title": "Habitat One — Jávea/Xàbia 的透明建筑与建材平台",
-    "description": "Habitat One 是位于 Jávea/Xàbia 的创新优质建材体验中心。产品、供应商、价格与利润全程透明，更有由建筑师、承包商、律师与行政代办（gestor）组成的可信赖网络。"
+    "title": "Jávea/Xàbia 建筑材料供应商 — Habitat One",
+    "description": "位于 Costa Blanca 的 Jávea/Xàbia 建材供应商与展厅：柔性石材、SPC 地板、墙面饰材、Brauer 龙头等。价格透明，预约参观。"
   },
   "nav": {
     "home": "首页",
@@ -22,6 +22,7 @@
     "openMenu": "打开菜单",
     "searchPlaceholder": "搜索产品、系列、空间…",
     "location": "位置",
+    "buildingMaterials": "Jávea 建筑材料",
     "inspiration": "灵感",
     "inspEvents": "活动",
     "inspInspireren": "寻找灵感",
@@ -60,6 +61,7 @@
     "scroll": "滚动",
     "badge": "体验中心 · Jávea/Xàbia, Costa Blanca",
     "title": "See, Feel & Experience.",
+    "h1": "Jávea/Xàbia 建筑材料 · Costa Blanca",
     "subtitle": "Habitat One 是一家汇集创新优质建材的体验中心。在这里亲眼看、亲手摸、细细比较——产品、供应商、价格与利润全程透明，更有值得信赖的专业网络支持您项目的每个阶段。",
     "ctaPrimary": "探索材料"
   },
@@ -267,6 +269,39 @@
     "featured": "精选",
     "colour": "颜色",
     "i18n": {
+      "water-vapour-fireplace-700": {"name":"水蒸气壁炉 700 mm — 哑光黑","short":"水蒸气壁炉 · 宽 70 cm","description":"水蒸气壁炉，逼真的 3D 火焰（水雾 + LED），128 种火焰颜色，支持 App 控制。无烟、无热——纯粹氛围。哑光黑饰面。230V。"},
+      "water-vapour-fireplace-800": {"name":"水蒸气壁炉 800 mm — 哑光黑","short":"水蒸气壁炉 · 宽 80 cm","description":"水蒸气壁炉，逼真的 3D 火焰（水雾 + LED），128 种火焰颜色，支持 App 控制。无烟、无热——纯粹氛围。哑光黑饰面。230V。"},
+      "water-vapour-fireplace-1000": {"name":"水蒸气壁炉 1000 mm — 哑光黑","short":"水蒸气壁炉 · 宽 100 cm","description":"水蒸气壁炉，逼真的 3D 火焰（水雾 + LED），128 种火焰颜色，支持 App 控制。无烟、无热——纯粹氛围。哑光黑饰面。230V。"},
+      "water-vapour-fireplace-1200": {"name":"水蒸气壁炉 1200 mm — 哑光黑","short":"水蒸气壁炉 · 宽 120 cm","description":"水蒸气壁炉，逼真的 3D 火焰（水雾 + LED），128 种火焰颜色，支持 App 控制。无烟、无热——纯粹氛围。哑光黑饰面。230V。"},
+      "water-vapour-fireplace-1500": {"name":"水蒸气壁炉 1500 mm — 哑光黑","short":"水蒸气壁炉 · 宽 150 cm","description":"水蒸气壁炉，逼真的 3D 火焰（水雾 + LED），128 种火焰颜色，支持 App 控制。无烟、无热——纯粹氛围。哑光黑饰面。230V。"},
+      "water-vapour-fireplace-1800": {"name":"水蒸气壁炉 1800 mm — 哑光黑","short":"水蒸气壁炉 · 宽 180 cm","description":"水蒸气壁炉，逼真的 3D 火焰（水雾 + LED），128 种火焰颜色，支持 App 控制。无烟、无热——纯粹氛围。哑光黑饰面。230V。"},
+      "water-vapour-fireplace-2000": {"name":"水蒸气壁炉 2000 mm — 哑光黑","short":"水蒸气壁炉 · 宽 200 cm","description":"水蒸气壁炉，逼真的 3D 火焰（水雾 + LED），128 种火焰颜色，支持 App 控制。无烟、无热——纯粹氛围。哑光黑饰面。230V。"},
+      "water-vapour-fireplace-2500": {"name":"水蒸气壁炉 2500 mm — 哑光黑","short":"水蒸气壁炉 · 宽 250 cm","description":"水蒸气壁炉，逼真的 3D 火焰（水雾 + LED），128 种火焰颜色，支持 App 控制。无烟、无热——纯粹氛围。哑光黑饰面。230V。"},
+      "water-vapour-fireplace-3000": {"name":"水蒸气壁炉 3000 mm — 哑光黑","short":"水蒸气壁炉 · 宽 300 cm","description":"水蒸气壁炉，逼真的 3D 火焰（水雾 + LED），128 种火焰颜色，支持 App 控制。无烟、无热——纯粹氛围。哑光黑饰面。230V。"},
+      "spc-vloer-licht-eiken-visgraat": {"name":"SPC 地板 浅橡木人字纹","description":"木纹效果 SPC 地板（浅橡木人字纹）。耐磨、防水、安装简便，适用于住宅和商业空间。"},
+      "spc-vloer-gerookt-eiken": {"name":"SPC 地板 烟熏橡木","description":"木纹效果 SPC 地板（烟熏橡木）。耐磨、防水、安装简便，适用于住宅和商业空间。"},
+      "spc-vloer-honing-eiken": {"name":"SPC 地板 蜂蜜橡木","description":"木纹效果 SPC 地板（蜂蜜橡木）。耐磨、防水、安装简便，适用于住宅和商业空间。"},
+      "spc-vloer-naturel-eiken": {"name":"SPC 地板 原色橡木","description":"木纹效果 SPC 地板（原色橡木）。耐磨、防水、安装简便，适用于住宅和商业空间。"},
+      "spc-vloer-greige-eiken": {"name":"SPC 地板 灰米色橡木","description":"木纹效果 SPC 地板（灰米色橡木）。耐磨、防水、安装简便，适用于住宅和商业空间。"},
+      "spc-vloer-natuur-eiken": {"name":"SPC 地板 自然橡木","description":"木纹效果 SPC 地板（自然橡木）。耐磨、防水、安装简便，适用于住宅和商业空间。"},
+      "spc-vloer-grijs-eiken": {"name":"SPC 地板 灰橡木","description":"木纹效果 SPC 地板（灰橡木）。耐磨、防水、安装简便，适用于住宅和商业空间。"},
+      "spc-vloer-teak-goudbruin": {"name":"SPC 地板 金棕柚木","description":"木纹效果 SPC 地板（金棕柚木）。耐磨、防水、安装简便，适用于住宅和商业空间。"},
+      "spc-vloer-greige-eiken-visgraat": {"name":"SPC 地板 灰米色橡木人字纹","description":"木纹效果 SPC 地板（灰米色橡木人字纹）。耐磨、防水、安装简便，适用于住宅和商业空间。"},
+      "magnetic-track-floodlight": {"description":"Ultra Thin 磁吸轨道系统 — 3000K · DC48V · Sanan LED · CRI>90 · 120°.","name":"磁吸轨道泛光灯"},
+      "magnetic-track-grille-light": {"description":"Ultra Thin 磁吸轨道系统 — 3000K · DC48V · Sanan LED · CRI>90 · 24°.","name":"磁吸轨道格栅灯"},
+      "magnetic-track-honeycomb-grille-light": {"description":"Ultra Thin 磁吸轨道系统 — 3000K · DC48V · Sanan LED · CRI>90 · 24°.","name":"磁吸轨道蜂窝格栅灯"},
+      "magnetic-track-folding-floodlight": {"description":"Ultra Thin 磁吸轨道系统 — 3000K · DC48V · Sanan LED · CRI>90 · 120°.","name":"磁吸轨道折叠泛光灯"},
+      "magnetic-track-folding-grille-light": {"description":"Ultra Thin 磁吸轨道系统 — 3000K · DC48V · Sanan LED · CRI>90 · 24°.","name":"磁吸轨道折叠格栅灯"},
+      "magnetic-track-folding-honeycomb-grille": {"description":"Ultra Thin 磁吸轨道系统 — 3000K · DC48V · Sanan LED · CRI>90 · 24°.","name":"磁吸轨道折叠蜂窝格栅灯"},
+      "magnetic-track-spotlight": {"description":"Ultra Thin 磁吸轨道系统 — 3000K · DC48V · Sanan LED · CRI>90 · 24°.","name":"磁吸轨道射灯"},
+      "magnetic-track-double-spotlight": {"description":"Ultra Thin 磁吸轨道系统 — 3000K · DC48V · Sanan LED · CRI>90 · 24° · 提供白色和黑色.","name":"磁吸轨道双头射灯"},
+      "magnetic-track-flexible-light": {"description":"Ultra Thin 磁吸轨道系统 — 3000K · DC48V · Sanan LED · CRI>90 · 360°.","name":"磁吸轨道柔性灯带"},
+      "power-supply-220v-dc48v": {"description":"Ultra Thin 磁吸轨道系统 — 输入 180-245V · 输出 DC48V · 提供白色和黑色.","name":"电源 220V → DC48V"},
+      "ultra-thin-surface-mounted-track": {"description":"Ultra Thin 磁吸轨道系统.","name":"超薄明装轨道"},
+      "track-connector": {"description":"Ultra Thin 磁吸轨道系统 — 明装.","name":"轨道连接件"},
+      "magnetic-track-pendant-light": {"description":"Ultra Thin 磁吸轨道系统 — 3000K · DC48V · Sanan LED · CRI>90 · 24°.","name":"磁吸轨道吊灯"},
+      "wire-cover-box": {"description":"Ultra Thin 磁吸轨道系统.","name":"线盒盖"},
+      "track-feed-box-5a": {"description":"Ultra Thin 磁吸轨道系统 — 5A.","name":"轨道供电盒 5A"},
       "shower-tray-drainage-match-with-the-shower-trays-1765881447305": {
         "name": "淋浴底盘下水器",
         "short": "淋浴底盘下水器，与淋浴底盘配套。"
@@ -1190,7 +1225,7 @@
     "errorEmail": "请输入有效的电子邮箱地址。",
     "infoTitle": "Habitat One",
     "addressLabel": "展厅与工作室",
-    "address": "Camí de la Fontana 3, Locales 2, 3 en 5, 03730 Jávea/Xàbia (Alicante), 西班牙",
+    "address": "Camí de la Fontana 3, Locales 2, 3 y 5, 03730 Jávea/Xàbia (Alicante), 西班牙",
     "phoneLabel": "电话",
     "emailLabel": "邮箱",
     "hoursLabel": "开放时间",
@@ -1292,6 +1327,8 @@
     "eyebrow": "如何找到我们",
     "title": "我们在 Jávea/Xàbia 的位置",
     "intro": "Habitat One 体验中心坐落于 Costa Blanca 的 Jávea/Xàbia 市中心。欢迎前来亲眼观看、亲手触摸并比较材料——门外即有免费停车。",
+    "metaTitle": "Jávea/Xàbia 建材展厅 — 地址与参观",
+    "metaDescription": "建材展厅位于 Jávea/Xàbia（阿利坎特）Camí de la Fontana 3。免费停车，周一至周六预约参观。",
     "addressTitle": "地址",
     "hoursTitle": "参观需预约",
     "gettingHereTitle": "如何到达",
@@ -2228,6 +2265,7 @@
     "empty": "该组合下暂无产品。",
     "moreInfo": "品牌信息",
     "brauerTitle": "Habitat One 的 BRAUER",
+    "brauerMetaTitle": "Jávea (Xàbia) 的 BRAUER 龙头与浴室家具",
     "brauerLead": "龙头、淋浴地漏、浴室家具与玻璃，共六种表面处理：铬、哑光黑，以及拉丝铜、金、枪色与不锈钢。选定系列与颜色，贯穿整间浴室。",
     "brauerStoryTitle": "关于 BRAUER",
     "brauerStory": "BRAUER 源自德国鲁尔区，2020 年起由荷兰公司持有，总部位于蒂尔。龙头采用实心黄铜，加镀镍层，并以高品质 PVD 涂层收尾，使颜色更深、表面更耐用。阀芯与起泡器来自 Kerox、Neoperl 与 Vernet。",
@@ -2351,5 +2389,98 @@
     "cta": "了解 Flexible Stone",
     "beursloopTitle": "展位循环影片",
     "beursloopText": "在展位全天循环播放的影片：产品系列、应用场景与整体氛围。"
+  },
+  "basinAccessories": {
+    "title": "完善您的台上盆配置",
+    "intro": "可选配弹跳下水器和存水弯，并分别选择所需颜色。",
+    "waste": "弹跳下水器",
+    "siphon": "存水弯",
+    "none": "不添加",
+    "selected": "台上盆和所选的 {count} 件配件将作为独立商品加入报价。"
+  },
+  "localSeo": {
+    "metaTitle": "Jávea (Xàbia) 建筑材料供应商 · Costa Blanca",
+    "metaDescription": "Jávea/Xàbia 建筑材料：柔性石材、SPC 地板、墙面板、门、壁炉与 Brauer 龙头。展厅位于 Camí de la Fontana 3，预约参观。",
+    "breadcrumb": "Jávea 建筑材料",
+    "eyebrow": "Jávea/Xàbia · Marina Alta · Costa Blanca",
+    "h1": "Jávea (Xàbia) 建筑材料",
+    "intro": "Habitat One 是一家在 Jávea/Xàbia 拥有自有展厅的建筑与装饰材料供应商。在做决定之前，您可以亲眼看、亲手摸、仔细比较——价格透明，并为整个 Costa Blanca 的业主、建筑商、装修公司和建筑师提供建议。",
+    "ctaVisit": "预约参观",
+    "ctaDirections": "路线",
+    "whyTitle": "为什么在 Habitat One 购买建材",
+    "why": [
+      {
+        "t": "先看先摸，再做选择",
+        "d": "我们在 Jávea 的展厅陈列真实样品和整块板材，不必只凭照片选择饰面。"
+      },
+      {
+        "t": "价格透明",
+        "d": "您能看到每种材料的来源、成本以及我们的价格构成。报价中没有意外。"
+      },
+      {
+        "t": "一个窗口，服务整个项目",
+        "d": "地面、墙面、浴室和户外材料，加上值得信赖的建筑师、建筑商、律师和行政代办（gestor）网络。"
+      }
+    ],
+    "rangeTitle": "您能找到的材料",
+    "rangeIntro": "精选我们熟悉的制造商的建筑与装饰材料，适合地中海气候。",
+    "range": {
+      "wall-panels": "柔性石材：用于外立面、室内墙面和浴室的超薄天然石材。",
+      "spc-vloeren": "防水、稳定的 SPC 地板，可直接铺设在原有地面上。",
+      "acrylpanelen": "用于浴室和厨房的亚克力板：无缝、卫生、易清洁。",
+      "backer-boards": "XPS 基板，用于贴砖、防水以及砌筑淋浴间、长凳和家具。",
+      "doors": "室内门及门五金。",
+      "sfeerhaarden": "室内外壁炉与火炉。",
+      "verlichting": "室内外照明。",
+      "schakelmateriaal": "设计款开关与插座。",
+      "bloempotten": "适用于露台、花园和庭院的花盆。",
+      "bathroom": "Brauer 龙头、淋浴与浴室配件。"
+    },
+    "audienceTitle": "面向业主与专业人士",
+    "audience": [
+      {
+        "t": "业主",
+        "d": "在 Jávea 建房或装修？带上图纸或照片，我们与您一起比较方案——可使用英语、西班牙语、荷兰语或德语。"
+      },
+      {
+        "t": "建筑商与装修公司",
+        "d": "在展厅向客户展示材料，并按项目申请报价。"
+      },
+      {
+        "t": "建筑师与室内设计师",
+        "d": "技术资料、样品，以及向客户展示饰面的场所。"
+      }
+    ],
+    "areaTitle": "服务区域",
+    "areaText": "我们的展厅位于 Jávea/Xàbia，服务整个 Marina Alta 和 Costa Blanca 的客户与专业人士，包括：",
+    "visitTitle": "参观我们在 Jávea 的展厅",
+    "visitText": "Camí de la Fontana 3, Locales 2, 3 y 5, 03730 Jávea/Xàbia（阿利坎特）。门口免费停车。周一至周六预约参观。",
+    "faqTitle": "常见问题",
+    "faq": [
+      {
+        "q": "在 Jávea 哪里可以买到建筑材料？",
+        "a": "在 Habitat One，地址为 Jávea/Xàbia 的 Camí de la Fontana 3。在展厅中您可以查看并比较柔性石材、SPC 地板、亚克力板、XPS 板、门、壁炉、照明和 Brauer 龙头。需预约参观。"
+      },
+      {
+        "q": "你们提供哪些建筑材料？",
+        "a": "主要是墙面、地面、浴室和户外的装饰材料：柔性石材、SPC 地板、亚克力板、XPS 贴砖基板、门、壁炉、照明、开关、花盆和 Brauer 龙头。"
+      },
+      {
+        "q": "你们也与建筑商和建筑师合作吗？",
+        "a": "是的。建筑商、装修公司、建筑师和室内设计师可以带客户参观展厅、索取样品和技术资料，并按项目申请报价。"
+      },
+      {
+        "q": "参观展厅需要预约吗？",
+        "a": "需要。参观始终需预约，周一至周六开放，以便我们全心投入您的项目。可在线预约或致电。"
+      },
+      {
+        "q": "你们在 Jávea 以外提供服务吗？",
+        "a": "是的。我们服务整个 Marina Alta 和 Costa Blanca，包括 Dénia、Benitachell、Moraira、Teulada、Benissa、Calpe、Pedreguer 和 Gata de Gorgos。"
+      },
+      {
+        "q": "你们的价格如何计算？",
+        "a": "完全透明：我们会展示每种材料的来源、成本以及价格构成。欢迎为您的项目申请免费报价。"
+      }
+    ]
   }
 }

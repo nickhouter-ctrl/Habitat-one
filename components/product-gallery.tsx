@@ -6,6 +6,8 @@ import { AnimatePresence, motion } from "motion/react";
 import { ImageOff } from "lucide-react";
 import type { ProductVariant } from "@/lib/data/catalog";
 import { cn } from "@/lib/utils";
+import { useLocale } from "next-intl";
+import { term } from "@/lib/data/catalog-i18n";
 
 export function ProductGallery({
   variants,
@@ -30,6 +32,7 @@ export function ProductGallery({
   const swatches = useMemo(() => withImages.filter((v) => v.colorHex || v.name), [withImages]);
   const showSwatches = swatches.length > 1;
 
+  const locale = useLocale();
   const [internalIdx, setInternalIdx] = useState(0);
   const variantIdx = activeIndex ?? internalIdx;
   const setVariantIdx = (i: number) => {
@@ -97,7 +100,7 @@ export function ProductGallery({
       {showSwatches && (
         <div className="mt-5">
           <p className="text-[0.7rem] font-semibold uppercase tracking-[0.18em] text-cream/50">
-            {colourLabel} · {activeVariant?.name ?? `${variantIdx + 1}`}
+            {colourLabel} · {activeVariant?.name ? term(activeVariant.name, locale) : `${variantIdx + 1}`}
           </p>
           <div className="mt-2.5 flex flex-wrap gap-2.5">
             {withImages.map((v, i) => {
@@ -106,8 +109,8 @@ export function ProductGallery({
                 <button
                   key={v.id}
                   onClick={() => pickVariant(i)}
-                  title={v.name ?? undefined}
-                  aria-label={v.name ?? `Colour ${i + 1}`}
+                  title={v.name ? term(v.name, locale) : undefined}
+                  aria-label={v.name ? term(v.name, locale) : `Colour ${i + 1}`}
                   className={cn(
                     "relative h-9 w-9 overflow-hidden rounded-full border transition-transform",
                     isActive ? "scale-110 border-cream ring-2 ring-terracotta-400 ring-offset-2 ring-offset-sea-900" : "border-cream/30 hover:scale-105",

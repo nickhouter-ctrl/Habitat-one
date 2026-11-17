@@ -101374,5 +101374,492 @@ export const productCombinations: Record<number, ProductCombination[]> = {
       "availability": "order_only",
       "availableFrom": "2027-02-01"
     }
+  ],
+  "-207776": [
+    {
+      "sku": "BRA-WK-ML42ROAN",
+      "options": {
+        "kleur": "Antraciet",
+        "maat": "42 cm",
+        "vorm": "Rond",
+        "uitvoering": "Standaard"
+      },
+      "image": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-ML42ROAN.jpg",
+      "images": [
+        "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-ML42ROAN_1.jpg",
+        "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-ML42ROAN_2.jpg"
+      ],
+      "drawing": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-ML42ROAN_T.pdf"
+    },
+    {
+      "sku": "BRA-WK-ML42ROHAN",
+      "options": {
+        "kleur": "Antraciet",
+        "maat": "42 cm",
+        "vorm": "Rond",
+        "uitvoering": "Hamerslag"
+      },
+      "image": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-ML42ROHAN.jpg",
+      "images": [
+        "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-ML42ROHAN_1.jpg",
+        "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-ML42ROHAN_2.jpg"
+      ],
+      "drawing": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-ML42ROHAN_T.pdf"
+    }
+  ],
+  "-208773": [
+    {
+      "sku": "BRA-WK-WI41RAHW",
+      "options": {
+        "kleur": "Hoogglans Wit",
+        "maat": "41 cm",
+        "vorm": "Rechthoekig"
+      },
+      "image": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-WI41RAHW.jpg",
+      "images": [
+        "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-WI41RAHW_1.jpg",
+        "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-WI41RAHW_2.jpg"
+      ],
+      "drawing": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-WI41RAHW_T.pdf"
+    },
+    {
+      "sku": "BRA-WK-WI49RAHW",
+      "options": {
+        "kleur": "Hoogglans Wit",
+        "maat": "49 cm",
+        "vorm": "Rechthoekig"
+      },
+      "image": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-WI49RAHW.jpg",
+      "images": [
+        "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-WI49RAHW_1.jpg",
+        "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-WI49RAHW_2.jpg"
+      ],
+      "drawing": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-WI49RAHW_T.pdf"
+    }
+  ],
+  "-206776": [
+    {
+      "sku": "BRA-WK-CL45ROHW",
+      "options": {
+        "kleur": "Hoogglans Wit",
+        "maat": "45 cm",
+        "vorm": "Rond"
+      },
+      "image": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-CL45ROHW.jpg",
+      "images": [
+        "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-CL45ROHW_1.jpg",
+        "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-CL45ROHW_2.jpg"
+      ],
+      "drawing": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-CL45ROHW_T.pdf"
+    },
+    {
+      "sku": "BRA-WK-CL63POHW",
+      "options": {
+        "kleur": "Hoogglans Wit",
+        "maat": "63 cm",
+        "vorm": "Organisch"
+      },
+      "image": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-CL63POHW.jpg",
+      "images": [
+        "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-CL63POHW_1.jpg",
+        "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-CL63POHW_2.jpg"
+      ],
+      "drawing": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-CL63POHW_T.pdf"
+    }
+  ],
+  "-208688": [
+    {
+      "sku": "BRA-WK-VX40ROMW",
+      "options": {
+        "kleur": "Mat Wit",
+        "maat": "40 cm",
+        "vorm": "Rond"
+      },
+      "image": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-VX40ROMW.jpg",
+      "images": [
+        "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-VX40ROMW_1.jpg",
+        "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-VX40ROMW_2.jpg"
+      ],
+      "drawing": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-VX40ROMW_T.pdf"
+    },
+    {
+      "sku": "BRA-WK-VX58RAMW",
+      "options": {
+        "kleur": "Mat Wit",
+        "maat": "58 cm",
+        "vorm": "Rechthoekig"
+      },
+      "image": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-VX58RAMW.jpg",
+      "images": [
+        "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-VX58RAMW_1.jpg",
+        "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-VX58RAMW_2.jpg"
+      ],
+      "drawing": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-VX58RAMW_T.pdf"
+    },
+    {
+      "sku": "BRA-WK-VX58OVMW",
+      "options": {
+        "kleur": "Mat Wit",
+        "maat": "58 cm",
+        "vorm": "Ovaal"
+      },
+      "image": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-VX58OVMW.jpg",
+      "images": [
+        "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-VX58OVMW_1.jpg",
+        "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-VX58OVMW_2.jpg"
+      ],
+      "drawing": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-VX58OVMW_T.pdf"
+    },
+    {
+      "sku": "BRA-WK-VX37RAMW",
+      "options": {
+        "kleur": "Mat Wit",
+        "maat": "37 cm",
+        "vorm": "Rechthoekig"
+      },
+      "image": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-VX37RAMW.jpg",
+      "images": [
+        "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-VX37RAMW_1.jpg",
+        "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-VX37RAMW_2.jpg"
+      ],
+      "drawing": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-VX37RAMW_T.pdf"
+    }
+  ],
+  "-206679": [
+    {
+      "sku": "BRA-WK-BO28ROHW",
+      "options": {
+        "kleur": "Hoogglans Wit",
+        "maat": "28 cm",
+        "vorm": "Rond"
+      },
+      "image": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-BO28ROHW.jpg",
+      "images": [
+        "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-BO28ROHW_1.jpg"
+      ],
+      "drawing": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-BO28ROHW_T.pdf"
+    },
+    {
+      "sku": "BRA-WK-BO40ROHW",
+      "options": {
+        "kleur": "Hoogglans Wit",
+        "maat": "40 cm",
+        "vorm": "Rond"
+      },
+      "image": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-BO40ROHW.jpg",
+      "images": [
+        "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-BO40ROHW_1.jpg",
+        "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-BO40ROHW_2.jpg"
+      ],
+      "drawing": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-BO40ROHW_T.pdf"
+    },
+    {
+      "sku": "BRA-WK-BO40ROMW",
+      "options": {
+        "kleur": "Mat Wit",
+        "maat": "40 cm",
+        "vorm": "Rond"
+      },
+      "image": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-BO40ROMW.jpg",
+      "images": [
+        "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-BO40ROMW_1.jpg",
+        "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-BO40ROMW_2.jpg"
+      ],
+      "drawing": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-BO40ROMW_T.pdf"
+    },
+    {
+      "sku": "BRA-WK-BO40ROMPR",
+      "options": {
+        "kleur": "Pastel roze",
+        "maat": "40 cm",
+        "vorm": "Rond"
+      },
+      "image": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-BO40ROMPR.jpg",
+      "images": [
+        "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-BO40ROMPR_1.jpg",
+        "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-BO40ROMPR_2.jpg"
+      ],
+      "drawing": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-BO40ROMPR_T.pdf"
+    },
+    {
+      "sku": "BRA-WK-BO40ROMPG",
+      "options": {
+        "kleur": "Pastel groen",
+        "maat": "40 cm",
+        "vorm": "Rond"
+      },
+      "image": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-BO40ROMPG.jpg",
+      "images": [
+        "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-BO40ROMPG_1.jpg",
+        "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-BO40ROMPG_2.jpg"
+      ],
+      "drawing": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-BO40ROMPG_T.pdf"
+    },
+    {
+      "sku": "BRA-WK-BO40ROMPB",
+      "options": {
+        "kleur": "Pastel blauw",
+        "maat": "40 cm",
+        "vorm": "Rond"
+      },
+      "image": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-BO40ROMPB.jpg",
+      "images": [
+        "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-BO40ROMPB_1.jpg",
+        "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-BO40ROMPB_2.jpg"
+      ],
+      "drawing": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-BO40ROMPB_T.pdf"
+    },
+    {
+      "sku": "BRA-WK-BO40ROMZ",
+      "options": {
+        "kleur": "Mat zwart",
+        "maat": "40 cm",
+        "vorm": "Rond"
+      },
+      "image": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-BO40ROMZ.jpg",
+      "images": [
+        "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-BO40ROMZ_1.jpg",
+        "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-BO40ROMZ_2.jpg"
+      ],
+      "drawing": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-BO40ROMZ_T.pdf"
+    }
+  ],
+  "-207367": [
+    {
+      "sku": "BRA-WK-IC48RAHW",
+      "options": {
+        "kleur": "Hoogglans Wit",
+        "maat": "48 cm",
+        "vorm": "Rechthoekig"
+      },
+      "image": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-IC48RAHW.jpg",
+      "images": [
+        "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-IC48RAHW_1.jpg",
+        "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-IC48RAHW_2.jpg"
+      ],
+      "drawing": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-IC48RAHW_T.pdf"
+    }
+  ],
+  "-207671": [
+    {
+      "sku": "BRA-WK-LG60RAHW",
+      "options": {
+        "kleur": "Hoogglans Wit",
+        "maat": "60 cm",
+        "vorm": "Rechthoekig"
+      },
+      "image": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-LG60RAHW.jpg",
+      "images": [
+        "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-LG60RAHW_1.jpg",
+        "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-LG60RAHW_2.jpg"
+      ],
+      "drawing": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-LG60RAHW_T.pdf"
+    }
+  ],
+  "-208375": [
+    {
+      "sku": "BRA-WK-SK43ROHW",
+      "options": {
+        "kleur": "Hoogglans Wit",
+        "maat": "43 cm",
+        "vorm": "Rond"
+      },
+      "image": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-SK43ROHW.jpg",
+      "images": [
+        "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-SK43ROHW_1.jpg",
+        "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-SK43ROHW_2.jpg"
+      ],
+      "drawing": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-SK43ROHW_T.pdf"
+    }
+  ],
+  "-207074": [
+    {
+      "sku": "BRA-WK-FJ42ROHW",
+      "options": {
+        "kleur": "Hoogglans Wit",
+        "maat": "42 cm",
+        "vorm": "Rond"
+      },
+      "image": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-FJ42ROHW.jpg",
+      "images": [
+        "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-FJ42ROHW_1.jpg",
+        "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-FJ42ROHW_2.jpg"
+      ],
+      "drawing": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-FJ42ROHW_T.pdf"
+    }
+  ],
+  "-208069": [
+    {
+      "sku": "BRA-WK-PE41HW",
+      "options": {
+        "kleur": "Hoogglans Wit",
+        "maat": "41 cm"
+      },
+      "image": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-PE41HW.jpg",
+      "images": [
+        "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-PE41HW_1.jpg",
+        "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-PE41HW_2.jpg"
+      ],
+      "drawing": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-PE41HW_T.pdf"
+    }
+  ],
+  "-206887": [
+    {
+      "sku": "BRA-WK-DW71HW",
+      "options": {
+        "kleur": "Hoogglans Wit",
+        "maat": "71 cm"
+      },
+      "image": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-DW71HW.jpg",
+      "images": [
+        "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-DW71HW_1.jpg",
+        "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-DW71HW_2.jpg"
+      ],
+      "drawing": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-DW71HW_T.pdf"
+    }
+  ],
+  "-206767": [
+    {
+      "sku": "BRA-WK-CC36ROHW",
+      "options": {
+        "kleur": "Hoogglans Wit",
+        "maat": "36 cm",
+        "vorm": "Rond"
+      },
+      "image": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-CC36ROHW.jpg",
+      "images": [
+        "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-CC36ROHW_1.jpg",
+        "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-CC36ROHW_2.jpg"
+      ],
+      "drawing": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-CC36ROHW_T.pdf"
+    },
+    {
+      "sku": "BRA-WK-CC36ROMW",
+      "options": {
+        "kleur": "Mat Wit",
+        "maat": "36 cm",
+        "vorm": "Rond"
+      },
+      "image": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-CC36ROMW.jpg",
+      "images": [
+        "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-CC36ROMW_1.jpg",
+        "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-CC36ROMW_2.jpg"
+      ],
+      "drawing": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-CC36ROMW_T.pdf"
+    },
+    {
+      "sku": "BRA-WK-CC36ROMG",
+      "options": {
+        "kleur": "Mat Grijs",
+        "maat": "36 cm",
+        "vorm": "Rond"
+      },
+      "image": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-CC36ROMG.jpg",
+      "images": [
+        "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-CC36ROMG_1.jpg",
+        "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-CC36ROMG_2.jpg"
+      ],
+      "drawing": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-CC36ROMG_T.pdf"
+    },
+    {
+      "sku": "BRA-WK-CC36ROMZ",
+      "options": {
+        "kleur": "Mat zwart",
+        "maat": "36 cm",
+        "vorm": "Rond"
+      },
+      "image": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-CC36ROMZ.jpg",
+      "images": [
+        "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-CC36ROMZ_1.jpg",
+        "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-CC36ROMZ_2.jpg"
+      ],
+      "drawing": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-CC36ROMZ_T.pdf"
+    },
+    {
+      "sku": "BRA-WK-CC36ROHWGO",
+      "options": {
+        "kleur": "Hoogglans Wit / Geborsteld goud",
+        "maat": "36 cm",
+        "vorm": "Rond"
+      },
+      "image": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-CC36ROHWGO.jpg",
+      "images": [
+        "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-CC36ROHWGO_1.jpg",
+        "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-CC36ROHWGO_2.jpg"
+      ],
+      "drawing": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-CC36ROHWGO_T.pdf"
+    },
+    {
+      "sku": "BRA-WK-CC36ROHWZI",
+      "options": {
+        "kleur": "Hoogglans Wit / Zilver",
+        "maat": "36 cm",
+        "vorm": "Rond"
+      },
+      "image": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-CC36ROHWZI.jpg",
+      "images": [
+        "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-CC36ROHWZI_1.jpg",
+        "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-CC36ROHWZI_2.jpg"
+      ],
+      "drawing": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-CC36ROHWZI_T.pdf"
+    },
+    {
+      "sku": "BRA-WK-CC36ROMZGO",
+      "options": {
+        "kleur": "Mat zwart / Geborsteld goud",
+        "maat": "36 cm",
+        "vorm": "Rond"
+      },
+      "image": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-CC36ROMZGO.jpg",
+      "images": [
+        "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-CC36ROMZGO_1.jpg",
+        "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-CC36ROMZGO_2.jpg"
+      ],
+      "drawing": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-CC36ROMZGO_T.pdf"
+    },
+    {
+      "sku": "BRA-WK-CC36ROMZZI",
+      "options": {
+        "kleur": "Mat zwart / Silver",
+        "maat": "36 cm",
+        "vorm": "Rond"
+      },
+      "image": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-CC36ROMZZI.jpg",
+      "images": [
+        "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-CC36ROMZZI_1.jpg",
+        "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-CC36ROMZZI_2.jpg"
+      ],
+      "drawing": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-CC36ROMZZI_T.pdf"
+    }
+  ],
+  "-206869": [
+    {
+      "sku": "BRA-WK-DE39RAHW",
+      "options": {
+        "kleur": "Hoogglans Wit",
+        "maat": "39 cm",
+        "vorm": "Rechthoekig"
+      },
+      "image": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-DE39RAHW.jpg",
+      "images": [
+        "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-DE39RAHW_1.jpg",
+        "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-DE39RAHW_2.jpg"
+      ],
+      "drawing": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-DE39RAHW_T.pdf"
+    },
+    {
+      "sku": "BRA-WK-DE50RAHW",
+      "options": {
+        "kleur": "Hoogglans Wit",
+        "maat": "50 cm",
+        "vorm": "Rechthoekig"
+      },
+      "image": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-DE50RAHW.jpg",
+      "images": [
+        "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-DE50RAHW_1.jpg",
+        "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-DE50RAHW_2.jpg"
+      ],
+      "drawing": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-DE50RAHW_T.pdf"
+    }
   ]
 };

@@ -19,7 +19,7 @@ export const site = {
   phone: phones[0].display,
   phoneHref: phones[0].href,
   whatsapp: phones[0].display,
-  addressLines: ["Camí de la Fontana 3, Locales 2, 3 en 5", "03730 Jávea (Alicante) · España"],
+  addressLines: ["Camí de la Fontana 3, Locales 2, 3 y 5", "03730 Jávea (Alicante) · España"],
   mapUrl:
     "https://www.google.com/maps/dir/?api=1&destination=Cam%C3%AD+de+la+Fontana+3%2C+03730+J%C3%A1vea%2C+Alicante%2C+Spain",
   mapEmbed:

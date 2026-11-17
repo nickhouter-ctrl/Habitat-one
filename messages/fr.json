@@ -1,8 +1,8 @@
 {
   "meta": {
     "siteName": "Habitat One",
-    "title": "Habitat One — Construction & matériaux en toute transparence à Jávea/Xàbia",
-    "description": "Habitat One est un experience center dédié aux matériaux de construction innovants et haut de gamme à Jávea/Xàbia. Une transparence totale sur les produits, les fournisseurs, les prix et les marges — et un réseau de confiance d’architectes, d’entrepreneurs, d’avocats et de gestores."
+    "title": "Matériaux de construction à Jávea/Xàbia — Habitat One",
+    "description": "Fournisseur de matériaux de construction à Jávea/Xàbia, Costa Blanca : pierre flexible, sols SPC, revêtements muraux, robinetterie Brauer et plus. Prix transparents, sur rendez-vous."
   },
   "nav": {
     "home": "Accueil",
@@ -22,6 +22,7 @@
     "openMenu": "Ouvrir le menu",
     "searchPlaceholder": "Rechercher produits, collections, espaces…",
     "location": "Localisation",
+    "buildingMaterials": "Matériaux de construction à Jávea",
     "inspiration": "Inspiration",
     "inspEvents": "Événements",
     "inspInspireren": "Laissez-vous inspirer",
@@ -60,6 +61,7 @@
     "scroll": "Défiler",
     "badge": "Experience center · Jávea/Xàbia, Costa Blanca",
     "title": "See, Feel & Experience.",
+    "h1": "Matériaux de construction à Jávea/Xàbia · Costa Blanca",
     "subtitle": "Habitat One est un experience center dédié aux matériaux de construction innovants et haut de gamme. Voir, toucher et comparer — avec une transparence totale sur les produits, les fournisseurs, les prix et les marges, et un réseau de confiance qui accompagne l’ensemble de votre projet.",
     "ctaPrimary": "Découvrir les matériaux"
   },
@@ -267,6 +269,39 @@
     "featured": "À la une",
     "colour": "Coloris",
     "i18n": {
+      "water-vapour-fireplace-700": {"name":"Cheminée à vapeur d’eau 700 mm — noir mat","short":"Cheminée à vapeur d’eau · 70 cm de large","description":"Cheminée à vapeur d’eau avec une flamme 3D réaliste (brume d’eau + LED), 128 couleurs de flamme et pilotage par application. Ni fumée ni chaleur — une pure ambiance. Finition noir mat. 230V."},
+      "water-vapour-fireplace-800": {"name":"Cheminée à vapeur d’eau 800 mm — noir mat","short":"Cheminée à vapeur d’eau · 80 cm de large","description":"Cheminée à vapeur d’eau avec une flamme 3D réaliste (brume d’eau + LED), 128 couleurs de flamme et pilotage par application. Ni fumée ni chaleur — une pure ambiance. Finition noir mat. 230V."},
+      "water-vapour-fireplace-1000": {"name":"Cheminée à vapeur d’eau 1000 mm — noir mat","short":"Cheminée à vapeur d’eau · 100 cm de large","description":"Cheminée à vapeur d’eau avec une flamme 3D réaliste (brume d’eau + LED), 128 couleurs de flamme et pilotage par application. Ni fumée ni chaleur — une pure ambiance. Finition noir mat. 230V."},
+      "water-vapour-fireplace-1200": {"name":"Cheminée à vapeur d’eau 1200 mm — noir mat","short":"Cheminée à vapeur d’eau · 120 cm de large","description":"Cheminée à vapeur d’eau avec une flamme 3D réaliste (brume d’eau + LED), 128 couleurs de flamme et pilotage par application. Ni fumée ni chaleur — une pure ambiance. Finition noir mat. 230V."},
+      "water-vapour-fireplace-1500": {"name":"Cheminée à vapeur d’eau 1500 mm — noir mat","short":"Cheminée à vapeur d’eau · 150 cm de large","description":"Cheminée à vapeur d’eau avec une flamme 3D réaliste (brume d’eau + LED), 128 couleurs de flamme et pilotage par application. Ni fumée ni chaleur — une pure ambiance. Finition noir mat. 230V."},
+      "water-vapour-fireplace-1800": {"name":"Cheminée à vapeur d’eau 1800 mm — noir mat","short":"Cheminée à vapeur d’eau · 180 cm de large","description":"Cheminée à vapeur d’eau avec une flamme 3D réaliste (brume d’eau + LED), 128 couleurs de flamme et pilotage par application. Ni fumée ni chaleur — une pure ambiance. Finition noir mat. 230V."},
+      "water-vapour-fireplace-2000": {"name":"Cheminée à vapeur d’eau 2000 mm — noir mat","short":"Cheminée à vapeur d’eau · 200 cm de large","description":"Cheminée à vapeur d’eau avec une flamme 3D réaliste (brume d’eau + LED), 128 couleurs de flamme et pilotage par application. Ni fumée ni chaleur — une pure ambiance. Finition noir mat. 230V."},
+      "water-vapour-fireplace-2500": {"name":"Cheminée à vapeur d’eau 2500 mm — noir mat","short":"Cheminée à vapeur d’eau · 250 cm de large","description":"Cheminée à vapeur d’eau avec une flamme 3D réaliste (brume d’eau + LED), 128 couleurs de flamme et pilotage par application. Ni fumée ni chaleur — une pure ambiance. Finition noir mat. 230V."},
+      "water-vapour-fireplace-3000": {"name":"Cheminée à vapeur d’eau 3000 mm — noir mat","short":"Cheminée à vapeur d’eau · 300 cm de large","description":"Cheminée à vapeur d’eau avec une flamme 3D réaliste (brume d’eau + LED), 128 couleurs de flamme et pilotage par application. Ni fumée ni chaleur — une pure ambiance. Finition noir mat. 230V."},
+      "spc-vloer-licht-eiken-visgraat": {"name":"Sol SPC Chêne clair point de Hongrie","description":"Sol SPC aspect bois, chêne clair point de hongrie. Résistant à l’usure et à l’eau, facile à poser — adapté aux logements et aux locaux professionnels."},
+      "spc-vloer-gerookt-eiken": {"name":"Sol SPC Chêne fumé","description":"Sol SPC aspect bois, chêne fumé. Résistant à l’usure et à l’eau, facile à poser — adapté aux logements et aux locaux professionnels."},
+      "spc-vloer-honing-eiken": {"name":"Sol SPC Chêne miel","description":"Sol SPC aspect bois, chêne miel. Résistant à l’usure et à l’eau, facile à poser — adapté aux logements et aux locaux professionnels."},
+      "spc-vloer-naturel-eiken": {"name":"Sol SPC Chêne naturel","description":"Sol SPC aspect bois, chêne naturel. Résistant à l’usure et à l’eau, facile à poser — adapté aux logements et aux locaux professionnels."},
+      "spc-vloer-greige-eiken": {"name":"Sol SPC Chêne grège","description":"Sol SPC aspect bois, chêne grège. Résistant à l’usure et à l’eau, facile à poser — adapté aux logements et aux locaux professionnels."},
+      "spc-vloer-natuur-eiken": {"name":"Sol SPC Chêne nature","description":"Sol SPC aspect bois, chêne nature. Résistant à l’usure et à l’eau, facile à poser — adapté aux logements et aux locaux professionnels."},
+      "spc-vloer-grijs-eiken": {"name":"Sol SPC Chêne gris","description":"Sol SPC aspect bois, chêne gris. Résistant à l’usure et à l’eau, facile à poser — adapté aux logements et aux locaux professionnels."},
+      "spc-vloer-teak-goudbruin": {"name":"Sol SPC Teck brun doré","description":"Sol SPC aspect bois, teck brun doré. Résistant à l’usure et à l’eau, facile à poser — adapté aux logements et aux locaux professionnels."},
+      "spc-vloer-greige-eiken-visgraat": {"name":"Sol SPC Chêne grège point de Hongrie","description":"Sol SPC aspect bois, chêne grège point de hongrie. Résistant à l’usure et à l’eau, facile à poser — adapté aux logements et aux locaux professionnels."},
+      "magnetic-track-floodlight": {"description":"Système de rail magnétique Ultra Thin — 3000K · DC48V · Sanan LED · CRI>90 · 120°.","name":"Projecteur pour rail magnétique"},
+      "magnetic-track-grille-light": {"description":"Système de rail magnétique Ultra Thin — 3000K · DC48V · Sanan LED · CRI>90 · 24°.","name":"Luminaire à grille pour rail magnétique"},
+      "magnetic-track-honeycomb-grille-light": {"description":"Système de rail magnétique Ultra Thin — 3000K · DC48V · Sanan LED · CRI>90 · 24°.","name":"Luminaire à grille nid d’abeille pour rail magnétique"},
+      "magnetic-track-folding-floodlight": {"description":"Système de rail magnétique Ultra Thin — 3000K · DC48V · Sanan LED · CRI>90 · 120°.","name":"Projecteur orientable pour rail magnétique"},
+      "magnetic-track-folding-grille-light": {"description":"Système de rail magnétique Ultra Thin — 3000K · DC48V · Sanan LED · CRI>90 · 24°.","name":"Luminaire à grille orientable pour rail magnétique"},
+      "magnetic-track-folding-honeycomb-grille": {"description":"Système de rail magnétique Ultra Thin — 3000K · DC48V · Sanan LED · CRI>90 · 24°.","name":"Grille nid d’abeille orientable pour rail magnétique"},
+      "magnetic-track-spotlight": {"description":"Système de rail magnétique Ultra Thin — 3000K · DC48V · Sanan LED · CRI>90 · 24°.","name":"Spot pour rail magnétique"},
+      "magnetic-track-double-spotlight": {"description":"Système de rail magnétique Ultra Thin — 3000K · DC48V · Sanan LED · CRI>90 · 24° · disponible en blanc et noir.","name":"Double spot pour rail magnétique"},
+      "magnetic-track-flexible-light": {"description":"Système de rail magnétique Ultra Thin — 3000K · DC48V · Sanan LED · CRI>90 · 360°.","name":"Ligne lumineuse flexible pour rail magnétique"},
+      "power-supply-220v-dc48v": {"description":"Système de rail magnétique Ultra Thin — entrée 180-245V · sortie DC48V · disponible en blanc et noir.","name":"Alimentation 220V → DC48V"},
+      "ultra-thin-surface-mounted-track": {"description":"Système de rail magnétique Ultra Thin.","name":"Rail en saillie ultra-fin"},
+      "track-connector": {"description":"Système de rail magnétique Ultra Thin — en saillie.","name":"Connecteur de rail"},
+      "magnetic-track-pendant-light": {"description":"Système de rail magnétique Ultra Thin — 3000K · DC48V · Sanan LED · CRI>90 · 24°.","name":"Suspension pour rail magnétique"},
+      "wire-cover-box": {"description":"Système de rail magnétique Ultra Thin.","name":"Boîtier cache-câbles"},
+      "track-feed-box-5a": {"description":"Système de rail magnétique Ultra Thin — 5A.","name":"Boîtier d’alimentation de rail 5A"},
       "shower-tray-drainage-match-with-the-shower-trays-1765881447305": {
         "name": "Bonde de receveur",
         "short": "Bonde de receveur, assortie aux receveurs de douche."
@@ -1190,7 +1225,7 @@
     "errorEmail": "Veuillez saisir une adresse e-mail valide.",
     "infoTitle": "Habitat One",
     "addressLabel": "Showroom & studio",
-    "address": "Camí de la Fontana 3, Locales 2, 3 et 5, 03730 Jávea/Xàbia (Alicante), Espagne",
+    "address": "Camí de la Fontana 3, Locales 2, 3 y 5, 03730 Jávea/Xàbia (Alicante), Espagne",
     "phoneLabel": "Téléphone",
     "emailLabel": "E-mail",
     "hoursLabel": "Horaires d’ouverture",
@@ -1292,6 +1327,8 @@
     "eyebrow": "Où nous trouver",
     "title": "Notre adresse à Jávea/Xàbia",
     "intro": "L’experience center Habitat One se trouve au cœur de Jávea/Xàbia, sur la Costa Blanca. Passez nous voir pour regarder, toucher et comparer les matériaux en vrai — avec un parking gratuit juste devant.",
+    "metaTitle": "Showroom de matériaux de construction à Jávea/Xàbia — adresse & visite",
+    "metaDescription": "Showroom de matériaux de construction au Camí de la Fontana 3, Jávea/Xàbia (Alicante). Parking gratuit, visite sur rendez-vous du lundi au samedi.",
     "addressTitle": "Adresse",
     "hoursTitle": "Visite sur rendez-vous",
     "gettingHereTitle": "Comment venir",
@@ -2228,6 +2265,7 @@
     "empty": "Aucun produit dans cette combinaison.",
     "moreInfo": "informations sur la marque",
     "brauerTitle": "BRAUER chez Habitat One",
+    "brauerMetaTitle": "Robinetterie & meubles de salle de bains BRAUER à Jávea (Xàbia)",
     "brauerLead": "Robinetterie, caniveaux de douche, meubles de salle de bains et verre en six finitions — du chrome et noir mat au cuivre, or, gunmetal et inox brossés. Choisissez une série et une couleur, et déclinez-les dans toute la salle de bains.",
     "brauerStoryTitle": "À propos de BRAUER",
     "brauerStory": "BRAUER est une marque d'origine allemande de la Ruhr, aux mains néerlandaises depuis 2020 et installée à Tiel. La robinetterie est en laiton massif avec une couche de nickel supplémentaire et un revêtement PVD haut de gamme qui approfondit la couleur et renforce la surface. Cartouches et aérateurs viennent de Kerox, Neoperl et Vernet.",
@@ -2351,5 +2389,98 @@
     "cta": "Découvrir Flexible Stone",
     "beursloopTitle": "Le film du stand",
     "beursloopText": "Le film diffusé toute la journée sur notre stand : la gamme, les applications et l’ambiance."
+  },
+  "basinAccessories": {
+    "title": "Complétez votre vasque",
+    "intro": "Ajoutez, si vous le souhaitez, une bonde clic-clac et un siphon. Choisissez la finition de chaque accessoire.",
+    "waste": "Bonde clic-clac",
+    "siphon": "Siphon",
+    "none": "Ne pas ajouter",
+    "selected": "La vasque et {count, plural, one {l’accessoire choisi seront ajoutés} other {les # accessoires choisis seront ajoutés}} au devis en tant qu’articles séparés."
+  },
+  "localSeo": {
+    "metaTitle": "Matériaux de construction à Jávea (Xàbia), Costa Blanca",
+    "metaDescription": "Matériaux de construction à Jávea/Xàbia : pierre flexible, sols SPC, panneaux muraux, portes, cheminées et robinetterie Brauer. Showroom au Camí de la Fontana 3. Sur rendez-vous.",
+    "breadcrumb": "Matériaux de construction à Jávea",
+    "eyebrow": "Jávea/Xàbia · Marina Alta · Costa Blanca",
+    "h1": "Matériaux de construction à Jávea (Xàbia)",
+    "intro": "Habitat One est un fournisseur de matériaux de construction et de finition avec son propre showroom à Jávea/Xàbia. Voyez, touchez et comparez les matériaux avant de choisir — avec des prix transparents et des conseils pour particuliers, entrepreneurs, rénovateurs et architectes sur toute la Costa Blanca.",
+    "ctaVisit": "Planifier une visite",
+    "ctaDirections": "Itinéraire",
+    "whyTitle": "Pourquoi acheter vos matériaux chez Habitat One",
+    "why": [
+      {
+        "t": "Voir et toucher avant de choisir",
+        "d": "De vrais échantillons et des panneaux complets dans notre showroom de Jávea. Pas de finition choisie sur une simple photo."
+      },
+      {
+        "t": "Des prix transparents",
+        "d": "Vous voyez d’où vient chaque matériau, ce qu’il coûte et comment notre prix est construit. Aucune surprise dans le devis."
+      },
+      {
+        "t": "Un seul interlocuteur pour votre projet",
+        "d": "Des matériaux pour sols, murs, salles de bains et extérieurs, et un réseau de confiance d’architectes, d’entrepreneurs, d’avocats et de gestores."
+      }
+    ],
+    "rangeTitle": "Ce que vous trouverez",
+    "rangeIntro": "Une sélection de matériaux de construction et de finitions de fabricants que nous connaissons bien, adaptés au climat méditerranéen.",
+    "range": {
+      "wall-panels": "Pierre flexible : fines feuilles de pierre naturelle pour façades, murs intérieurs et salles de bains.",
+      "spc-vloeren": "Sols SPC étanches et stables, faciles à poser sur le sol existant.",
+      "acrylpanelen": "Panneaux acryliques pour salles de bains et cuisines : sans joints, hygiéniques et faciles à entretenir.",
+      "backer-boards": "Panneaux XPS pour carreler, étanchéifier et construire douches, bancs et meubles maçonnés.",
+      "doors": "Portes intérieures et quincaillerie.",
+      "sfeerhaarden": "Cheminées et poêles pour l’intérieur et l’extérieur.",
+      "verlichting": "Éclairage intérieur et extérieur.",
+      "schakelmateriaal": "Interrupteurs et prises design.",
+      "bloempotten": "Pots et jardinières pour terrasses, jardins et patios.",
+      "bathroom": "Robinetterie, douches et accessoires de salle de bains Brauer."
+    },
+    "audienceTitle": "Pour particuliers et professionnels",
+    "audience": [
+      {
+        "t": "Particuliers",
+        "d": "Vous rénovez ou construisez à Jávea ? Apportez vos plans ou photos et nous comparons les options avec vous — en anglais, espagnol, néerlandais ou allemand."
+      },
+      {
+        "t": "Entrepreneurs et rénovateurs",
+        "d": "Montrez les matériaux à vos clients dans le showroom et demandez un devis par projet."
+      },
+      {
+        "t": "Architectes et architectes d’intérieur",
+        "d": "Fiches techniques, échantillons et un lieu pour présenter les finitions à vos clients."
+      }
+    ],
+    "areaTitle": "Zone desservie",
+    "areaText": "Notre showroom se trouve à Jávea/Xàbia. Nous travaillons avec des clients et des professionnels dans toute la Marina Alta et sur la Costa Blanca, notamment à :",
+    "visitTitle": "Visitez notre showroom à Jávea",
+    "visitText": "Camí de la Fontana 3, Locales 2, 3 y 5, 03730 Jávea/Xàbia (Alicante). Parking gratuit devant la porte. Visites sur rendez-vous, du lundi au samedi.",
+    "faqTitle": "Questions fréquentes",
+    "faq": [
+      {
+        "q": "Où acheter des matériaux de construction à Jávea ?",
+        "a": "Chez Habitat One, Camí de la Fontana 3 à Jávea/Xàbia. Dans notre showroom, vous voyez et comparez pierre flexible, sols SPC, panneaux acryliques, panneaux XPS, portes, cheminées, éclairage et robinetterie Brauer. Visites sur rendez-vous."
+      },
+      {
+        "q": "Quels matériaux de construction proposez-vous ?",
+        "a": "Surtout des matériaux de finition pour murs, sols, salles de bains et extérieurs : pierre flexible, sols SPC, panneaux acryliques, panneaux XPS à carreler, portes, cheminées, éclairage, interrupteurs, jardinières et robinetterie Brauer."
+      },
+      {
+        "q": "Travaillez-vous aussi avec des entrepreneurs et des architectes ?",
+        "a": "Oui. Entrepreneurs, rénovateurs, architectes et architectes d’intérieur peuvent visiter le showroom avec leurs clients, demander échantillons et fiches techniques, et obtenir un devis par projet."
+      },
+      {
+        "q": "Faut-il un rendez-vous pour visiter le showroom ?",
+        "a": "Oui, les visites se font toujours sur rendez-vous, du lundi au samedi, afin de consacrer tout le temps nécessaire à votre projet. Réservez en ligne ou appelez-nous."
+      },
+      {
+        "q": "Intervenez-vous en dehors de Jávea ?",
+        "a": "Oui. Nous travaillons dans toute la Marina Alta et sur la Costa Blanca, notamment à Dénia, Benitachell, Moraira, Teulada, Benissa, Calpe, Pedreguer et Gata de Gorgos."
+      },
+      {
+        "q": "Comment fonctionnent vos prix ?",
+        "a": "En toute transparence : nous montrons d’où vient chaque matériau, ce qu’il coûte et comment notre prix est construit. Demandez un devis sans engagement pour votre projet."
+      }
+    ]
   }
 }

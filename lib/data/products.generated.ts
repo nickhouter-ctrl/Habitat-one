@@ -27871,5 +27871,960 @@ export const catalogProducts: CatalogProduct[] = [
       "BRA-AE-ZDAGK"
     ],
     "variants": []
+  },
+  {
+    "id": -207776,
+    "name": "Waskom Molten",
+    "slug": "brauer-waskom-molten",
+    "sku": null,
+    "short": null,
+    "description": "De BRAUER Molten is een opbouwwaskom van natuursteen basalt. Kies de gewenste uitvoering en voeg naar wens een klikwaste en sifon in een eigen kleur toe.",
+    "descriptionI18n": {
+      "nl": "De BRAUER Molten is een opbouwwaskom van natuursteen basalt. Kies de gewenste uitvoering en voeg naar wens een klikwaste en sifon in een eigen kleur toe.",
+      "en": "The BRAUER Molten is a countertop basin made of natural basalt stone. Choose your version and optionally add a click-clack waste and siphon in your preferred finishes.",
+      "de": "Das BRAUER Molten ist ein Aufsatzbecken aus Basalt-Naturstein. Wählen Sie Ihre Ausführung und ergänzen Sie auf Wunsch ein Click-Clack-Ablaufventil und einen Siphon in den gewünschten Farben.",
+      "es": "El BRAUER Molten es un lavabo sobre encimera de piedra natural de basalto. Elige tu versión y añade, si lo deseas, una válvula click-clack y un sifón en los acabados que prefieras.",
+      "fr": "La BRAUER Molten est une vasque à poser en pierre naturelle de basalte. Choisissez votre version et ajoutez, si vous le souhaitez, une bonde clic-clac et un siphon dans les finitions de votre choix.",
+      "zh": "BRAUER Molten 是一款天然玄武岩台上盆。选择所需款式，还可选配不同颜色的弹跳下水器和存水弯。"
+    },
+    "additionalSizes": null,
+    "image": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-ML42ROAN.jpg",
+    "featured": false,
+    "dimensions": null,
+    "materials": [],
+    "spaces": [],
+    "categories": [],
+    "collection": "bathroom",
+    "brand": "brauer",
+    "availability": null,
+    "series": "Molten",
+    "productType": "Waskommen",
+    "optionAxes": [
+      {
+        "key": "kleur",
+        "label": "Kleur",
+        "values": [
+          {
+            "value": "Antraciet",
+            "label": "Antraciet",
+            "image": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-ML42ROAN.jpg"
+          }
+        ]
+      },
+      {
+        "key": "maat",
+        "label": "Maat",
+        "values": [
+          {
+            "value": "42 cm",
+            "label": "42 cm"
+          }
+        ]
+      },
+      {
+        "key": "vorm",
+        "label": "Vorm",
+        "values": [
+          {
+            "value": "Rond",
+            "label": "Rond"
+          }
+        ]
+      },
+      {
+        "key": "uitvoering",
+        "label": "Uitvoering",
+        "values": [
+          {
+            "value": "Standaard",
+            "label": "Standaard"
+          },
+          {
+            "value": "Hamerslag",
+            "label": "Hamerslag"
+          }
+        ]
+      }
+    ],
+    "variantSkus": [
+      "BRA-WK-ML42ROAN",
+      "BRA-WK-ML42ROHAN"
+    ],
+    "variants": []
+  },
+  {
+    "id": -208773,
+    "name": "Waskom Wind",
+    "slug": "brauer-waskom-wind",
+    "sku": null,
+    "short": null,
+    "description": "De BRAUER Wind is een opbouwwaskom van keramiek. Kies de gewenste uitvoering en voeg naar wens een klikwaste en sifon in een eigen kleur toe.",
+    "descriptionI18n": {
+      "nl": "De BRAUER Wind is een opbouwwaskom van keramiek. Kies de gewenste uitvoering en voeg naar wens een klikwaste en sifon in een eigen kleur toe.",
+      "en": "The BRAUER Wind is a countertop basin made of ceramic. Choose your version and optionally add a click-clack waste and siphon in your preferred finishes.",
+      "de": "Das BRAUER Wind ist ein Aufsatzbecken aus Keramik. Wählen Sie Ihre Ausführung und ergänzen Sie auf Wunsch ein Click-Clack-Ablaufventil und einen Siphon in den gewünschten Farben.",
+      "es": "El BRAUER Wind es un lavabo sobre encimera de cerámica. Elige tu versión y añade, si lo deseas, una válvula click-clack y un sifón en los acabados que prefieras.",
+      "fr": "La BRAUER Wind est une vasque à poser en céramique. Choisissez votre version et ajoutez, si vous le souhaitez, une bonde clic-clac et un siphon dans les finitions de votre choix.",
+      "zh": "BRAUER Wind 是一款陶瓷台上盆。选择所需款式，还可选配不同颜色的弹跳下水器和存水弯。"
+    },
+    "additionalSizes": null,
+    "image": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-WI41RAHW.jpg",
+    "featured": false,
+    "dimensions": null,
+    "materials": [],
+    "spaces": [],
+    "categories": [],
+    "collection": "bathroom",
+    "brand": "brauer",
+    "availability": null,
+    "series": "Wind",
+    "productType": "Waskommen",
+    "optionAxes": [
+      {
+        "key": "kleur",
+        "label": "Kleur",
+        "values": [
+          {
+            "value": "Hoogglans Wit",
+            "label": "Hoogglans Wit",
+            "image": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-WI41RAHW.jpg"
+          }
+        ]
+      },
+      {
+        "key": "maat",
+        "label": "Maat",
+        "values": [
+          {
+            "value": "41 cm",
+            "label": "41 cm"
+          },
+          {
+            "value": "49 cm",
+            "label": "49 cm"
+          }
+        ]
+      },
+      {
+        "key": "vorm",
+        "label": "Vorm",
+        "values": [
+          {
+            "value": "Rechthoekig",
+            "label": "Rechthoekig"
+          }
+        ]
+      }
+    ],
+    "variantSkus": [
+      "BRA-WK-WI41RAHW",
+      "BRA-WK-WI49RAHW"
+    ],
+    "variants": []
+  },
+  {
+    "id": -206776,
+    "name": "Waskom Cloud",
+    "slug": "brauer-waskom-cloud",
+    "sku": null,
+    "short": null,
+    "description": "De BRAUER Cloud is een opbouwwaskom van keramiek. Kies de gewenste uitvoering en voeg naar wens een klikwaste en sifon in een eigen kleur toe.",
+    "descriptionI18n": {
+      "nl": "De BRAUER Cloud is een opbouwwaskom van keramiek. Kies de gewenste uitvoering en voeg naar wens een klikwaste en sifon in een eigen kleur toe.",
+      "en": "The BRAUER Cloud is a countertop basin made of ceramic. Choose your version and optionally add a click-clack waste and siphon in your preferred finishes.",
+      "de": "Das BRAUER Cloud ist ein Aufsatzbecken aus Keramik. Wählen Sie Ihre Ausführung und ergänzen Sie auf Wunsch ein Click-Clack-Ablaufventil und einen Siphon in den gewünschten Farben.",
+      "es": "El BRAUER Cloud es un lavabo sobre encimera de cerámica. Elige tu versión y añade, si lo deseas, una válvula click-clack y un sifón en los acabados que prefieras.",
+      "fr": "La BRAUER Cloud est une vasque à poser en céramique. Choisissez votre version et ajoutez, si vous le souhaitez, une bonde clic-clac et un siphon dans les finitions de votre choix.",
+      "zh": "BRAUER Cloud 是一款陶瓷台上盆。选择所需款式，还可选配不同颜色的弹跳下水器和存水弯。"
+    },
+    "additionalSizes": null,
+    "image": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-CL45ROHW.jpg",
+    "featured": false,
+    "dimensions": null,
+    "materials": [],
+    "spaces": [],
+    "categories": [],
+    "collection": "bathroom",
+    "brand": "brauer",
+    "availability": null,
+    "series": "Cloud",
+    "productType": "Waskommen",
+    "optionAxes": [
+      {
+        "key": "kleur",
+        "label": "Kleur",
+        "values": [
+          {
+            "value": "Hoogglans Wit",
+            "label": "Hoogglans Wit",
+            "image": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-CL45ROHW.jpg"
+          }
+        ]
+      },
+      {
+        "key": "maat",
+        "label": "Maat",
+        "values": [
+          {
+            "value": "45 cm",
+            "label": "45 cm"
+          },
+          {
+            "value": "63 cm",
+            "label": "63 cm"
+          }
+        ]
+      },
+      {
+        "key": "vorm",
+        "label": "Vorm",
+        "values": [
+          {
+            "value": "Rond",
+            "label": "Rond"
+          },
+          {
+            "value": "Organisch",
+            "label": "Organisch"
+          }
+        ]
+      }
+    ],
+    "variantSkus": [
+      "BRA-WK-CL45ROHW",
+      "BRA-WK-CL63POHW"
+    ],
+    "variants": []
+  },
+  {
+    "id": -208688,
+    "name": "Waskom Vortex",
+    "slug": "brauer-waskom-vortex",
+    "sku": null,
+    "short": null,
+    "description": "De BRAUER Vortex is een opbouwwaskom van Fine Stone. Kies de gewenste uitvoering en voeg naar wens een klikwaste en sifon in een eigen kleur toe.",
+    "descriptionI18n": {
+      "nl": "De BRAUER Vortex is een opbouwwaskom van Fine Stone. Kies de gewenste uitvoering en voeg naar wens een klikwaste en sifon in een eigen kleur toe.",
+      "en": "The BRAUER Vortex is a countertop basin made of Fine Stone. Choose your version and optionally add a click-clack waste and siphon in your preferred finishes.",
+      "de": "Das BRAUER Vortex ist ein Aufsatzbecken aus Fine Stone. Wählen Sie Ihre Ausführung und ergänzen Sie auf Wunsch ein Click-Clack-Ablaufventil und einen Siphon in den gewünschten Farben.",
+      "es": "El BRAUER Vortex es un lavabo sobre encimera de Fine Stone. Elige tu versión y añade, si lo deseas, una válvula click-clack y un sifón en los acabados que prefieras.",
+      "fr": "La BRAUER Vortex est une vasque à poser en Fine Stone. Choisissez votre version et ajoutez, si vous le souhaitez, une bonde clic-clac et un siphon dans les finitions de votre choix.",
+      "zh": "BRAUER Vortex 是一款Fine Stone台上盆。选择所需款式，还可选配不同颜色的弹跳下水器和存水弯。"
+    },
+    "additionalSizes": null,
+    "image": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-VX40ROMW.jpg",
+    "featured": false,
+    "dimensions": null,
+    "materials": [],
+    "spaces": [],
+    "categories": [],
+    "collection": "bathroom",
+    "brand": "brauer",
+    "availability": null,
+    "series": "Vortex",
+    "productType": "Waskommen",
+    "optionAxes": [
+      {
+        "key": "kleur",
+        "label": "Kleur",
+        "values": [
+          {
+            "value": "Mat Wit",
+            "label": "Mat Wit",
+            "image": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-VX40ROMW.jpg"
+          }
+        ]
+      },
+      {
+        "key": "maat",
+        "label": "Maat",
+        "values": [
+          {
+            "value": "40 cm",
+            "label": "40 cm"
+          },
+          {
+            "value": "58 cm",
+            "label": "58 cm"
+          },
+          {
+            "value": "37 cm",
+            "label": "37 cm"
+          }
+        ]
+      },
+      {
+        "key": "vorm",
+        "label": "Vorm",
+        "values": [
+          {
+            "value": "Rond",
+            "label": "Rond"
+          },
+          {
+            "value": "Rechthoekig",
+            "label": "Rechthoekig"
+          },
+          {
+            "value": "Ovaal",
+            "label": "Ovaal"
+          }
+        ]
+      }
+    ],
+    "variantSkus": [
+      "BRA-WK-VX40ROMW",
+      "BRA-WK-VX58RAMW",
+      "BRA-WK-VX58OVMW",
+      "BRA-WK-VX37RAMW"
+    ],
+    "variants": []
+  },
+  {
+    "id": -206679,
+    "name": "Waskom Bowl",
+    "slug": "brauer-waskom-bowl",
+    "sku": null,
+    "short": null,
+    "description": "De BRAUER Bowl is een opbouwwaskom van keramiek. Kies de gewenste uitvoering en voeg naar wens een klikwaste en sifon in een eigen kleur toe.",
+    "descriptionI18n": {
+      "nl": "De BRAUER Bowl is een opbouwwaskom van keramiek. Kies de gewenste uitvoering en voeg naar wens een klikwaste en sifon in een eigen kleur toe.",
+      "en": "The BRAUER Bowl is a countertop basin made of ceramic. Choose your version and optionally add a click-clack waste and siphon in your preferred finishes.",
+      "de": "Das BRAUER Bowl ist ein Aufsatzbecken aus Keramik. Wählen Sie Ihre Ausführung und ergänzen Sie auf Wunsch ein Click-Clack-Ablaufventil und einen Siphon in den gewünschten Farben.",
+      "es": "El BRAUER Bowl es un lavabo sobre encimera de cerámica. Elige tu versión y añade, si lo deseas, una válvula click-clack y un sifón en los acabados que prefieras.",
+      "fr": "La BRAUER Bowl est une vasque à poser en céramique. Choisissez votre version et ajoutez, si vous le souhaitez, une bonde clic-clac et un siphon dans les finitions de votre choix.",
+      "zh": "BRAUER Bowl 是一款陶瓷台上盆。选择所需款式，还可选配不同颜色的弹跳下水器和存水弯。"
+    },
+    "additionalSizes": null,
+    "image": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-BO28ROHW.jpg",
+    "featured": false,
+    "dimensions": null,
+    "materials": [],
+    "spaces": [],
+    "categories": [],
+    "collection": "bathroom",
+    "brand": "brauer",
+    "availability": null,
+    "series": "Bowl",
+    "productType": "Waskommen",
+    "optionAxes": [
+      {
+        "key": "kleur",
+        "label": "Kleur",
+        "values": [
+          {
+            "value": "Hoogglans Wit",
+            "label": "Hoogglans Wit",
+            "image": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-BO28ROHW.jpg"
+          },
+          {
+            "value": "Mat Wit",
+            "label": "Mat Wit",
+            "image": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-BO40ROMW.jpg"
+          },
+          {
+            "value": "Pastel roze",
+            "label": "Pastel roze",
+            "image": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-BO40ROMPR.jpg"
+          },
+          {
+            "value": "Pastel groen",
+            "label": "Pastel groen",
+            "image": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-BO40ROMPG.jpg"
+          },
+          {
+            "value": "Pastel blauw",
+            "label": "Pastel blauw",
+            "image": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-BO40ROMPB.jpg"
+          },
+          {
+            "value": "Mat zwart",
+            "label": "Mat zwart",
+            "image": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-BO40ROMZ.jpg"
+          }
+        ]
+      },
+      {
+        "key": "maat",
+        "label": "Maat",
+        "values": [
+          {
+            "value": "28 cm",
+            "label": "28 cm"
+          },
+          {
+            "value": "40 cm",
+            "label": "40 cm"
+          }
+        ]
+      },
+      {
+        "key": "vorm",
+        "label": "Vorm",
+        "values": [
+          {
+            "value": "Rond",
+            "label": "Rond"
+          }
+        ]
+      }
+    ],
+    "variantSkus": [
+      "BRA-WK-BO28ROHW",
+      "BRA-WK-BO40ROHW",
+      "BRA-WK-BO40ROMW",
+      "BRA-WK-BO40ROMPR",
+      "BRA-WK-BO40ROMPG",
+      "BRA-WK-BO40ROMPB",
+      "BRA-WK-BO40ROMZ"
+    ],
+    "variants": []
+  },
+  {
+    "id": -207367,
+    "name": "Waskom Ice",
+    "slug": "brauer-waskom-ice",
+    "sku": "BRA-WK-IC48RAHW",
+    "short": null,
+    "description": "De BRAUER Ice is een opbouwwaskom van keramiek. Kies de gewenste uitvoering en voeg naar wens een klikwaste en sifon in een eigen kleur toe.",
+    "descriptionI18n": {
+      "nl": "De BRAUER Ice is een opbouwwaskom van keramiek. Kies de gewenste uitvoering en voeg naar wens een klikwaste en sifon in een eigen kleur toe.",
+      "en": "The BRAUER Ice is a countertop basin made of ceramic. Choose your version and optionally add a click-clack waste and siphon in your preferred finishes.",
+      "de": "Das BRAUER Ice ist ein Aufsatzbecken aus Keramik. Wählen Sie Ihre Ausführung und ergänzen Sie auf Wunsch ein Click-Clack-Ablaufventil und einen Siphon in den gewünschten Farben.",
+      "es": "El BRAUER Ice es un lavabo sobre encimera de cerámica. Elige tu versión y añade, si lo deseas, una válvula click-clack y un sifón en los acabados que prefieras.",
+      "fr": "La BRAUER Ice est une vasque à poser en céramique. Choisissez votre version et ajoutez, si vous le souhaitez, une bonde clic-clac et un siphon dans les finitions de votre choix.",
+      "zh": "BRAUER Ice 是一款陶瓷台上盆。选择所需款式，还可选配不同颜色的弹跳下水器和存水弯。"
+    },
+    "additionalSizes": null,
+    "image": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-IC48RAHW.jpg",
+    "featured": false,
+    "dimensions": null,
+    "materials": [],
+    "spaces": [],
+    "categories": [],
+    "collection": "bathroom",
+    "brand": "brauer",
+    "availability": null,
+    "series": "Ice",
+    "productType": "Waskommen",
+    "optionAxes": [
+      {
+        "key": "kleur",
+        "label": "Kleur",
+        "values": [
+          {
+            "value": "Hoogglans Wit",
+            "label": "Hoogglans Wit",
+            "image": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-IC48RAHW.jpg"
+          }
+        ]
+      },
+      {
+        "key": "maat",
+        "label": "Maat",
+        "values": [
+          {
+            "value": "48 cm",
+            "label": "48 cm"
+          }
+        ]
+      },
+      {
+        "key": "vorm",
+        "label": "Vorm",
+        "values": [
+          {
+            "value": "Rechthoekig",
+            "label": "Rechthoekig"
+          }
+        ]
+      }
+    ],
+    "variantSkus": [
+      "BRA-WK-IC48RAHW"
+    ],
+    "variants": []
+  },
+  {
+    "id": -207671,
+    "name": "Waskom Lagoon",
+    "slug": "brauer-waskom-lagoon",
+    "sku": "BRA-WK-LG60RAHW",
+    "short": null,
+    "description": "De BRAUER Lagoon is een opbouwwaskom van keramiek. Kies de gewenste uitvoering en voeg naar wens een klikwaste en sifon in een eigen kleur toe.",
+    "descriptionI18n": {
+      "nl": "De BRAUER Lagoon is een opbouwwaskom van keramiek. Kies de gewenste uitvoering en voeg naar wens een klikwaste en sifon in een eigen kleur toe.",
+      "en": "The BRAUER Lagoon is a countertop basin made of ceramic. Choose your version and optionally add a click-clack waste and siphon in your preferred finishes.",
+      "de": "Das BRAUER Lagoon ist ein Aufsatzbecken aus Keramik. Wählen Sie Ihre Ausführung und ergänzen Sie auf Wunsch ein Click-Clack-Ablaufventil und einen Siphon in den gewünschten Farben.",
+      "es": "El BRAUER Lagoon es un lavabo sobre encimera de cerámica. Elige tu versión y añade, si lo deseas, una válvula click-clack y un sifón en los acabados que prefieras.",
+      "fr": "La BRAUER Lagoon est une vasque à poser en céramique. Choisissez votre version et ajoutez, si vous le souhaitez, une bonde clic-clac et un siphon dans les finitions de votre choix.",
+      "zh": "BRAUER Lagoon 是一款陶瓷台上盆。选择所需款式，还可选配不同颜色的弹跳下水器和存水弯。"
+    },
+    "additionalSizes": null,
+    "image": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-LG60RAHW.jpg",
+    "featured": false,
+    "dimensions": null,
+    "materials": [],
+    "spaces": [],
+    "categories": [],
+    "collection": "bathroom",
+    "brand": "brauer",
+    "availability": null,
+    "series": "Lagoon",
+    "productType": "Waskommen",
+    "optionAxes": [
+      {
+        "key": "kleur",
+        "label": "Kleur",
+        "values": [
+          {
+            "value": "Hoogglans Wit",
+            "label": "Hoogglans Wit",
+            "image": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-LG60RAHW.jpg"
+          }
+        ]
+      },
+      {
+        "key": "maat",
+        "label": "Maat",
+        "values": [
+          {
+            "value": "60 cm",
+            "label": "60 cm"
+          }
+        ]
+      },
+      {
+        "key": "vorm",
+        "label": "Vorm",
+        "values": [
+          {
+            "value": "Rechthoekig",
+            "label": "Rechthoekig"
+          }
+        ]
+      }
+    ],
+    "variantSkus": [
+      "BRA-WK-LG60RAHW"
+    ],
+    "variants": []
+  },
+  {
+    "id": -208375,
+    "name": "Waskom Sky",
+    "slug": "brauer-waskom-sky",
+    "sku": "BRA-WK-SK43ROHW",
+    "short": null,
+    "description": "De BRAUER Sky is een opbouwwaskom van keramiek. Kies de gewenste uitvoering en voeg naar wens een klikwaste en sifon in een eigen kleur toe.",
+    "descriptionI18n": {
+      "nl": "De BRAUER Sky is een opbouwwaskom van keramiek. Kies de gewenste uitvoering en voeg naar wens een klikwaste en sifon in een eigen kleur toe.",
+      "en": "The BRAUER Sky is a countertop basin made of ceramic. Choose your version and optionally add a click-clack waste and siphon in your preferred finishes.",
+      "de": "Das BRAUER Sky ist ein Aufsatzbecken aus Keramik. Wählen Sie Ihre Ausführung und ergänzen Sie auf Wunsch ein Click-Clack-Ablaufventil und einen Siphon in den gewünschten Farben.",
+      "es": "El BRAUER Sky es un lavabo sobre encimera de cerámica. Elige tu versión y añade, si lo deseas, una válvula click-clack y un sifón en los acabados que prefieras.",
+      "fr": "La BRAUER Sky est une vasque à poser en céramique. Choisissez votre version et ajoutez, si vous le souhaitez, une bonde clic-clac et un siphon dans les finitions de votre choix.",
+      "zh": "BRAUER Sky 是一款陶瓷台上盆。选择所需款式，还可选配不同颜色的弹跳下水器和存水弯。"
+    },
+    "additionalSizes": null,
+    "image": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-SK43ROHW.jpg",
+    "featured": false,
+    "dimensions": null,
+    "materials": [],
+    "spaces": [],
+    "categories": [],
+    "collection": "bathroom",
+    "brand": "brauer",
+    "availability": null,
+    "series": "Sky",
+    "productType": "Waskommen",
+    "optionAxes": [
+      {
+        "key": "kleur",
+        "label": "Kleur",
+        "values": [
+          {
+            "value": "Hoogglans Wit",
+            "label": "Hoogglans Wit",
+            "image": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-SK43ROHW.jpg"
+          }
+        ]
+      },
+      {
+        "key": "maat",
+        "label": "Maat",
+        "values": [
+          {
+            "value": "43 cm",
+            "label": "43 cm"
+          }
+        ]
+      },
+      {
+        "key": "vorm",
+        "label": "Vorm",
+        "values": [
+          {
+            "value": "Rond",
+            "label": "Rond"
+          }
+        ]
+      }
+    ],
+    "variantSkus": [
+      "BRA-WK-SK43ROHW"
+    ],
+    "variants": []
+  },
+  {
+    "id": -207074,
+    "name": "Waskom Fjord",
+    "slug": "brauer-waskom-fjord",
+    "sku": "BRA-WK-FJ42ROHW",
+    "short": null,
+    "description": "De BRAUER Fjord is een opbouwwaskom van keramiek. Kies de gewenste uitvoering en voeg naar wens een klikwaste en sifon in een eigen kleur toe.",
+    "descriptionI18n": {
+      "nl": "De BRAUER Fjord is een opbouwwaskom van keramiek. Kies de gewenste uitvoering en voeg naar wens een klikwaste en sifon in een eigen kleur toe.",
+      "en": "The BRAUER Fjord is a countertop basin made of ceramic. Choose your version and optionally add a click-clack waste and siphon in your preferred finishes.",
+      "de": "Das BRAUER Fjord ist ein Aufsatzbecken aus Keramik. Wählen Sie Ihre Ausführung und ergänzen Sie auf Wunsch ein Click-Clack-Ablaufventil und einen Siphon in den gewünschten Farben.",
+      "es": "El BRAUER Fjord es un lavabo sobre encimera de cerámica. Elige tu versión y añade, si lo deseas, una válvula click-clack y un sifón en los acabados que prefieras.",
+      "fr": "La BRAUER Fjord est une vasque à poser en céramique. Choisissez votre version et ajoutez, si vous le souhaitez, une bonde clic-clac et un siphon dans les finitions de votre choix.",
+      "zh": "BRAUER Fjord 是一款陶瓷台上盆。选择所需款式，还可选配不同颜色的弹跳下水器和存水弯。"
+    },
+    "additionalSizes": null,
+    "image": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-FJ42ROHW.jpg",
+    "featured": false,
+    "dimensions": null,
+    "materials": [],
+    "spaces": [],
+    "categories": [],
+    "collection": "bathroom",
+    "brand": "brauer",
+    "availability": null,
+    "series": "Fjord",
+    "productType": "Waskommen",
+    "optionAxes": [
+      {
+        "key": "kleur",
+        "label": "Kleur",
+        "values": [
+          {
+            "value": "Hoogglans Wit",
+            "label": "Hoogglans Wit",
+            "image": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-FJ42ROHW.jpg"
+          }
+        ]
+      },
+      {
+        "key": "maat",
+        "label": "Maat",
+        "values": [
+          {
+            "value": "42 cm",
+            "label": "42 cm"
+          }
+        ]
+      },
+      {
+        "key": "vorm",
+        "label": "Vorm",
+        "values": [
+          {
+            "value": "Rond",
+            "label": "Rond"
+          }
+        ]
+      }
+    ],
+    "variantSkus": [
+      "BRA-WK-FJ42ROHW"
+    ],
+    "variants": []
+  },
+  {
+    "id": -208069,
+    "name": "Waskom Peak",
+    "slug": "brauer-waskom-peak",
+    "sku": "BRA-WK-PE41HW",
+    "short": null,
+    "description": "De BRAUER Peak is een opbouwwaskom van keramiek. Kies de gewenste uitvoering en voeg naar wens een klikwaste en sifon in een eigen kleur toe.",
+    "descriptionI18n": {
+      "nl": "De BRAUER Peak is een opbouwwaskom van keramiek. Kies de gewenste uitvoering en voeg naar wens een klikwaste en sifon in een eigen kleur toe.",
+      "en": "The BRAUER Peak is a countertop basin made of ceramic. Choose your version and optionally add a click-clack waste and siphon in your preferred finishes.",
+      "de": "Das BRAUER Peak ist ein Aufsatzbecken aus Keramik. Wählen Sie Ihre Ausführung und ergänzen Sie auf Wunsch ein Click-Clack-Ablaufventil und einen Siphon in den gewünschten Farben.",
+      "es": "El BRAUER Peak es un lavabo sobre encimera de cerámica. Elige tu versión y añade, si lo deseas, una válvula click-clack y un sifón en los acabados que prefieras.",
+      "fr": "La BRAUER Peak est une vasque à poser en céramique. Choisissez votre version et ajoutez, si vous le souhaitez, une bonde clic-clac et un siphon dans les finitions de votre choix.",
+      "zh": "BRAUER Peak 是一款陶瓷台上盆。选择所需款式，还可选配不同颜色的弹跳下水器和存水弯。"
+    },
+    "additionalSizes": null,
+    "image": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-PE41HW.jpg",
+    "featured": false,
+    "dimensions": null,
+    "materials": [],
+    "spaces": [],
+    "categories": [],
+    "collection": "bathroom",
+    "brand": "brauer",
+    "availability": null,
+    "series": "Peak",
+    "productType": "Waskommen",
+    "optionAxes": [
+      {
+        "key": "kleur",
+        "label": "Kleur",
+        "values": [
+          {
+            "value": "Hoogglans Wit",
+            "label": "Hoogglans Wit",
+            "image": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-PE41HW.jpg"
+          }
+        ]
+      },
+      {
+        "key": "maat",
+        "label": "Maat",
+        "values": [
+          {
+            "value": "41 cm",
+            "label": "41 cm"
+          }
+        ]
+      }
+    ],
+    "variantSkus": [
+      "BRA-WK-PE41HW"
+    ],
+    "variants": []
+  },
+  {
+    "id": -206887,
+    "name": "Waskom Dawn",
+    "slug": "brauer-waskom-dawn",
+    "sku": "BRA-WK-DW71HW",
+    "short": null,
+    "description": "De BRAUER Dawn is een opbouwwaskom van keramiek. Kies de gewenste uitvoering en voeg naar wens een klikwaste en sifon in een eigen kleur toe.",
+    "descriptionI18n": {
+      "nl": "De BRAUER Dawn is een opbouwwaskom van keramiek. Kies de gewenste uitvoering en voeg naar wens een klikwaste en sifon in een eigen kleur toe.",
+      "en": "The BRAUER Dawn is a countertop basin made of ceramic. Choose your version and optionally add a click-clack waste and siphon in your preferred finishes.",
+      "de": "Das BRAUER Dawn ist ein Aufsatzbecken aus Keramik. Wählen Sie Ihre Ausführung und ergänzen Sie auf Wunsch ein Click-Clack-Ablaufventil und einen Siphon in den gewünschten Farben.",
+      "es": "El BRAUER Dawn es un lavabo sobre encimera de cerámica. Elige tu versión y añade, si lo deseas, una válvula click-clack y un sifón en los acabados que prefieras.",
+      "fr": "La BRAUER Dawn est une vasque à poser en céramique. Choisissez votre version et ajoutez, si vous le souhaitez, une bonde clic-clac et un siphon dans les finitions de votre choix.",
+      "zh": "BRAUER Dawn 是一款陶瓷台上盆。选择所需款式，还可选配不同颜色的弹跳下水器和存水弯。"
+    },
+    "additionalSizes": null,
+    "image": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-DW71HW.jpg",
+    "featured": false,
+    "dimensions": null,
+    "materials": [],
+    "spaces": [],
+    "categories": [],
+    "collection": "bathroom",
+    "brand": "brauer",
+    "availability": null,
+    "series": "Dawn",
+    "productType": "Waskommen",
+    "optionAxes": [
+      {
+        "key": "kleur",
+        "label": "Kleur",
+        "values": [
+          {
+            "value": "Hoogglans Wit",
+            "label": "Hoogglans Wit",
+            "image": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-DW71HW.jpg"
+          }
+        ]
+      },
+      {
+        "key": "maat",
+        "label": "Maat",
+        "values": [
+          {
+            "value": "71 cm",
+            "label": "71 cm"
+          }
+        ]
+      }
+    ],
+    "variantSkus": [
+      "BRA-WK-DW71HW"
+    ],
+    "variants": []
+  },
+  {
+    "id": -206767,
+    "name": "Waskom Circle",
+    "slug": "brauer-waskom-circle",
+    "sku": null,
+    "short": null,
+    "description": "De BRAUER Circle is een opbouwwaskom van keramiek. Kies de gewenste uitvoering en voeg naar wens een klikwaste en sifon in een eigen kleur toe.",
+    "descriptionI18n": {
+      "nl": "De BRAUER Circle is een opbouwwaskom van keramiek. Kies de gewenste uitvoering en voeg naar wens een klikwaste en sifon in een eigen kleur toe.",
+      "en": "The BRAUER Circle is a countertop basin made of ceramic. Choose your version and optionally add a click-clack waste and siphon in your preferred finishes.",
+      "de": "Das BRAUER Circle ist ein Aufsatzbecken aus Keramik. Wählen Sie Ihre Ausführung und ergänzen Sie auf Wunsch ein Click-Clack-Ablaufventil und einen Siphon in den gewünschten Farben.",
+      "es": "El BRAUER Circle es un lavabo sobre encimera de cerámica. Elige tu versión y añade, si lo deseas, una válvula click-clack y un sifón en los acabados que prefieras.",
+      "fr": "La BRAUER Circle est une vasque à poser en céramique. Choisissez votre version et ajoutez, si vous le souhaitez, une bonde clic-clac et un siphon dans les finitions de votre choix.",
+      "zh": "BRAUER Circle 是一款陶瓷台上盆。选择所需款式，还可选配不同颜色的弹跳下水器和存水弯。"
+    },
+    "additionalSizes": null,
+    "image": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-CC36ROHW.jpg",
+    "featured": false,
+    "dimensions": null,
+    "materials": [],
+    "spaces": [],
+    "categories": [],
+    "collection": "bathroom",
+    "brand": "brauer",
+    "availability": null,
+    "series": "Circle",
+    "productType": "Waskommen",
+    "optionAxes": [
+      {
+        "key": "kleur",
+        "label": "Kleur",
+        "values": [
+          {
+            "value": "Hoogglans Wit",
+            "label": "Hoogglans Wit",
+            "image": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-CC36ROHW.jpg"
+          },
+          {
+            "value": "Mat Wit",
+            "label": "Mat Wit",
+            "image": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-CC36ROMW.jpg"
+          },
+          {
+            "value": "Mat Grijs",
+            "label": "Mat Grijs",
+            "image": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-CC36ROMG.jpg"
+          },
+          {
+            "value": "Mat zwart",
+            "label": "Mat zwart",
+            "image": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-CC36ROMZ.jpg"
+          },
+          {
+            "value": "Hoogglans Wit / Geborsteld goud",
+            "label": "Hoogglans Wit / Geborsteld goud",
+            "image": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-CC36ROHWGO.jpg"
+          },
+          {
+            "value": "Hoogglans Wit / Zilver",
+            "label": "Hoogglans Wit / Zilver",
+            "image": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-CC36ROHWZI.jpg"
+          },
+          {
+            "value": "Mat zwart / Geborsteld goud",
+            "label": "Mat zwart / Geborsteld goud",
+            "image": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-CC36ROMZGO.jpg"
+          },
+          {
+            "value": "Mat zwart / Silver",
+            "label": "Mat zwart / Silver",
+            "image": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-CC36ROMZZI.jpg"
+          }
+        ]
+      },
+      {
+        "key": "maat",
+        "label": "Maat",
+        "values": [
+          {
+            "value": "36 cm",
+            "label": "36 cm"
+          }
+        ]
+      },
+      {
+        "key": "vorm",
+        "label": "Vorm",
+        "values": [
+          {
+            "value": "Rond",
+            "label": "Rond"
+          }
+        ]
+      }
+    ],
+    "variantSkus": [
+      "BRA-WK-CC36ROHW",
+      "BRA-WK-CC36ROMW",
+      "BRA-WK-CC36ROMG",
+      "BRA-WK-CC36ROMZ",
+      "BRA-WK-CC36ROHWGO",
+      "BRA-WK-CC36ROHWZI",
+      "BRA-WK-CC36ROMZGO",
+      "BRA-WK-CC36ROMZZI"
+    ],
+    "variants": []
+  },
+  {
+    "id": -206869,
+    "name": "Waskom Dew",
+    "slug": "brauer-waskom-dew",
+    "sku": null,
+    "short": null,
+    "description": "De BRAUER Dew is een opbouwwaskom van keramiek. Kies de gewenste uitvoering en voeg naar wens een klikwaste en sifon in een eigen kleur toe.",
+    "descriptionI18n": {
+      "nl": "De BRAUER Dew is een opbouwwaskom van keramiek. Kies de gewenste uitvoering en voeg naar wens een klikwaste en sifon in een eigen kleur toe.",
+      "en": "The BRAUER Dew is a countertop basin made of ceramic. Choose your version and optionally add a click-clack waste and siphon in your preferred finishes.",
+      "de": "Das BRAUER Dew ist ein Aufsatzbecken aus Keramik. Wählen Sie Ihre Ausführung und ergänzen Sie auf Wunsch ein Click-Clack-Ablaufventil und einen Siphon in den gewünschten Farben.",
+      "es": "El BRAUER Dew es un lavabo sobre encimera de cerámica. Elige tu versión y añade, si lo deseas, una válvula click-clack y un sifón en los acabados que prefieras.",
+      "fr": "La BRAUER Dew est une vasque à poser en céramique. Choisissez votre version et ajoutez, si vous le souhaitez, une bonde clic-clac et un siphon dans les finitions de votre choix.",
+      "zh": "BRAUER Dew 是一款陶瓷台上盆。选择所需款式，还可选配不同颜色的弹跳下水器和存水弯。"
+    },
+    "additionalSizes": null,
+    "image": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-DE39RAHW.jpg",
+    "featured": false,
+    "dimensions": null,
+    "materials": [],
+    "spaces": [],
+    "categories": [],
+    "collection": "bathroom",
+    "brand": "brauer",
+    "availability": null,
+    "series": "Dew",
+    "productType": "Waskommen",
+    "optionAxes": [
+      {
+        "key": "kleur",
+        "label": "Kleur",
+        "values": [
+          {
+            "value": "Hoogglans Wit",
+            "label": "Hoogglans Wit",
+            "image": "https://kcsqmsmferruwnhsibxk.supabase.co/storage/v1/object/public/product-images/brauer/WK-DE39RAHW.jpg"
+          }
+        ]
+      },
+      {
+        "key": "maat",
+        "label": "Maat",
+        "values": [
+          {
+            "value": "39 cm",
+            "label": "39 cm"
+          },
+          {
+            "value": "50 cm",
+            "label": "50 cm"
+          }
+        ]
+      },
+      {
+        "key": "vorm",
+        "label": "Vorm",
+        "values": [
+          {
+            "value": "Rechthoekig",
+            "label": "Rechthoekig"
+          }
+        ]
+      }
+    ],
+    "variantSkus": [
+      "BRA-WK-DE39RAHW",
+      "BRA-WK-DE50RAHW"
+    ],
+    "variants": []
   }
 ];

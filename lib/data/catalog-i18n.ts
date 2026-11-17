@@ -89,6 +89,8 @@ const TERMEN: Record<string, Vertaling> = {
   "Fonteinbak": { en: "Cloakroom basin", de: "Handwaschbecken", es: "Lavamanos", fr: "Lave-mains", zh: "小盆" },
   "Wastafel": { en: "Washbasin", de: "Waschtisch", es: "Lavabo", fr: "Vasque", zh: "台盆" },
   "Topblad": { en: "Worktop", de: "Abdeckplatte", es: "Encimera", fr: "Plan de toilette", zh: "台面" },
+  "Hamerslag": { en: "Hammered", de: "Gehämmert", es: "Martillado", fr: "Martelé", zh: "锤纹" },
+  "Standaard": { en: "Standard", de: "Standard", es: "Estándar", fr: "Standard", zh: "标准" },
   "Waskom": { en: "Basin", de: "Aufsatzbecken", es: "Lavabo sobre encimera", fr: "Vasque à poser", zh: "台上盆" },
   "Meubelgreep": { en: "Handle", de: "Griff", es: "Tirador", fr: "Poignée", zh: "拉手" },
   "Tornado hangend toilet met bril": { en: "Tornado wall-hung toilet with seat", de: "Tornado Wand-WC mit Sitz", es: "Inodoro suspendido Tornado con asiento", fr: "WC suspendu Tornado avec abattant", zh: "Tornado 壁挂式马桶（含座圈）" },
@@ -212,7 +214,40 @@ const TERMEN: Record<string, Vertaling> = {
   "Voor handdoeken": { en: "For towels", de: "Für Handtücher", es: "Para toallas", fr: "Pour serviettes", zh: "毛巾用" },
   "Voor je toiletruimte": { en: "For the cloakroom", de: "Für das Gäste-WC", es: "Para el aseo", fr: "Pour les WC", zh: "卫生间用" },
   Overig: { en: "Other", de: "Sonstiges", es: "Otros", fr: "Divers", zh: "其他" },
+
+  /* ------------------------------------------- aangevuld nov. 2026 (SEO-ronde) */
+  Vorm: { en: "Shape", de: "Form", es: "Forma", fr: "Forme", zh: "形状" },
+  Houder: { en: "Holder", de: "Halter", es: "Soporte", fr: "Support", zh: "支架" },
+  glijstang: { en: "slide bar", de: "Brausestange", es: "barra de ducha", fr: "barre de douche", zh: "升降杆" },
+  Rechthoekig: { en: "Rectangular", de: "Rechteckig", es: "Rectangular", fr: "Rectangulaire", zh: "矩形" },
+  "Rechthoekig, afgerond": { en: "Rectangular, rounded", de: "Rechteckig, abgerundet", es: "Rectangular, redondeado", fr: "Rectangulaire, arrondi", zh: "圆角矩形" },
+  Ovaal: { en: "Oval", de: "Oval", es: "Ovalado", fr: "Ovale", zh: "椭圆形" },
+  Organisch: { en: "Organic", de: "Organisch", es: "Orgánico", fr: "Organique", zh: "有机形" },
+  "Zijdeglans Wit": { en: "Satin white", de: "Seidenglanz-Weiß", es: "Blanco satinado", fr: "Blanc satiné", zh: "缎光白" },
+  "Geborsteld zwart": { en: "Brushed black", de: "Gebürstetes Schwarz", es: "Negro cepillado", fr: "Noir brossé", zh: "拉丝黑" },
+  "Geborsteld aluminium": { en: "Brushed aluminium", de: "Gebürstetes Aluminium", es: "Aluminio cepillado", fr: "Aluminium brossé", zh: "拉丝铝" },
+  Aluminium: { en: "Aluminium", de: "Aluminium", es: "Aluminio", fr: "Aluminium", zh: "铝" },
+  Zilver: { en: "Silver", de: "Silber", es: "Plata", fr: "Argent", zh: "银色" },
+  Silver: { en: "Silver", de: "Silber", es: "Plata", fr: "Argent", zh: "银色" },
+  "Pastel roze": { en: "Pastel pink", de: "Pastellrosa", es: "Rosa pastel", fr: "Rose pastel", zh: "粉彩粉" },
+  "Pastel groen": { en: "Pastel green", de: "Pastellgrün", es: "Verde pastel", fr: "Vert pastel", zh: "粉彩绿" },
+  "Pastel blauw": { en: "Pastel blue", de: "Pastellblau", es: "Azul pastel", fr: "Bleu pastel", zh: "粉彩蓝" },
+  "Zwart frame": { en: "Black frame", de: "Schwarzer Rahmen", es: "Marco negro", fr: "Cadre noir", zh: "黑色边框" },
+  // SPC-vloeren: variantnaam = kleur.
+  "Licht eiken visgraat": { en: "Light oak herringbone", de: "Helle Eiche Fischgrät", es: "Roble claro espiga", fr: "Chêne clair point de Hongrie", zh: "浅橡木人字纹" },
+  "Gerookt eiken": { en: "Smoked oak", de: "Räuchereiche", es: "Roble ahumado", fr: "Chêne fumé", zh: "烟熏橡木" },
+  "Honing eiken": { en: "Honey oak", de: "Honigeiche", es: "Roble miel", fr: "Chêne miel", zh: "蜂蜜橡木" },
+  "Naturel eiken": { en: "Natural oak", de: "Eiche naturell", es: "Roble natural", fr: "Chêne naturel", zh: "原色橡木" },
+  "Greige eiken": { en: "Greige oak", de: "Eiche greige", es: "Roble greige", fr: "Chêne grège", zh: "灰米色橡木" },
+  "Natuur eiken": { en: "Nature oak", de: "Eiche Natur", es: "Roble natura", fr: "Chêne nature", zh: "自然橡木" },
+  "Grijs eiken": { en: "Grey oak", de: "Eiche grau", es: "Roble gris", fr: "Chêne gris", zh: "灰橡木" },
+  "Teak goudbruin": { en: "Golden-brown teak", de: "Teak goldbraun", es: "Teca marrón dorado", fr: "Teck brun doré", zh: "金棕柚木" },
+  "Greige eiken visgraat": { en: "Greige oak herringbone", de: "Eiche greige Fischgrät", es: "Roble greige espiga", fr: "Chêne grège point de Hongrie", zh: "灰米色橡木人字纹" },
+  "Zwart frame met ophangband": { en: "Black frame with hanging strap", de: "Schwarzer Rahmen mit Aufhängeband", es: "Marco negro con cinta para colgar", fr: "Cadre noir avec sangle de suspension", zh: "黑色边框带挂带" },
 };
+
+const MODEL: Vertaling = { en: "Model", de: "Modell", es: "Modelo", fr: "Modèle", zh: "型号" };
+const LADES: Vertaling = { en: "drawers", de: "Schubladen", es: "cajones", fr: "tiroirs", zh: "个抽屉" };
 
 /**
  * Eén term vertalen. Onbekend of Nederlands → het origineel, zodat er nooit
@@ -221,7 +256,18 @@ const TERMEN: Record<string, Vertaling> = {
 export function term(tekst: string | null | undefined, locale: string): string {
   if (!tekst) return "";
   if (locale === "nl") return tekst;
-  return TERMEN[tekst]?.[locale as Loc] ?? tekst;
+  const l = locale as Loc;
+  const direct = TERMEN[tekst]?.[l];
+  if (direct) return direct;
+  // Kleurcombinaties ("Honey / Mat zwart"): elk deel apart vertalen.
+  if (tekst.includes(" / ")) return tekst.split(" / ").map((d) => term(d, locale)).join(" / ");
+  // "Model A1", "Model B (35 cm)"
+  const model = tekst.match(/^Model (.+)$/);
+  if (model) return `${MODEL[l] ?? "Model"} ${model[1]}`;
+  // "3 lades"
+  const lades = tekst.match(/^(\d+) lades$/);
+  if (lades) return l === "zh" ? `${lades[1]} ${LADES.zh}` : `${lades[1]} ${LADES[l] ?? "lades"}`;
+  return tekst;
 }
 
 /**
@@ -353,17 +399,44 @@ const WOORDEN: Array<[string, Zin]> = [
   ["planchet", { en: "shelf", de: "Ablage", es: "estante", fr: "tablette", zh: "置物板" }],
   ["thermostaten", { en: "thermostats", de: "Thermostate", es: "termostatos", fr: "thermostats", zh: "恒温阀" }],
   ["rond", { en: "round", de: "rund", es: "redondo", fr: "rond", zh: "圆形" }],
+  ["inclusief in- en afbouwdelen", { en: "incl. concealed and trim parts", de: "inkl. Unterputz- und Fertigmontageteilen", es: "con cuerpo y embellecedores incluidos", fr: "corps et finitions inclus", zh: "含预埋与面板件" }],
+  ["zonder stijgbuis en beslag", { en: "without riser and fittings", de: "ohne Steigrohr und Beschläge", es: "sin barra ni accesorios", fr: "sans colonne ni accessoires", zh: "不含升降管及配件" }],
+  ["met normale en krachtige stand", { en: "with normal and power mode", de: "mit Normal- und Kraftstrahl", es: "con chorro normal e intenso", fr: "avec jet normal et puissant", zh: "带普通与强力模式" }],
+  ["met regendouche en krachtige stand", { en: "with rain and power mode", de: "mit Regen- und Kraftstrahl", es: "con chorro de lluvia e intenso", fr: "avec jet pluie et puissant", zh: "带雨淋与强力模式" }],
+  ["met waterval- en regendouche stand", { en: "with waterfall and rain mode", de: "mit Wasserfall- und Regenstrahl", es: "con chorro cascada y lluvia", fr: "avec jet cascade et pluie", zh: "带瀑布与雨淋模式" }],
+  ["inbouw wastafelkraan met gebogen uitloop en rozetten", { en: "concealed basin tap with curved spout and rosettes", de: "Unterputz-Waschtischarmatur mit gebogenem Auslauf und Rosetten", es: "grifo de lavabo empotrado con caño curvo y rosetas", fr: "robinet de lavabo encastré à bec courbé et rosaces", zh: "暗装弯管面盆龙头带装饰盖" }],
+  ["gebogen uitloop met rozet", { en: "curved spout with rosette", de: "gebogener Auslauf mit Rosette", es: "caño curvo con roseta", fr: "bec courbé avec rosace", zh: "弯管出水嘴带装饰盖" }],
+  ["hangend met glasklem", { en: "hanging, with glass clamp", de: "hängend mit Glasklemme", es: "colgante con pinza para vidrio", fr: "suspendue avec pince à verre", zh: "悬挂式带玻璃夹" }],
+  ["met geïntegreerde verlichting", { en: "with integrated lighting", de: "mit integrierter Beleuchtung", es: "con iluminación integrada", fr: "avec éclairage intégré", zh: "带集成照明" }],
+  ["los multifunctioneel rooster", { en: "separate multifunctional grate", de: "separater Multifunktionsrost", es: "rejilla multifuncional suelta", fr: "grille multifonction seule", zh: "单独多功能盖板" }],
+  ["3-standen handdouche", { en: "3-mode hand shower", de: "Handbrause mit 3 Strahlarten", es: "ducha de mano de 3 posiciones", fr: "douchette 3 jets", zh: "三档手持花洒" }],
+  ["staaf handdouche", { en: "stick hand shower", de: "Stabhandbrause", es: "ducha de mano tipo barra", fr: "douchette stick", zh: "棒式手持花洒" }],
+  ["3-weg inbouwthermostaat rechthoekig", { en: "3-way concealed thermostat, rectangular", de: "3-Wege-Unterputz-Thermostat, rechteckig", es: "termostato empotrado de 3 vías, rectangular", fr: "thermostat encastré 3 voies, rectangulaire", zh: "三路暗装恒温阀（矩形）" }],
+  ["3-weg", { en: "3-way", de: "3-Wege-", es: "de 3 vías", fr: "3 voies", zh: "三路" }],
+  ["rechthoekig", { en: "rectangular", de: "rechteckig", es: "rectangular", fr: "rectangulaire", zh: "矩形" }],
+  ["meubelset", { en: "furniture set", de: "Möbelset", es: "conjunto de muebles", fr: "ensemble de meubles", zh: "家具套装" }],
+  ["waskom", { en: "washbowl", de: "Aufsatzwaschbecken", es: "lavabo sobre encimera", fr: "vasque à poser", zh: "台上盆" }],
+  ["tbv", { en: "for", de: "für", es: "para", fr: "pour", zh: "适用于" }],
+  ["model", { en: "model", de: "Modell", es: "modelo", fr: "modèle", zh: "型号" }],
   ["met", { en: "with", de: "mit", es: "con", fr: "avec", zh: "带" }],
   ["en", { en: "and", de: "und", es: "y", fr: "et", zh: "和" }],
 ];
 const WOORDEN_SORTED = [...WOORDEN].sort((a, b) => b[0].length - a[0].length);
 
 export function vertaalZin(naam: string, locale: Loc): string {
+  // Elk vertaald stuk wordt eerst een placeholder (\uE000n\uE001) en pas aan
+  // het eind ingevuld. Zonder die afscherming vertaalde een kortere regel de
+  // al vertaalde tekst opnieuw: "montaje en pared" werd "montaje y pared".
+  const stukken: string[] = [];
   let t = ` ${naam} `;
   for (const [nl, v] of WOORDEN_SORTED) {
     const re = new RegExp(`(?<![\\p{L}\\d-])${nl.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}(?![\\p{L}\\d-])`, "giu");
-    t = t.replace(re, ` ${v[locale] ?? nl} `);
+    t = t.replace(re, () => {
+      stukken.push(v[locale] ?? nl);
+      return ` \uE000${stukken.length - 1}\uE001 `;
+    });
   }
+  t = t.replace(/\uE000(\d+)\uE001/g, (_, i) => stukken[Number(i)]);
   t = t.replace(/\s+/g, " ").trim();
   return t ? t[0].toUpperCase() + t.slice(1) : naam;
 }

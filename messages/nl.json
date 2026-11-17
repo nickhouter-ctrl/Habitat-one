@@ -1,8 +1,8 @@
 {
   "meta": {
     "siteName": "Habitat One",
-    "title": "Habitat One — Transparant bouwen & materialen in Jávea/Xàbia",
-    "description": "Habitat One is een experience center voor innovatieve, hoogwaardige bouwmaterialen in Jávea/Xàbia. Volledige transparantie over producten, leveranciers, prijzen en marges — plus een vertrouwd netwerk van architecten, aannemers, advocaten en gestors."
+    "title": "Bouwmaterialen in Jávea/Xàbia — Habitat One",
+    "description": "Bouwmaterialen kopen in Jávea/Xàbia aan de Costa Blanca: showroom met flexibele steen, SPC-vloeren, wandbekleding, Brauer-kranen en meer. Transparante prijzen, op afspraak."
   },
   "nav": {
     "home": "Home",
@@ -22,6 +22,7 @@
     "openMenu": "Menu openen",
     "searchPlaceholder": "Zoek producten, collecties, ruimtes…",
     "location": "Locatie",
+    "buildingMaterials": "Bouwmaterialen in Jávea",
     "inspiration": "Inspiratie",
     "inspEvents": "Evenementen",
     "inspInspireren": "Inspireren",
@@ -60,6 +61,7 @@
     "scroll": "Scroll",
     "badge": "Experience center · Jávea/Xàbia, Costa Blanca",
     "title": "See, Feel & Experience.",
+    "h1": "Bouwmaterialen in Jávea/Xàbia · Costa Blanca",
     "subtitle": "Habitat One is een experience center voor innovatieve, hoogwaardige bouwmaterialen. Zien, voelen en vergelijken — met volledige transparantie over producten, leveranciers, prijzen en marges, en een vertrouwd netwerk dat je hele project ondersteunt.",
     "ctaPrimary": "Ontdek de materialen"
   },
@@ -267,6 +269,30 @@
     "featured": "Uitgelicht",
     "colour": "Kleuren",
     "i18n": {
+      "water-vapour-fireplace-700": {"name":"Waterdamp-sfeerhaard 700 mm — mat zwart","short":"Waterdamp-sfeerhaard · 70 cm breed","description":"Waterdamp-sfeerhaard met een levensechte 3D-vlam (waternevel + LED), 128 vlamkleuren en bediening via app. Geen rook, geen warmte — pure sfeer. Afwerking mat zwart. 230V."},
+      "water-vapour-fireplace-800": {"name":"Waterdamp-sfeerhaard 800 mm — mat zwart","short":"Waterdamp-sfeerhaard · 80 cm breed","description":"Waterdamp-sfeerhaard met een levensechte 3D-vlam (waternevel + LED), 128 vlamkleuren en bediening via app. Geen rook, geen warmte — pure sfeer. Afwerking mat zwart. 230V."},
+      "water-vapour-fireplace-1000": {"name":"Waterdamp-sfeerhaard 1000 mm — mat zwart","short":"Waterdamp-sfeerhaard · 100 cm breed","description":"Waterdamp-sfeerhaard met een levensechte 3D-vlam (waternevel + LED), 128 vlamkleuren en bediening via app. Geen rook, geen warmte — pure sfeer. Afwerking mat zwart. 230V."},
+      "water-vapour-fireplace-1200": {"name":"Waterdamp-sfeerhaard 1200 mm — mat zwart","short":"Waterdamp-sfeerhaard · 120 cm breed","description":"Waterdamp-sfeerhaard met een levensechte 3D-vlam (waternevel + LED), 128 vlamkleuren en bediening via app. Geen rook, geen warmte — pure sfeer. Afwerking mat zwart. 230V."},
+      "water-vapour-fireplace-1500": {"name":"Waterdamp-sfeerhaard 1500 mm — mat zwart","short":"Waterdamp-sfeerhaard · 150 cm breed","description":"Waterdamp-sfeerhaard met een levensechte 3D-vlam (waternevel + LED), 128 vlamkleuren en bediening via app. Geen rook, geen warmte — pure sfeer. Afwerking mat zwart. 230V."},
+      "water-vapour-fireplace-1800": {"name":"Waterdamp-sfeerhaard 1800 mm — mat zwart","short":"Waterdamp-sfeerhaard · 180 cm breed","description":"Waterdamp-sfeerhaard met een levensechte 3D-vlam (waternevel + LED), 128 vlamkleuren en bediening via app. Geen rook, geen warmte — pure sfeer. Afwerking mat zwart. 230V."},
+      "water-vapour-fireplace-2000": {"name":"Waterdamp-sfeerhaard 2000 mm — mat zwart","short":"Waterdamp-sfeerhaard · 200 cm breed","description":"Waterdamp-sfeerhaard met een levensechte 3D-vlam (waternevel + LED), 128 vlamkleuren en bediening via app. Geen rook, geen warmte — pure sfeer. Afwerking mat zwart. 230V."},
+      "water-vapour-fireplace-2500": {"name":"Waterdamp-sfeerhaard 2500 mm — mat zwart","short":"Waterdamp-sfeerhaard · 250 cm breed","description":"Waterdamp-sfeerhaard met een levensechte 3D-vlam (waternevel + LED), 128 vlamkleuren en bediening via app. Geen rook, geen warmte — pure sfeer. Afwerking mat zwart. 230V."},
+      "water-vapour-fireplace-3000": {"name":"Waterdamp-sfeerhaard 3000 mm — mat zwart","short":"Waterdamp-sfeerhaard · 300 cm breed","description":"Waterdamp-sfeerhaard met een levensechte 3D-vlam (waternevel + LED), 128 vlamkleuren en bediening via app. Geen rook, geen warmte — pure sfeer. Afwerking mat zwart. 230V."},
+      "magnetic-track-floodlight": {"description":"Ultra Thin Magnetic Track-systeem — 3000K · DC48V · Sanan LED · CRI>90 · 120°.","name":"Magneetrail floodlight"},
+      "magnetic-track-grille-light": {"description":"Ultra Thin Magnetic Track-systeem — 3000K · DC48V · Sanan LED · CRI>90 · 24°.","name":"Magneetrail grille-lamp"},
+      "magnetic-track-honeycomb-grille-light": {"description":"Ultra Thin Magnetic Track-systeem — 3000K · DC48V · Sanan LED · CRI>90 · 24°.","name":"Magneetrail honingraat-grillelamp"},
+      "magnetic-track-folding-floodlight": {"description":"Ultra Thin Magnetic Track-systeem — 3000K · DC48V · Sanan LED · CRI>90 · 120°.","name":"Magneetrail kantelbare floodlight"},
+      "magnetic-track-folding-grille-light": {"description":"Ultra Thin Magnetic Track-systeem — 3000K · DC48V · Sanan LED · CRI>90 · 24°.","name":"Magneetrail kantelbare grille-lamp"},
+      "magnetic-track-folding-honeycomb-grille": {"description":"Ultra Thin Magnetic Track-systeem — 3000K · DC48V · Sanan LED · CRI>90 · 24°.","name":"Magneetrail kantelbare honingraat-grille"},
+      "magnetic-track-spotlight": {"description":"Ultra Thin Magnetic Track-systeem — 3000K · DC48V · Sanan LED · CRI>90 · 24°.","name":"Magneetrail spot"},
+      "magnetic-track-double-spotlight": {"description":"Ultra Thin Magnetic Track-systeem — 3000K · DC48V · Sanan LED · CRI>90 · 24° · leverbaar in wit en zwart.","name":"Magneetrail dubbele spot"},
+      "magnetic-track-flexible-light": {"description":"Ultra Thin Magnetic Track-systeem — 3000K · DC48V · Sanan LED · CRI>90 · 360°.","name":"Magneetrail flexibele lichtlijn"},
+      "power-supply-220v-dc48v": {"description":"Ultra Thin Magnetic Track-systeem — in 180-245V · uit DC48V · leverbaar in wit en zwart.","name":"Voeding 220V → DC48V"},
+      "ultra-thin-surface-mounted-track": {"description":"Ultra Thin Magnetic Track-systeem.","name":"Ultradunne opbouwrail"},
+      "track-connector": {"description":"Ultra Thin Magnetic Track-systeem — opbouw.","name":"Railkoppelstuk"},
+      "magnetic-track-pendant-light": {"description":"Ultra Thin Magnetic Track-systeem — 3000K · DC48V · Sanan LED · CRI>90 · 24°.","name":"Magneetrail hanglamp"},
+      "wire-cover-box": {"description":"Ultra Thin Magnetic Track-systeem.","name":"Kabelafdekdoos"},
+      "track-feed-box-5a": {"description":"Ultra Thin Magnetic Track-systeem — 5A.","name":"Railvoedingsdoos 5A"},
       "shower-tray-drainage-match-with-the-shower-trays-1765881447305": {
         "name": "Douchebak-afvoer",
         "short": "Douchebakafvoer, passend bij de douchebakken."
@@ -1190,7 +1216,7 @@
     "errorEmail": "Voer een geldig e-mailadres in.",
     "infoTitle": "Habitat One",
     "addressLabel": "Showroom & studio",
-    "address": "Camí de la Fontana 3, Locales 2, 3 en 5, 03730 Jávea/Xàbia (Alicante), Spanje",
+    "address": "Camí de la Fontana 3, Locales 2, 3 y 5, 03730 Jávea/Xàbia (Alicante), Spanje",
     "phoneLabel": "Telefoon",
     "emailLabel": "E-mail",
     "hoursLabel": "Openingstijden",
@@ -1292,6 +1318,8 @@
     "eyebrow": "Waar je ons vindt",
     "title": "Onze locatie in Jávea/Xàbia",
     "intro": "Het Habitat One experience center ligt in het hart van Jávea/Xàbia, aan de Costa Blanca. Kom langs om materialen in het echt te zien, voelen en vergelijken — met gratis parkeren voor de deur.",
+    "metaTitle": "Showroom bouwmaterialen in Jávea/Xàbia — adres & bezoek",
+    "metaDescription": "Showroom voor bouwmaterialen aan de Camí de la Fontana 3, Jávea/Xàbia (Alicante). Gratis parkeren, bezoek op afspraak van maandag tot zaterdag.",
     "addressTitle": "Adres",
     "hoursTitle": "Bezoek op afspraak",
     "gettingHereTitle": "Hoe kom je hier",
@@ -2228,6 +2256,7 @@
     "empty": "Geen producten in deze combinatie.",
     "moreInfo": "merkinformatie",
     "brauerTitle": "BRAUER bij Habitat One",
+    "brauerMetaTitle": "BRAUER-kranen & badkamermeubels in Jávea (Xàbia)",
     "brauerLead": "Kranen, douchegoten, badkamermeubels en glas in zes afwerkingen — van chroom en mat zwart tot geborsteld koper, goud, gunmetal en RVS. Kies een serie en een kleur, en trek die door over de hele badkamer.",
     "brauerStoryTitle": "Over BRAUER",
     "brauerStory": "BRAUER is een van oorsprong Duits merk uit het Ruhrgebied dat sinds 2020 in Nederlandse handen is, met een vestiging in Tiel. De kranen worden gemaakt van massief messing met een extra nikkellaag, afgewerkt met een hoogwaardige PVD-coating die de kleur dieper maakt en de kraan sterker. Binnenwerk en perlators komen van Kerox, Neoperl en Vernet.",
@@ -2351,5 +2380,98 @@
     "cta": "Bekijk Flexible Stone",
     "beursloopTitle": "De beursloop",
     "beursloopText": "De film die de hele dag op onze stand draaide: het assortiment, de toepassingen en de sfeer."
+  },
+  "basinAccessories": {
+    "title": "Maak je waskom compleet",
+    "intro": "Voeg naar wens een klikwaste en sifon toe. Kies voor elk onderdeel de gewenste kleur.",
+    "waste": "Klikwaste",
+    "siphon": "Sifon",
+    "none": "Niet toevoegen",
+    "selected": "De waskom en {count, plural, one {het gekozen accessoire worden} other {de # gekozen accessoires worden}} als aparte artikelen aan je offerte toegevoegd."
+  },
+  "localSeo": {
+    "metaTitle": "Bouwmaterialen kopen in Jávea (Xàbia), Costa Blanca",
+    "metaDescription": "Bouwmaterialen in Jávea/Xàbia: flexibele steen, SPC-vloeren, wandpanelen, deuren, sfeerhaarden en Brauer-kranen. Showroom aan de Camí de la Fontana 3. Bezoek op afspraak.",
+    "breadcrumb": "Bouwmaterialen in Jávea",
+    "eyebrow": "Jávea/Xàbia · Marina Alta · Costa Blanca",
+    "h1": "Bouwmaterialen in Jávea (Xàbia)",
+    "intro": "Habitat One is een leverancier van bouwmaterialen en afwerking met een eigen showroom in Jávea/Xàbia. Hier zie, voel en vergelijk je materialen voordat je kiest — met transparante prijzen en advies voor particulieren, aannemers, verbouwers en architecten aan de hele Costa Blanca.",
+    "ctaVisit": "Plan je bezoek",
+    "ctaDirections": "Routebeschrijving",
+    "whyTitle": "Waarom je bouwmaterialen bij Habitat One",
+    "why": [
+      {
+        "t": "Eerst zien en voelen",
+        "d": "Echte stalen en complete panelen in onze showroom in Jávea. Geen afwerking kiezen op basis van alleen een foto."
+      },
+      {
+        "t": "Transparante prijzen",
+        "d": "Je ziet waar elk materiaal vandaan komt, wat het kost en hoe onze prijs is opgebouwd. Geen verrassingen in de offerte."
+      },
+      {
+        "t": "Eén aanspreekpunt voor je project",
+        "d": "Materialen voor vloer, wand, badkamer en buiten, plus een vertrouwd netwerk van architecten, aannemers, advocaten en gestors."
+      }
+    ],
+    "rangeTitle": "Wat je bij ons vindt",
+    "rangeIntro": "Een selectie bouwmaterialen en afwerkingen van fabrikanten die we goed kennen, geschikt voor het mediterrane klimaat.",
+    "range": {
+      "wall-panels": "Flexibele steen: dunne platen natuursteen voor gevels, binnenwanden en badkamers.",
+      "spc-vloeren": "Waterdichte, stabiele SPC-vloeren die je eenvoudig over de bestaande vloer legt.",
+      "acrylpanelen": "Acrylpanelen voor badkamer en keuken: voegloos, hygiënisch en makkelijk schoon te houden.",
+      "backer-boards": "XPS-bouwplaten om te betegelen, waterdicht te maken en douches, bankjes en meubels te bouwen.",
+      "doors": "Binnendeuren en deurbeslag.",
+      "sfeerhaarden": "Sfeerhaarden en kachels voor binnen en buiten.",
+      "verlichting": "Verlichting voor binnen en buiten.",
+      "schakelmateriaal": "Design schakelaars en stopcontacten.",
+      "bloempotten": "Bloempotten voor terras, tuin en patio.",
+      "bathroom": "Kranen, douches en badkameraccessoires van Brauer."
+    },
+    "audienceTitle": "Voor particulieren en professionals",
+    "audience": [
+      {
+        "t": "Particulieren",
+        "d": "Verbouw of bouw je in Jávea? Neem je plattegrond of foto's mee en we vergelijken samen de opties — in het Nederlands, Engels, Spaans of Duits."
+      },
+      {
+        "t": "Aannemers en verbouwers",
+        "d": "Laat je klanten de materialen in de showroom zien en vraag een offerte per project aan."
+      },
+      {
+        "t": "Architecten en interieurontwerpers",
+        "d": "Technische fiches, stalen en een plek om afwerkingen aan je klanten te presenteren."
+      }
+    ],
+    "areaTitle": "Werkgebied",
+    "areaText": "Onze showroom staat in Jávea/Xàbia. We werken voor klanten en professionals in de hele Marina Alta en aan de Costa Blanca, onder meer in:",
+    "visitTitle": "Bezoek onze showroom in Jávea",
+    "visitText": "Camí de la Fontana 3, Locales 2, 3 y 5, 03730 Jávea/Xàbia (Alicante). Gratis parkeren voor de deur. Bezoek op afspraak, van maandag tot zaterdag.",
+    "faqTitle": "Veelgestelde vragen",
+    "faq": [
+      {
+        "q": "Waar koop ik bouwmaterialen in Jávea?",
+        "a": "Bij Habitat One, Camí de la Fontana 3 in Jávea/Xàbia. In onze showroom zie en vergelijk je flexibele steen, SPC-vloeren, acrylpanelen, XPS-platen, deuren, sfeerhaarden, verlichting en Brauer-kranen. Bezoek is op afspraak."
+      },
+      {
+        "q": "Welke bouwmaterialen leveren jullie?",
+        "a": "Vooral afwerkingsmaterialen voor wanden, vloeren, badkamers en buiten: flexibele steen, SPC-vloeren, acrylpanelen, XPS-tegelplaten, deuren, sfeerhaarden, verlichting, schakelmateriaal, bloempotten en Brauer-kranen."
+      },
+      {
+        "q": "Werken jullie ook met aannemers en architecten?",
+        "a": "Ja. Aannemers, verbouwers, architecten en interieurontwerpers kunnen met hun klanten de showroom bezoeken, stalen en technische fiches opvragen en een offerte per project aanvragen."
+      },
+      {
+        "q": "Moet ik een afspraak maken voor de showroom?",
+        "a": "Ja, een bezoek is altijd op afspraak, van maandag tot zaterdag. Zo hebben we alle tijd voor jouw project. Plan online of bel ons."
+      },
+      {
+        "q": "Werken jullie ook buiten Jávea?",
+        "a": "Ja. We werken in de hele Marina Alta en aan de Costa Blanca, onder meer in Dénia, Benitachell, Moraira, Teulada, Benissa, Calpe, Pedreguer en Gata de Gorgos."
+      },
+      {
+        "q": "Hoe werken jullie prijzen?",
+        "a": "Volledig transparant: we laten zien waar elk materiaal vandaan komt, wat het kost en hoe onze prijs is opgebouwd. Vraag vrijblijvend een offerte aan voor je project."
+      }
+    ]
   }
 }

@@ -11,12 +11,14 @@ export function ProductQuoteActions({
   sku,
   image = null,
   labels,
+  additionalItems = [],
 }: {
   slug: string;
   name: string;
   variant?: string | null;
   sku: string | null;
   image?: string | null;
+  additionalItems?: Array<{ slug: string; name: string; variant: string | null; sku: string; image: string | null }>;
   labels: {
     enquire: string;
     addToQuote: string;
@@ -25,14 +27,20 @@ export function ProductQuoteActions({
 }) {
   const { addItem, hasVariant, openQuote } = useQuote();
   const item = { slug, name, variant, sku, image };
-  const added = hasVariant(item);
+  const selectedItems = [item, ...additionalItems];
+  const added = selectedItems.every(hasVariant);
+  const addSelection = () => {
+    for (const selected of selectedItems) {
+      if (!hasVariant(selected)) addItem(selected);
+    }
+  };
   return (
     <div className="flex flex-wrap items-center gap-3">
       <Magnetic>
         <button
           type="button"
           onClick={() => {
-            if (!added) addItem(item);
+            addSelection();
             openQuote();
           }}
           className="btn btn-primary"
@@ -43,7 +51,7 @@ export function ProductQuoteActions({
       </Magnetic>
       <button
         type="button"
-        onClick={() => added ? openQuote() : addItem(item)}
+        onClick={() => added ? openQuote() : addSelection()}
         className="btn btn-ghost"
       >
         {added ? <Check className="h-4 w-4" /> : <Plus className="h-4 w-4" />}

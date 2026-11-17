@@ -17,11 +17,14 @@ export const localBusinessJsonLd: Record<string, unknown> = {
   "@context": "https://schema.org",
   // Bewust geen winkeltype: Habitat One is een experience center voor
   // bouwmaterialen en projecten, geen meubelwinkel (zie ook footer.independence).
-  "@type": "LocalBusiness",
+  // HomeAndConstructionBusiness = bouw/renovatie-bedrijf; past bij
+  // "proveedor de materiales de construcción" zonder winkel- of meubeltype.
+  "@type": ["LocalBusiness", "HomeAndConstructionBusiness"],
   "@id": "https://www.habitat-one.com/#business",
   name: "Habitat One",
+  alternateName: "Habitat One Xàbia",
   description:
-    "Independent building materials and project experience centre in Jávea, Spain. Products are supplied under the trade marks of their respective manufacturers. Not affiliated with Habitat International S.A. or the HABITAT furniture retail group.",
+    "Independent building materials supplier and showroom in Xàbia/Jávea (Alicante), Spain. Proveedor de materiales de construcción en Xàbia. Products are supplied under the trade marks of their respective manufacturers. Not affiliated with Habitat International S.A. or the HABITAT furniture retail group.",
   url: "https://www.habitat-one.com",
   image: "https://www.habitat-one.com/opengraph-image",
   logo: "https://www.habitat-one.com/logo-habitat.png",
@@ -32,7 +35,7 @@ export const localBusinessJsonLd: Record<string, unknown> = {
   priceRange: "€€€",
   address: {
     "@type": "PostalAddress",
-    streetAddress: "Camí de la Fontana 3, Locales 2, 3 en 5",
+    streetAddress: "Camí de la Fontana 3, Locales 2, 3 y 5",
     addressLocality: "Jávea (Xàbia)",
     postalCode: "03730",
     addressRegion: "Alicante",
@@ -43,7 +46,28 @@ export const localBusinessJsonLd: Record<string, unknown> = {
     latitude: 38.795,
     longitude: 0.1655,
   },
-  areaServed: { "@type": "Place", name: "Costa Blanca" },
+  // Plaatsen waar klanten vandaan komen — helpt bij "… en Xàbia/Dénia/Moraira".
+  areaServed: [
+    "Xàbia",
+    "Jávea",
+    "Dénia",
+    "El Poble Nou de Benitatxell",
+    "Moraira",
+    "Teulada",
+    "Benissa",
+    "Calp",
+    "Pedreguer",
+    "Gata de Gorgos",
+    "Costa Blanca",
+  ].map((name) => ({ "@type": "Place", name })),
+  knowsAbout: [
+    "Materiales de construcción",
+    "Building materials",
+    "Flexible stone wall cladding",
+    "SPC flooring",
+    "Bathroom taps and fittings",
+    "Renovation in Spain",
+  ],
   // De site draait op zes talen sinds juli 2026.
   knowsLanguage: ["en", "nl", "es", "de", "fr", "zh"],
   // Social/profielen die Google aan dit bedrijf koppelt (alleen echte URL's).

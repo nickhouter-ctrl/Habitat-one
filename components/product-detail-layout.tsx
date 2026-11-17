@@ -8,6 +8,8 @@ import { ArrowUpRight, CalendarDays, ChevronDown, ChevronLeft, ChevronRight, Ima
 import { PLANTER_SIZES, type CatalogProduct } from "@/lib/data/catalog";
 import { Link } from "@/i18n/navigation";
 import { ProductQuoteActions } from "@/components/product-quote-actions";
+import { BasinQuoteActions } from "@/components/basin-quote-actions";
+import type { BasinAccessory } from "@/lib/data/basin-accessories";
 import { PriceTag } from "@/components/account/price-tag";
 import { brandOf } from "@/lib/data/brands";
 import { term, productName } from "@/lib/data/catalog-i18n";
@@ -32,6 +34,7 @@ export interface ProductDetailLayoutProps {
   variantVideos?: Record<string, string | string[]>;
   /** Keuzes van een merkproduct: welke combinatie hoort bij welke artikelcode. */
   combinations?: Array<{ sku: string; options: Record<string, string>; image?: string | null; images?: string[] | null; drawing?: string | null; drawingImage?: string | null; dim?: string | null; availability?: "stock" | "order_only" | null; availableFrom?: string | null }>;
+  basinAccessories?: BasinAccessory[];
   labels: {
     aboutThisProduct: string;
     specifications: string;
@@ -100,9 +103,11 @@ export function ProductDetailLayout({
   spaceList,
   variantVideos,
   combinations,
+  basinAccessories,
   labels,
 }: ProductDetailLayoutProps) {
   const t = useTranslations("products");
+  const QuoteActions = basinAccessories?.length ? BasinQuoteActions : ProductQuoteActions;
   const tb = useTranslations("brands");
   // Build the variant list (only those that actually have imagery)
   const withImages = product.variants.filter((v) => v.images.length > 0);
@@ -338,7 +343,7 @@ export function ProductDetailLayout({
                 ) : (
                   <Image
                     src={current.src}
-                    alt={`${name}${activeVariant?.name ? ` — ${activeVariant.name}` : ""}`}
+                    alt={`${name}${activeVariant?.name ? ` — ${term(activeVariant.name, locale)}` : ""}`}
                     fill
                     priority
                     sizes="(max-width:1024px) 100vw, 60vw"
@@ -692,7 +697,7 @@ export function ProductDetailLayout({
                         style={{ backgroundColor: v.colorHex ?? "transparent" }}
                       />
                       <span className="min-w-0 text-[0.78rem] font-medium leading-snug text-ink">
-                        {v.name || "Variant"}
+                        {v.name ? term(v.name, locale) : "Variant"}
                       </span>
                     </button>
                   );
@@ -736,7 +741,7 @@ export function ProductDetailLayout({
                       />
                     )}
                     <span className="min-w-0 text-[0.78rem] font-medium leading-snug text-ink">
-                      {v.name || "Variant"}
+                      {v.name ? term(v.name, locale) : "Variant"}
                     </span>
                   </button>
                 );
@@ -749,7 +754,9 @@ export function ProductDetailLayout({
         <div className="mt-10 border-t border-ink/15 pt-8">
           {/* De gekozen uitvoering (kleur, model …) gaat als eigen regel met eigen artikelnummer naar de offerte,
               zodat de bestelling precies klopt en een andere uitvoering apart toegevoegd kan worden. */}
-          <ProductQuoteActions
+          <QuoteActions
+            key={product.slug}
+            accessories={basinAccessories ?? []}
             slug={product.slug}
             name={name}
             variant={gekozenCombinatie ? (optionAxes ?? []).map((a) => { const w = a.values.find((v) => v.value === keuze[a.key]); return term(w?.label ?? keuze[a.key] ?? "", locale); }).filter(Boolean).join(" · ") : activeVariant?.name ?? null}

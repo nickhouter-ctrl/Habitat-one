@@ -16,13 +16,18 @@ export async function generateMetadata({
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "location" });
   return {
-    alternates: seoAlternates(locale, "/location"), title: t("title"), description: t("intro") };
+    alternates: seoAlternates(locale, "/location"),
+    // Lokale zoekterm voorop; de layout-template plakt er "· Habitat One" achter.
+    title: t("metaTitle"),
+    description: t("metaDescription"),
+  };
 }
 
 export default async function LocationPage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
   setRequestLocale(locale);
   const t = await getTranslations("location");
+  const tn = await getTranslations("nav");
 
   return (
     <>
@@ -35,6 +40,10 @@ export default async function LocationPage({ params }: { params: Promise<{ local
           <Link href="/showroom" className="btn btn-outline-light">
             {t("bookButton")}
             <CalendarCheck className="h-4 w-4" />
+          </Link>
+          <Link href="/building-materials-javea" className="btn btn-outline-light">
+            {tn("buildingMaterials")}
+            <ArrowUpRight className="h-4 w-4" />
           </Link>
         </div>
       </PageHeader>

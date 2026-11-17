@@ -47,6 +47,8 @@ function ownImage(src: string | null | undefined): string[] {
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const staticPaths: { path: string; priority: number; freq: MetadataRoute.Sitemap[number]["changeFrequency"] }[] = [
     { path: "/", priority: 1.0, freq: "weekly" },
+    // Lokale landingspagina voor "materiales de construcción en Xàbia".
+    { path: "/building-materials-javea", priority: 0.9, freq: "monthly" },
     { path: "/products", priority: 0.9, freq: "weekly" },
     { path: "/products/all", priority: 0.8, freq: "weekly" },
     // Badkamer en accessoires wonen op de Brauer-merkpagina.
