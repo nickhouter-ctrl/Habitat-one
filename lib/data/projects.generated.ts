@@ -235,7 +235,18 @@ export const catalogProjects: CatalogProject[] = [
       "/projects/wip/26.jpg",
       "/projects/wip/22.jpg",
       "/projects/wip/25.jpg",
-      "/projects/wip/55.jpg"
+      "/projects/wip/55.jpg",
+      "/projects/wip/54.jpg",
+      "/projects/wip/56.jpg",
+      "/projects/wip/53.jpg",
+      "/projects/wip/48.jpg",
+      "/projects/wip/49.jpg",
+      "/projects/wip/52.jpg",
+      "/projects/wip/166.jpg",
+      "/projects/wip/167.jpg",
+      "/projects/wip/168.jpg",
+      "/projects/wip/169.jpg",
+      "/projects/wip/170.jpg"
     ],
     "products": [
       "travertine",
