@@ -132,6 +132,8 @@
     "completion_date": "2026-11-24",
     "architectural_style": "Mediterranean",
     "meta_title": "Sea-view Villa Cap Negre",
-    "meta_description": "A complete renovation of a sea-view home in Jávea: new floors, exposed wooden beams, rooms that open up to the sea and a brand-new pool."
+    "meta_description": "A complete renovation of a sea-view home in Jávea: new floors, exposed wooden beams, rooms that open up to the sea and a brand-new pool.",
+    "gallery_limit": 40,
+    "gallery_sort": "sort_order"
   }
 ]
