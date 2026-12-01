@@ -64,7 +64,7 @@ Localised variants live under `/nl/...`, `/es/...`, `/de/...`.
   images, from `product_variants` / `product_variant_images`) and frozen into
   `lib/data/products.generated.ts`. Card thumbnails in `public/products/`, per-variant images in
   `public/products/v/`. Regenerate everything with `node tmp-data/gen2.mjs`.
-- **Projects** — the real Habitat One projects (`wip_projects` / `wip_images`): Montgó, Townhouse
+- **Projects** — the real Habitat One projects (`wip_projects` / `wip_images`): Townhouse
   Benissa, Vila Yojosa, Benissa Renovation Villa, Oliva Boutique Hotel. Before/after pairs are derived
   from `renovation`-tagged vs `result`-tagged photos in `public/projects/wip/`. → `lib/data/projects.generated.ts`.
 - **Materials, spaces, categories** — from the catalogue → `lib/data/*.generated.ts`. Images in

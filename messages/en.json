@@ -269,30 +269,87 @@
     "featured": "Featured",
     "colour": "Colours",
     "i18n": {
-      "spc-vloer-licht-eiken-visgraat": {"name":"SPC floor Light oak herringbone","description":"SPC floor with a wood look in light oak herringbone. Wear-resistant, waterproof and easy to install — suitable for homes and commercial spaces."},
-      "spc-vloer-gerookt-eiken": {"name":"SPC floor Smoked oak","description":"SPC floor with a wood look in smoked oak. Wear-resistant, waterproof and easy to install — suitable for homes and commercial spaces."},
-      "spc-vloer-honing-eiken": {"name":"SPC floor Honey oak","description":"SPC floor with a wood look in honey oak. Wear-resistant, waterproof and easy to install — suitable for homes and commercial spaces."},
-      "spc-vloer-naturel-eiken": {"name":"SPC floor Natural oak","description":"SPC floor with a wood look in natural oak. Wear-resistant, waterproof and easy to install — suitable for homes and commercial spaces."},
-      "spc-vloer-greige-eiken": {"name":"SPC floor Greige oak","description":"SPC floor with a wood look in greige oak. Wear-resistant, waterproof and easy to install — suitable for homes and commercial spaces."},
-      "spc-vloer-natuur-eiken": {"name":"SPC floor Nature oak","description":"SPC floor with a wood look in nature oak. Wear-resistant, waterproof and easy to install — suitable for homes and commercial spaces."},
-      "spc-vloer-grijs-eiken": {"name":"SPC floor Grey oak","description":"SPC floor with a wood look in grey oak. Wear-resistant, waterproof and easy to install — suitable for homes and commercial spaces."},
-      "spc-vloer-teak-goudbruin": {"name":"SPC floor Golden-brown teak","description":"SPC floor with a wood look in golden-brown teak. Wear-resistant, waterproof and easy to install — suitable for homes and commercial spaces."},
-      "spc-vloer-greige-eiken-visgraat": {"name":"SPC floor Greige oak herringbone","description":"SPC floor with a wood look in greige oak herringbone. Wear-resistant, waterproof and easy to install — suitable for homes and commercial spaces."},
-      "magnetic-track-floodlight": {"description":"Ultra Thin Magnetic Track system — 3000K · DC48V · Sanan LED · CRI>90 · 120°."},
-      "magnetic-track-grille-light": {"description":"Ultra Thin Magnetic Track system — 3000K · DC48V · Sanan LED · CRI>90 · 24°."},
-      "magnetic-track-honeycomb-grille-light": {"description":"Ultra Thin Magnetic Track system — 3000K · DC48V · Sanan LED · CRI>90 · 24°."},
-      "magnetic-track-folding-floodlight": {"description":"Ultra Thin Magnetic Track system — 3000K · DC48V · Sanan LED · CRI>90 · 120°."},
-      "magnetic-track-folding-grille-light": {"description":"Ultra Thin Magnetic Track system — 3000K · DC48V · Sanan LED · CRI>90 · 24°."},
-      "magnetic-track-folding-honeycomb-grille": {"description":"Ultra Thin Magnetic Track system — 3000K · DC48V · Sanan LED · CRI>90 · 24°."},
-      "magnetic-track-spotlight": {"description":"Ultra Thin Magnetic Track system — 3000K · DC48V · Sanan LED · CRI>90 · 24°."},
-      "magnetic-track-double-spotlight": {"description":"Ultra Thin Magnetic Track system — 3000K · DC48V · Sanan LED · CRI>90 · 24° · available in white and black."},
-      "magnetic-track-flexible-light": {"description":"Ultra Thin Magnetic Track system — 3000K · DC48V · Sanan LED · CRI>90 · 360°."},
-      "power-supply-220v-dc48v": {"description":"Ultra Thin Magnetic Track system — input 180-245V · output DC48V · available in white and black."},
-      "ultra-thin-surface-mounted-track": {"description":"Ultra Thin Magnetic Track system."},
-      "track-connector": {"description":"Ultra Thin Magnetic Track system — surface-mounted."},
-      "magnetic-track-pendant-light": {"description":"Ultra Thin Magnetic Track system — 3000K · DC48V · Sanan LED · CRI>90 · 24°."},
-      "wire-cover-box": {"description":"Ultra Thin Magnetic Track system."},
-      "track-feed-box-5a": {"description":"Ultra Thin Magnetic Track system — 5A."},
+      "spc-vloer-licht-eiken-visgraat": {
+        "name": "SPC floor Light oak herringbone",
+        "description": "SPC floor with a wood look in light oak herringbone. Wear-resistant, waterproof and easy to install — suitable for homes and commercial spaces."
+      },
+      "spc-vloer-gerookt-eiken": {
+        "name": "SPC floor Smoked oak",
+        "description": "SPC floor with a wood look in smoked oak. Wear-resistant, waterproof and easy to install — suitable for homes and commercial spaces."
+      },
+      "spc-vloer-honing-eiken": {
+        "name": "SPC floor Honey oak",
+        "description": "SPC floor with a wood look in honey oak. Wear-resistant, waterproof and easy to install — suitable for homes and commercial spaces."
+      },
+      "spc-vloer-naturel-eiken": {
+        "name": "SPC floor Natural oak",
+        "description": "SPC floor with a wood look in natural oak. Wear-resistant, waterproof and easy to install — suitable for homes and commercial spaces."
+      },
+      "spc-vloer-greige-eiken": {
+        "name": "SPC floor Greige oak",
+        "description": "SPC floor with a wood look in greige oak. Wear-resistant, waterproof and easy to install — suitable for homes and commercial spaces."
+      },
+      "spc-vloer-natuur-eiken": {
+        "name": "SPC floor Nature oak",
+        "description": "SPC floor with a wood look in nature oak. Wear-resistant, waterproof and easy to install — suitable for homes and commercial spaces."
+      },
+      "spc-vloer-grijs-eiken": {
+        "name": "SPC floor Grey oak",
+        "description": "SPC floor with a wood look in grey oak. Wear-resistant, waterproof and easy to install — suitable for homes and commercial spaces."
+      },
+      "spc-vloer-teak-goudbruin": {
+        "name": "SPC floor Golden-brown teak",
+        "description": "SPC floor with a wood look in golden-brown teak. Wear-resistant, waterproof and easy to install — suitable for homes and commercial spaces."
+      },
+      "spc-vloer-greige-eiken-visgraat": {
+        "name": "SPC floor Greige oak herringbone",
+        "description": "SPC floor with a wood look in greige oak herringbone. Wear-resistant, waterproof and easy to install — suitable for homes and commercial spaces."
+      },
+      "magnetic-track-floodlight": {
+        "description": "Ultra Thin Magnetic Track system — 3000K · DC48V · Sanan LED · CRI>90 · 120°."
+      },
+      "magnetic-track-grille-light": {
+        "description": "Ultra Thin Magnetic Track system — 3000K · DC48V · Sanan LED · CRI>90 · 24°."
+      },
+      "magnetic-track-honeycomb-grille-light": {
+        "description": "Ultra Thin Magnetic Track system — 3000K · DC48V · Sanan LED · CRI>90 · 24°."
+      },
+      "magnetic-track-folding-floodlight": {
+        "description": "Ultra Thin Magnetic Track system — 3000K · DC48V · Sanan LED · CRI>90 · 120°."
+      },
+      "magnetic-track-folding-grille-light": {
+        "description": "Ultra Thin Magnetic Track system — 3000K · DC48V · Sanan LED · CRI>90 · 24°."
+      },
+      "magnetic-track-folding-honeycomb-grille": {
+        "description": "Ultra Thin Magnetic Track system — 3000K · DC48V · Sanan LED · CRI>90 · 24°."
+      },
+      "magnetic-track-spotlight": {
+        "description": "Ultra Thin Magnetic Track system — 3000K · DC48V · Sanan LED · CRI>90 · 24°."
+      },
+      "magnetic-track-double-spotlight": {
+        "description": "Ultra Thin Magnetic Track system — 3000K · DC48V · Sanan LED · CRI>90 · 24° · available in white and black."
+      },
+      "magnetic-track-flexible-light": {
+        "description": "Ultra Thin Magnetic Track system — 3000K · DC48V · Sanan LED · CRI>90 · 360°."
+      },
+      "power-supply-220v-dc48v": {
+        "description": "Ultra Thin Magnetic Track system — input 180-245V · output DC48V · available in white and black."
+      },
+      "ultra-thin-surface-mounted-track": {
+        "description": "Ultra Thin Magnetic Track system."
+      },
+      "track-connector": {
+        "description": "Ultra Thin Magnetic Track system — surface-mounted."
+      },
+      "magnetic-track-pendant-light": {
+        "description": "Ultra Thin Magnetic Track system — 3000K · DC48V · Sanan LED · CRI>90 · 24°."
+      },
+      "wire-cover-box": {
+        "description": "Ultra Thin Magnetic Track system."
+      },
+      "track-feed-box-5a": {
+        "description": "Ultra Thin Magnetic Track system — 5A."
+      },
       "shower-tray-drainage-match-with-the-shower-trays-1765881447305": {
         "name": "Shower tray drain",
         "short": "Shower tray drain, matching the shower trays."
@@ -905,7 +962,11 @@
     "techText": "Results as reported in the technical data sheet: fire rating, freeze-thaw, water absorption, UV ageing, stain and abrasion resistance, and material declarations. The complete data sheet is available as a download.",
     "techFire": "fire rating",
     "techZero": "PVC, phthalates or VOCs detected",
-    "techGroup": { "specs": "Product specifications", "tests": "Test results", "composition": "Composition and safety" },
+    "techGroup": {
+      "specs": "Product specifications",
+      "tests": "Test results",
+      "composition": "Composition and safety"
+    },
     "techDownload": "Download the technical data sheet",
     "tech": {
       "fire": "Fire rating",
@@ -2222,7 +2283,7 @@
     "increaseQuantity": "Increase quantity"
   },
   "cookieConsent": {
-    "body": "We use analytics cookies to improve this website.",
+    "body": "We use analytics and marketing cookies (Google Analytics, Meta Pixel) to improve this website and our ads.",
     "accept": "Accept",
     "decline": "Decline",
     "more": "Learn more"
@@ -2317,69 +2378,6 @@
     "mirrorCount": "Quantity",
     "fitsTwice": "Narrower · 2 × possible",
     "standaloneBasin": "Wall-hung washbasin"
-  },
-  "fairLead": {
-    "metaTitle": "Leave your details · Stand C109",
-    "metaDescription": "Habitat One at 360 by Cevisama, Feria Valencia. Leave your details and we will get in touch after the fair.",
-    "standWord": "Stand",
-    "hallWord": "Hall",
-    "title": "Good to meet you. Leave your details.",
-    "lead": "We will get in touch after the fair with exactly what you are looking for. No business card needed.",
-    "name": "Name",
-    "email": "Email",
-    "phone": "Phone",
-    "company": "Company (optional)",
-    "role": "What brings you here?",
-    "role_architect": "Architect",
-    "role_ontwerper": "Designer / interior",
-    "role_aannemer": "Contractor / builder",
-    "role_wederverkoper": "I would like to resell your products",
-    "role_particulier": "Private client",
-    "role_anders": "Other",
-    "wish": "What is it about?",
-    "wishPh": "For example: Flexible Stone for a villa in Moraira — prices and samples.",
-    "send": "Send",
-    "sending": "Sending…",
-    "doneTitle": "Thank you.",
-    "doneText": "You will receive a confirmation by email shortly. We will be in touch after the fair.",
-    "queuedText": "The connection in the hall has dropped. Your details are safely stored on this phone and will be sent as soon as there is signal again — please leave this page open.",
-    "error": "Could not send. Please check your email address and try again.",
-    "privacy": "We only use your details to contact you about Habitat One after the fair. Never shared with anyone else; one email is enough to opt out.",
-    "fairInfo": "All fair information",
-    "standTitle": "Add a visitor",
-    "standLead": "Name and email are enough; the rest helps with the follow-up.",
-    "standToday": "Today on this device",
-    "standQueued": "{n} waiting for a connection — safely stored",
-    "standNext": "Next visitor",
-    "standMailLanguage": "Language of the confirmation email",
-    "standSave": "Save and send confirmation",
-    "standQrTitle": "Or let the visitor do it",
-    "standQrHelp": "Have them scan this code with their own phone to fill in their details themselves.",
-    "otherWhich": "What exactly?",
-    "otherWhichPh": "e.g. photographer, developer, press",
-    "interestsLabel": "What may we send you?",
-    "interest_stalen": "Samples",
-    "interest_prijzen": "Prices",
-    "interest_content": "Images and documentation",
-    "interest_showroom": "Visit our showroom in Jávea",
-    "place": "City",
-    "placePh": "e.g. Valencia",
-    "country": "Country",
-    "mailLanguage": "Language of the confirmation"
-  },
-  "fairFilms": {
-    "metaTitle": "The films from our fair stand",
-    "metaDescription": "The films that ran at our stand at 360 by Cevisama: material, production and applications of Flexible Stone.",
-    "standWord": "Stand",
-    "hallWord": "Hall",
-    "title": "The films from our stand",
-    "lead": "What played on the screen at the fair, to watch again at your own pace. No sound — the text is on screen, in Spanish and English.",
-    "materiaalTitle": "Material and production",
-    "materiaalText": "What Flexible Stone is made of, how it is produced and what the technical testing shows.",
-    "outro": "Questions about a project, prices or samples? Just reply to our email or give us a call — we are happy to help.",
-    "cta": "Discover Flexible Stone",
-    "beursloopTitle": "The stand loop",
-    "beursloopText": "The film that ran on our stand all day: the range, the applications and the feel of it."
   },
   "basinAccessories": {
     "title": "Complete your basin",

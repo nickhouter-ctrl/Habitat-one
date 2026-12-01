@@ -19,6 +19,60 @@ export interface CatalogProject {
 }
 export const catalogProjects: CatalogProject[] = [
   {
+    "id": 8,
+    "slug": "villa-balcon-al-mar",
+    "title": "Villa Balcón al Mar",
+    "summary": "A classic Spanish house in Balcón al Mar, Jávea, on its way to becoming a luxury villa: a dug-out ground floor with higher ceilings, more space and arches that frame the sea.",
+    "description": "A complete renovation in Balcón al Mar, Jávea, currently under construction. A classic Spanish house is on its way to becoming a luxury villa. The biggest change is on the ground floor: we dug it out deeper for much higher ceilings, and further back into the hillside for more space, with arches that frame the sea. The photos show how the house looked before and where the work stands today. We will keep adding new photos as the project progresses.",
+    "location": "Balcón al Mar, Jávea",
+    "type": "Full renovation",
+    "style": "Mediterranean",
+    "rooms": null,
+    "durationDays": null,
+    "year": 2026,
+    "featured": false,
+    "beforeImage": "/projects/wip/113.jpg",
+    "afterImage": "/projects/wip/107.jpg",
+    "gallery": [
+      "/projects/wip/108.jpg",
+      "/projects/wip/109.jpg",
+      "/projects/wip/110.jpg",
+      "/projects/wip/111.jpg",
+      "/projects/wip/113.jpg",
+      "/projects/wip/114.jpg",
+      "/projects/wip/115.jpg"
+    ],
+    "products": []
+  },
+  {
+    "id": 9,
+    "slug": "sea-view-villa-cap-negre",
+    "title": "Sea-view Villa Cap Negre",
+    "summary": "A complete renovation of a sea-view home in Jávea: new floors, exposed wooden beams, rooms that open up to the sea and a brand-new pool.",
+    "description": "One of our own renovation projects in Jávea, with the sea on the horizon, currently under construction. Before: a pool terrace with a yellow awning, a living room with an old fireplace and a whitewashed courtyard. Our team is now transforming the house completely: new floors, the wooden beams back in sight, rooms that open up to the sea and a brand-new pool taking shape. We will keep adding new photos as the project progresses.",
+    "location": "Cap Negre, Jávea",
+    "type": "Full renovation",
+    "style": "Mediterranean",
+    "rooms": null,
+    "durationDays": null,
+    "year": 2026,
+    "featured": false,
+    "beforeImage": "/projects/wip/123.jpg",
+    "afterImage": "/projects/wip/116.jpg",
+    "gallery": [
+      "/projects/wip/117.jpg",
+      "/projects/wip/118.jpg",
+      "/projects/wip/119.jpg",
+      "/projects/wip/120.jpg",
+      "/projects/wip/121.jpg",
+      "/projects/wip/122.jpg",
+      "/projects/wip/123.jpg",
+      "/projects/wip/124.jpg",
+      "/projects/wip/125.jpg"
+    ],
+    "products": []
+  },
+  {
     "id": 7,
     "slug": "townhouse-benissa",
     "title": "Townhouse Benissa",
@@ -80,41 +134,6 @@ export const catalogProjects: CatalogProject[] = [
       "bathtub-white",
       "wall-hung-toilet-white",
       "wash-basin-600-400-145-1765881448593"
-    ]
-  },
-  {
-    "id": 6,
-    "slug": "montgo",
-    "title": "Montgo",
-    "summary": "Complete renovation of a villa at Montgó's foot, featuring Hans van Dalen's contemporary design and high-end materials from Habitat One.",
-    "description": "Nestled at the foot of the Montgó, this villa is currently undergoing a complete renovation, transforming it into a refined and contemporary living space. The design has once again been created by Hans van Dalen, bringing a clear architectural vision that blends elegance with functionality. Using carefully selected materials from Habitat One, every element—from textures to finishes—is chosen to create a harmonious and high-end result. This project reflects our commitment to craftsmanship, detail, and creating timeless homes in exceptional locations.",
-    "location": "Xabia, Spain",
-    "type": "Renovation",
-    "style": "Contemporary",
-    "rooms": null,
-    "durationDays": null,
-    "year": 2026,
-    "featured": false,
-    "beforeImage": "/projects/wip/87.jpg",
-    "afterImage": "/projects/wip/94.jpg",
-    "gallery": [
-      "/projects/wip/91.jpg",
-      "/projects/wip/92.jpg",
-      "/projects/wip/93.jpg",
-      "/projects/wip/69.jpg",
-      "/projects/wip/89.jpg",
-      "/projects/wip/70.jpg",
-      "/projects/wip/81.jpg",
-      "/projects/wip/76.jpg",
-      "/projects/wip/86.jpg"
-    ],
-    "products": [
-      "travertine",
-      "italian-travertine-",
-      "linear-travertine",
-      "rockface-stone",
-      "ando-cement-",
-      "zen-ando-cement-board"
     ]
   },
   {

@@ -269,39 +269,147 @@
     "featured": "精选",
     "colour": "颜色",
     "i18n": {
-      "water-vapour-fireplace-700": {"name":"水蒸气壁炉 700 mm — 哑光黑","short":"水蒸气壁炉 · 宽 70 cm","description":"水蒸气壁炉，逼真的 3D 火焰（水雾 + LED），128 种火焰颜色，支持 App 控制。无烟、无热——纯粹氛围。哑光黑饰面。230V。"},
-      "water-vapour-fireplace-800": {"name":"水蒸气壁炉 800 mm — 哑光黑","short":"水蒸气壁炉 · 宽 80 cm","description":"水蒸气壁炉，逼真的 3D 火焰（水雾 + LED），128 种火焰颜色，支持 App 控制。无烟、无热——纯粹氛围。哑光黑饰面。230V。"},
-      "water-vapour-fireplace-1000": {"name":"水蒸气壁炉 1000 mm — 哑光黑","short":"水蒸气壁炉 · 宽 100 cm","description":"水蒸气壁炉，逼真的 3D 火焰（水雾 + LED），128 种火焰颜色，支持 App 控制。无烟、无热——纯粹氛围。哑光黑饰面。230V。"},
-      "water-vapour-fireplace-1200": {"name":"水蒸气壁炉 1200 mm — 哑光黑","short":"水蒸气壁炉 · 宽 120 cm","description":"水蒸气壁炉，逼真的 3D 火焰（水雾 + LED），128 种火焰颜色，支持 App 控制。无烟、无热——纯粹氛围。哑光黑饰面。230V。"},
-      "water-vapour-fireplace-1500": {"name":"水蒸气壁炉 1500 mm — 哑光黑","short":"水蒸气壁炉 · 宽 150 cm","description":"水蒸气壁炉，逼真的 3D 火焰（水雾 + LED），128 种火焰颜色，支持 App 控制。无烟、无热——纯粹氛围。哑光黑饰面。230V。"},
-      "water-vapour-fireplace-1800": {"name":"水蒸气壁炉 1800 mm — 哑光黑","short":"水蒸气壁炉 · 宽 180 cm","description":"水蒸气壁炉，逼真的 3D 火焰（水雾 + LED），128 种火焰颜色，支持 App 控制。无烟、无热——纯粹氛围。哑光黑饰面。230V。"},
-      "water-vapour-fireplace-2000": {"name":"水蒸气壁炉 2000 mm — 哑光黑","short":"水蒸气壁炉 · 宽 200 cm","description":"水蒸气壁炉，逼真的 3D 火焰（水雾 + LED），128 种火焰颜色，支持 App 控制。无烟、无热——纯粹氛围。哑光黑饰面。230V。"},
-      "water-vapour-fireplace-2500": {"name":"水蒸气壁炉 2500 mm — 哑光黑","short":"水蒸气壁炉 · 宽 250 cm","description":"水蒸气壁炉，逼真的 3D 火焰（水雾 + LED），128 种火焰颜色，支持 App 控制。无烟、无热——纯粹氛围。哑光黑饰面。230V。"},
-      "water-vapour-fireplace-3000": {"name":"水蒸气壁炉 3000 mm — 哑光黑","short":"水蒸气壁炉 · 宽 300 cm","description":"水蒸气壁炉，逼真的 3D 火焰（水雾 + LED），128 种火焰颜色，支持 App 控制。无烟、无热——纯粹氛围。哑光黑饰面。230V。"},
-      "spc-vloer-licht-eiken-visgraat": {"name":"SPC 地板 浅橡木人字纹","description":"木纹效果 SPC 地板（浅橡木人字纹）。耐磨、防水、安装简便，适用于住宅和商业空间。"},
-      "spc-vloer-gerookt-eiken": {"name":"SPC 地板 烟熏橡木","description":"木纹效果 SPC 地板（烟熏橡木）。耐磨、防水、安装简便，适用于住宅和商业空间。"},
-      "spc-vloer-honing-eiken": {"name":"SPC 地板 蜂蜜橡木","description":"木纹效果 SPC 地板（蜂蜜橡木）。耐磨、防水、安装简便，适用于住宅和商业空间。"},
-      "spc-vloer-naturel-eiken": {"name":"SPC 地板 原色橡木","description":"木纹效果 SPC 地板（原色橡木）。耐磨、防水、安装简便，适用于住宅和商业空间。"},
-      "spc-vloer-greige-eiken": {"name":"SPC 地板 灰米色橡木","description":"木纹效果 SPC 地板（灰米色橡木）。耐磨、防水、安装简便，适用于住宅和商业空间。"},
-      "spc-vloer-natuur-eiken": {"name":"SPC 地板 自然橡木","description":"木纹效果 SPC 地板（自然橡木）。耐磨、防水、安装简便，适用于住宅和商业空间。"},
-      "spc-vloer-grijs-eiken": {"name":"SPC 地板 灰橡木","description":"木纹效果 SPC 地板（灰橡木）。耐磨、防水、安装简便，适用于住宅和商业空间。"},
-      "spc-vloer-teak-goudbruin": {"name":"SPC 地板 金棕柚木","description":"木纹效果 SPC 地板（金棕柚木）。耐磨、防水、安装简便，适用于住宅和商业空间。"},
-      "spc-vloer-greige-eiken-visgraat": {"name":"SPC 地板 灰米色橡木人字纹","description":"木纹效果 SPC 地板（灰米色橡木人字纹）。耐磨、防水、安装简便，适用于住宅和商业空间。"},
-      "magnetic-track-floodlight": {"description":"Ultra Thin 磁吸轨道系统 — 3000K · DC48V · Sanan LED · CRI>90 · 120°.","name":"磁吸轨道泛光灯"},
-      "magnetic-track-grille-light": {"description":"Ultra Thin 磁吸轨道系统 — 3000K · DC48V · Sanan LED · CRI>90 · 24°.","name":"磁吸轨道格栅灯"},
-      "magnetic-track-honeycomb-grille-light": {"description":"Ultra Thin 磁吸轨道系统 — 3000K · DC48V · Sanan LED · CRI>90 · 24°.","name":"磁吸轨道蜂窝格栅灯"},
-      "magnetic-track-folding-floodlight": {"description":"Ultra Thin 磁吸轨道系统 — 3000K · DC48V · Sanan LED · CRI>90 · 120°.","name":"磁吸轨道折叠泛光灯"},
-      "magnetic-track-folding-grille-light": {"description":"Ultra Thin 磁吸轨道系统 — 3000K · DC48V · Sanan LED · CRI>90 · 24°.","name":"磁吸轨道折叠格栅灯"},
-      "magnetic-track-folding-honeycomb-grille": {"description":"Ultra Thin 磁吸轨道系统 — 3000K · DC48V · Sanan LED · CRI>90 · 24°.","name":"磁吸轨道折叠蜂窝格栅灯"},
-      "magnetic-track-spotlight": {"description":"Ultra Thin 磁吸轨道系统 — 3000K · DC48V · Sanan LED · CRI>90 · 24°.","name":"磁吸轨道射灯"},
-      "magnetic-track-double-spotlight": {"description":"Ultra Thin 磁吸轨道系统 — 3000K · DC48V · Sanan LED · CRI>90 · 24° · 提供白色和黑色.","name":"磁吸轨道双头射灯"},
-      "magnetic-track-flexible-light": {"description":"Ultra Thin 磁吸轨道系统 — 3000K · DC48V · Sanan LED · CRI>90 · 360°.","name":"磁吸轨道柔性灯带"},
-      "power-supply-220v-dc48v": {"description":"Ultra Thin 磁吸轨道系统 — 输入 180-245V · 输出 DC48V · 提供白色和黑色.","name":"电源 220V → DC48V"},
-      "ultra-thin-surface-mounted-track": {"description":"Ultra Thin 磁吸轨道系统.","name":"超薄明装轨道"},
-      "track-connector": {"description":"Ultra Thin 磁吸轨道系统 — 明装.","name":"轨道连接件"},
-      "magnetic-track-pendant-light": {"description":"Ultra Thin 磁吸轨道系统 — 3000K · DC48V · Sanan LED · CRI>90 · 24°.","name":"磁吸轨道吊灯"},
-      "wire-cover-box": {"description":"Ultra Thin 磁吸轨道系统.","name":"线盒盖"},
-      "track-feed-box-5a": {"description":"Ultra Thin 磁吸轨道系统 — 5A.","name":"轨道供电盒 5A"},
+      "water-vapour-fireplace-700": {
+        "name": "水蒸气壁炉 700 mm — 哑光黑",
+        "short": "水蒸气壁炉 · 宽 70 cm",
+        "description": "水蒸气壁炉，逼真的 3D 火焰（水雾 + LED），128 种火焰颜色，支持 App 控制。无烟、无热——纯粹氛围。哑光黑饰面。230V。"
+      },
+      "water-vapour-fireplace-800": {
+        "name": "水蒸气壁炉 800 mm — 哑光黑",
+        "short": "水蒸气壁炉 · 宽 80 cm",
+        "description": "水蒸气壁炉，逼真的 3D 火焰（水雾 + LED），128 种火焰颜色，支持 App 控制。无烟、无热——纯粹氛围。哑光黑饰面。230V。"
+      },
+      "water-vapour-fireplace-1000": {
+        "name": "水蒸气壁炉 1000 mm — 哑光黑",
+        "short": "水蒸气壁炉 · 宽 100 cm",
+        "description": "水蒸气壁炉，逼真的 3D 火焰（水雾 + LED），128 种火焰颜色，支持 App 控制。无烟、无热——纯粹氛围。哑光黑饰面。230V。"
+      },
+      "water-vapour-fireplace-1200": {
+        "name": "水蒸气壁炉 1200 mm — 哑光黑",
+        "short": "水蒸气壁炉 · 宽 120 cm",
+        "description": "水蒸气壁炉，逼真的 3D 火焰（水雾 + LED），128 种火焰颜色，支持 App 控制。无烟、无热——纯粹氛围。哑光黑饰面。230V。"
+      },
+      "water-vapour-fireplace-1500": {
+        "name": "水蒸气壁炉 1500 mm — 哑光黑",
+        "short": "水蒸气壁炉 · 宽 150 cm",
+        "description": "水蒸气壁炉，逼真的 3D 火焰（水雾 + LED），128 种火焰颜色，支持 App 控制。无烟、无热——纯粹氛围。哑光黑饰面。230V。"
+      },
+      "water-vapour-fireplace-1800": {
+        "name": "水蒸气壁炉 1800 mm — 哑光黑",
+        "short": "水蒸气壁炉 · 宽 180 cm",
+        "description": "水蒸气壁炉，逼真的 3D 火焰（水雾 + LED），128 种火焰颜色，支持 App 控制。无烟、无热——纯粹氛围。哑光黑饰面。230V。"
+      },
+      "water-vapour-fireplace-2000": {
+        "name": "水蒸气壁炉 2000 mm — 哑光黑",
+        "short": "水蒸气壁炉 · 宽 200 cm",
+        "description": "水蒸气壁炉，逼真的 3D 火焰（水雾 + LED），128 种火焰颜色，支持 App 控制。无烟、无热——纯粹氛围。哑光黑饰面。230V。"
+      },
+      "water-vapour-fireplace-2500": {
+        "name": "水蒸气壁炉 2500 mm — 哑光黑",
+        "short": "水蒸气壁炉 · 宽 250 cm",
+        "description": "水蒸气壁炉，逼真的 3D 火焰（水雾 + LED），128 种火焰颜色，支持 App 控制。无烟、无热——纯粹氛围。哑光黑饰面。230V。"
+      },
+      "water-vapour-fireplace-3000": {
+        "name": "水蒸气壁炉 3000 mm — 哑光黑",
+        "short": "水蒸气壁炉 · 宽 300 cm",
+        "description": "水蒸气壁炉，逼真的 3D 火焰（水雾 + LED），128 种火焰颜色，支持 App 控制。无烟、无热——纯粹氛围。哑光黑饰面。230V。"
+      },
+      "spc-vloer-licht-eiken-visgraat": {
+        "name": "SPC 地板 浅橡木人字纹",
+        "description": "木纹效果 SPC 地板（浅橡木人字纹）。耐磨、防水、安装简便，适用于住宅和商业空间。"
+      },
+      "spc-vloer-gerookt-eiken": {
+        "name": "SPC 地板 烟熏橡木",
+        "description": "木纹效果 SPC 地板（烟熏橡木）。耐磨、防水、安装简便，适用于住宅和商业空间。"
+      },
+      "spc-vloer-honing-eiken": {
+        "name": "SPC 地板 蜂蜜橡木",
+        "description": "木纹效果 SPC 地板（蜂蜜橡木）。耐磨、防水、安装简便，适用于住宅和商业空间。"
+      },
+      "spc-vloer-naturel-eiken": {
+        "name": "SPC 地板 原色橡木",
+        "description": "木纹效果 SPC 地板（原色橡木）。耐磨、防水、安装简便，适用于住宅和商业空间。"
+      },
+      "spc-vloer-greige-eiken": {
+        "name": "SPC 地板 灰米色橡木",
+        "description": "木纹效果 SPC 地板（灰米色橡木）。耐磨、防水、安装简便，适用于住宅和商业空间。"
+      },
+      "spc-vloer-natuur-eiken": {
+        "name": "SPC 地板 自然橡木",
+        "description": "木纹效果 SPC 地板（自然橡木）。耐磨、防水、安装简便，适用于住宅和商业空间。"
+      },
+      "spc-vloer-grijs-eiken": {
+        "name": "SPC 地板 灰橡木",
+        "description": "木纹效果 SPC 地板（灰橡木）。耐磨、防水、安装简便，适用于住宅和商业空间。"
+      },
+      "spc-vloer-teak-goudbruin": {
+        "name": "SPC 地板 金棕柚木",
+        "description": "木纹效果 SPC 地板（金棕柚木）。耐磨、防水、安装简便，适用于住宅和商业空间。"
+      },
+      "spc-vloer-greige-eiken-visgraat": {
+        "name": "SPC 地板 灰米色橡木人字纹",
+        "description": "木纹效果 SPC 地板（灰米色橡木人字纹）。耐磨、防水、安装简便，适用于住宅和商业空间。"
+      },
+      "magnetic-track-floodlight": {
+        "description": "Ultra Thin 磁吸轨道系统 — 3000K · DC48V · Sanan LED · CRI>90 · 120°.",
+        "name": "磁吸轨道泛光灯"
+      },
+      "magnetic-track-grille-light": {
+        "description": "Ultra Thin 磁吸轨道系统 — 3000K · DC48V · Sanan LED · CRI>90 · 24°.",
+        "name": "磁吸轨道格栅灯"
+      },
+      "magnetic-track-honeycomb-grille-light": {
+        "description": "Ultra Thin 磁吸轨道系统 — 3000K · DC48V · Sanan LED · CRI>90 · 24°.",
+        "name": "磁吸轨道蜂窝格栅灯"
+      },
+      "magnetic-track-folding-floodlight": {
+        "description": "Ultra Thin 磁吸轨道系统 — 3000K · DC48V · Sanan LED · CRI>90 · 120°.",
+        "name": "磁吸轨道折叠泛光灯"
+      },
+      "magnetic-track-folding-grille-light": {
+        "description": "Ultra Thin 磁吸轨道系统 — 3000K · DC48V · Sanan LED · CRI>90 · 24°.",
+        "name": "磁吸轨道折叠格栅灯"
+      },
+      "magnetic-track-folding-honeycomb-grille": {
+        "description": "Ultra Thin 磁吸轨道系统 — 3000K · DC48V · Sanan LED · CRI>90 · 24°.",
+        "name": "磁吸轨道折叠蜂窝格栅灯"
+      },
+      "magnetic-track-spotlight": {
+        "description": "Ultra Thin 磁吸轨道系统 — 3000K · DC48V · Sanan LED · CRI>90 · 24°.",
+        "name": "磁吸轨道射灯"
+      },
+      "magnetic-track-double-spotlight": {
+        "description": "Ultra Thin 磁吸轨道系统 — 3000K · DC48V · Sanan LED · CRI>90 · 24° · 提供白色和黑色.",
+        "name": "磁吸轨道双头射灯"
+      },
+      "magnetic-track-flexible-light": {
+        "description": "Ultra Thin 磁吸轨道系统 — 3000K · DC48V · Sanan LED · CRI>90 · 360°.",
+        "name": "磁吸轨道柔性灯带"
+      },
+      "power-supply-220v-dc48v": {
+        "description": "Ultra Thin 磁吸轨道系统 — 输入 180-245V · 输出 DC48V · 提供白色和黑色.",
+        "name": "电源 220V → DC48V"
+      },
+      "ultra-thin-surface-mounted-track": {
+        "description": "Ultra Thin 磁吸轨道系统.",
+        "name": "超薄明装轨道"
+      },
+      "track-connector": {
+        "description": "Ultra Thin 磁吸轨道系统 — 明装.",
+        "name": "轨道连接件"
+      },
+      "magnetic-track-pendant-light": {
+        "description": "Ultra Thin 磁吸轨道系统 — 3000K · DC48V · Sanan LED · CRI>90 · 24°.",
+        "name": "磁吸轨道吊灯"
+      },
+      "wire-cover-box": {
+        "description": "Ultra Thin 磁吸轨道系统.",
+        "name": "线盒盖"
+      },
+      "track-feed-box-5a": {
+        "description": "Ultra Thin 磁吸轨道系统 — 5A.",
+        "name": "轨道供电盒 5A"
+      },
       "shower-tray-drainage-match-with-the-shower-trays-1765881447305": {
         "name": "淋浴底盘下水器",
         "short": "淋浴底盘下水器，与淋浴底盘配套。"
@@ -914,7 +1022,11 @@
     "techText": "技术数据表所载结果：防火等级、冻融、吸水率、紫外老化、耐污与耐磨性能及材料声明。完整数据表可下载。",
     "techFire": "防火等级",
     "techZero": "检出PVC、邻苯二甲酸酯或VOC",
-    "techGroup": { "specs": "产品规格", "tests": "测试结果", "composition": "成分与安全" },
+    "techGroup": {
+      "specs": "产品规格",
+      "tests": "测试结果",
+      "composition": "成分与安全"
+    },
     "techDownload": "下载技术数据表",
     "tech": {
       "fire": "防火等级",
@@ -2231,7 +2343,7 @@
     "increaseQuantity": "增加数量"
   },
   "cookieConsent": {
-    "body": "我们使用分析 Cookie 来改进本网站。",
+    "body": "我们使用分析和营销 Cookie（Google Analytics、Meta Pixel）来改进本网站和我们的广告。",
     "accept": "接受",
     "decline": "拒绝",
     "more": "了解更多"
@@ -2326,69 +2438,6 @@
     "mirrorCount": "数量",
     "fitsTwice": "较窄 · 可选 2 面",
     "standaloneBasin": "壁挂式洗手盆"
-  },
-  "fairLead": {
-    "metaTitle": "留下您的联系方式 · 展位 C109",
-    "metaDescription": "Habitat One 参展 360 by Cevisama（瓦伦西亚会展中心）。留下联系方式，展会结束后我们会与您联系。",
-    "standWord": "展位",
-    "hallWord": "展厅",
-    "title": "很高兴认识您，请留下联系方式。",
-    "lead": "展会结束后我们会与您联系，带上您真正需要的信息。无需名片。",
-    "name": "姓名",
-    "email": "电子邮箱",
-    "phone": "电话",
-    "company": "公司（选填）",
-    "role": "您是？",
-    "role_architect": "建筑师",
-    "role_ontwerper": "设计师 / 室内设计",
-    "role_aannemer": "承包商 / 施工方",
-    "role_wederverkoper": "我希望经销你们的产品",
-    "role_particulier": "个人客户",
-    "role_anders": "其他",
-    "wish": "您想了解什么？",
-    "wishPh": "例如：用于 Moraira 别墅的 Flexible Stone — 价格与样板。",
-    "send": "提交",
-    "sending": "提交中…",
-    "doneTitle": "谢谢您。",
-    "doneText": "您稍后会收到一封确认邮件。展会结束后我们会与您联系。",
-    "queuedText": "展厅网络暂时中断。您的信息已安全保存在本手机上，恢复信号后会自动发送——请保持此页面打开。",
-    "error": "提交失败。请检查电子邮箱地址后重试。",
-    "privacy": "我们仅使用您的信息在展会后就 Habitat One 与您联系，绝不提供给第三方；一封邮件即可退订。",
-    "fairInfo": "全部展会信息",
-    "standTitle": "登记访客",
-    "standLead": "姓名和邮箱即可，其余信息有助于后续跟进。",
-    "standToday": "本设备今日登记",
-    "standQueued": "{n} 条待联网发送——已安全保存",
-    "standNext": "下一位访客",
-    "standMailLanguage": "确认邮件的语言",
-    "standSave": "保存并发送确认",
-    "standQrTitle": "也可以请访客自己填写",
-    "standQrHelp": "请对方用自己的手机扫描此码，自行填写信息。",
-    "otherWhich": "具体是？",
-    "otherWhichPh": "例如：摄影师、开发商、媒体",
-    "interestsLabel": "需要我们提供什么？",
-    "interest_stalen": "样品",
-    "interest_prijzen": "价格",
-    "interest_content": "图片与资料",
-    "interest_showroom": "参观 Jávea 展厅",
-    "place": "城市",
-    "placePh": "例如：Valencia",
-    "country": "国家",
-    "mailLanguage": "确认邮件语言"
-  },
-  "fairFilms": {
-    "metaTitle": "展位影片",
-    "metaDescription": "我们在 360 by Cevisama 展位播放的影片：Flexible Stone 的材料、生产与应用。",
-    "standWord": "展位",
-    "hallWord": "展厅",
-    "title": "我们展位的影片",
-    "lead": "展会现场播放的影片，可以再慢慢观看。无声——画面中配有西班牙语和英语字幕。",
-    "materiaalTitle": "材料与生产",
-    "materiaalText": "Flexible Stone 的原料、生产方式，以及技术检测结果。",
-    "outro": "关于项目、价格或样品有疑问？直接回复邮件或致电我们，我们很乐意协助。",
-    "cta": "了解 Flexible Stone",
-    "beursloopTitle": "展位循环影片",
-    "beursloopText": "在展位全天循环播放的影片：产品系列、应用场景与整体氛围。"
   },
   "basinAccessories": {
     "title": "完善您的台上盆配置",

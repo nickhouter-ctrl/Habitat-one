@@ -269,30 +269,111 @@
     "featured": "Uitgelicht",
     "colour": "Kleuren",
     "i18n": {
-      "water-vapour-fireplace-700": {"name":"Waterdamp-sfeerhaard 700 mm — mat zwart","short":"Waterdamp-sfeerhaard · 70 cm breed","description":"Waterdamp-sfeerhaard met een levensechte 3D-vlam (waternevel + LED), 128 vlamkleuren en bediening via app. Geen rook, geen warmte — pure sfeer. Afwerking mat zwart. 230V."},
-      "water-vapour-fireplace-800": {"name":"Waterdamp-sfeerhaard 800 mm — mat zwart","short":"Waterdamp-sfeerhaard · 80 cm breed","description":"Waterdamp-sfeerhaard met een levensechte 3D-vlam (waternevel + LED), 128 vlamkleuren en bediening via app. Geen rook, geen warmte — pure sfeer. Afwerking mat zwart. 230V."},
-      "water-vapour-fireplace-1000": {"name":"Waterdamp-sfeerhaard 1000 mm — mat zwart","short":"Waterdamp-sfeerhaard · 100 cm breed","description":"Waterdamp-sfeerhaard met een levensechte 3D-vlam (waternevel + LED), 128 vlamkleuren en bediening via app. Geen rook, geen warmte — pure sfeer. Afwerking mat zwart. 230V."},
-      "water-vapour-fireplace-1200": {"name":"Waterdamp-sfeerhaard 1200 mm — mat zwart","short":"Waterdamp-sfeerhaard · 120 cm breed","description":"Waterdamp-sfeerhaard met een levensechte 3D-vlam (waternevel + LED), 128 vlamkleuren en bediening via app. Geen rook, geen warmte — pure sfeer. Afwerking mat zwart. 230V."},
-      "water-vapour-fireplace-1500": {"name":"Waterdamp-sfeerhaard 1500 mm — mat zwart","short":"Waterdamp-sfeerhaard · 150 cm breed","description":"Waterdamp-sfeerhaard met een levensechte 3D-vlam (waternevel + LED), 128 vlamkleuren en bediening via app. Geen rook, geen warmte — pure sfeer. Afwerking mat zwart. 230V."},
-      "water-vapour-fireplace-1800": {"name":"Waterdamp-sfeerhaard 1800 mm — mat zwart","short":"Waterdamp-sfeerhaard · 180 cm breed","description":"Waterdamp-sfeerhaard met een levensechte 3D-vlam (waternevel + LED), 128 vlamkleuren en bediening via app. Geen rook, geen warmte — pure sfeer. Afwerking mat zwart. 230V."},
-      "water-vapour-fireplace-2000": {"name":"Waterdamp-sfeerhaard 2000 mm — mat zwart","short":"Waterdamp-sfeerhaard · 200 cm breed","description":"Waterdamp-sfeerhaard met een levensechte 3D-vlam (waternevel + LED), 128 vlamkleuren en bediening via app. Geen rook, geen warmte — pure sfeer. Afwerking mat zwart. 230V."},
-      "water-vapour-fireplace-2500": {"name":"Waterdamp-sfeerhaard 2500 mm — mat zwart","short":"Waterdamp-sfeerhaard · 250 cm breed","description":"Waterdamp-sfeerhaard met een levensechte 3D-vlam (waternevel + LED), 128 vlamkleuren en bediening via app. Geen rook, geen warmte — pure sfeer. Afwerking mat zwart. 230V."},
-      "water-vapour-fireplace-3000": {"name":"Waterdamp-sfeerhaard 3000 mm — mat zwart","short":"Waterdamp-sfeerhaard · 300 cm breed","description":"Waterdamp-sfeerhaard met een levensechte 3D-vlam (waternevel + LED), 128 vlamkleuren en bediening via app. Geen rook, geen warmte — pure sfeer. Afwerking mat zwart. 230V."},
-      "magnetic-track-floodlight": {"description":"Ultra Thin Magnetic Track-systeem — 3000K · DC48V · Sanan LED · CRI>90 · 120°.","name":"Magneetrail floodlight"},
-      "magnetic-track-grille-light": {"description":"Ultra Thin Magnetic Track-systeem — 3000K · DC48V · Sanan LED · CRI>90 · 24°.","name":"Magneetrail grille-lamp"},
-      "magnetic-track-honeycomb-grille-light": {"description":"Ultra Thin Magnetic Track-systeem — 3000K · DC48V · Sanan LED · CRI>90 · 24°.","name":"Magneetrail honingraat-grillelamp"},
-      "magnetic-track-folding-floodlight": {"description":"Ultra Thin Magnetic Track-systeem — 3000K · DC48V · Sanan LED · CRI>90 · 120°.","name":"Magneetrail kantelbare floodlight"},
-      "magnetic-track-folding-grille-light": {"description":"Ultra Thin Magnetic Track-systeem — 3000K · DC48V · Sanan LED · CRI>90 · 24°.","name":"Magneetrail kantelbare grille-lamp"},
-      "magnetic-track-folding-honeycomb-grille": {"description":"Ultra Thin Magnetic Track-systeem — 3000K · DC48V · Sanan LED · CRI>90 · 24°.","name":"Magneetrail kantelbare honingraat-grille"},
-      "magnetic-track-spotlight": {"description":"Ultra Thin Magnetic Track-systeem — 3000K · DC48V · Sanan LED · CRI>90 · 24°.","name":"Magneetrail spot"},
-      "magnetic-track-double-spotlight": {"description":"Ultra Thin Magnetic Track-systeem — 3000K · DC48V · Sanan LED · CRI>90 · 24° · leverbaar in wit en zwart.","name":"Magneetrail dubbele spot"},
-      "magnetic-track-flexible-light": {"description":"Ultra Thin Magnetic Track-systeem — 3000K · DC48V · Sanan LED · CRI>90 · 360°.","name":"Magneetrail flexibele lichtlijn"},
-      "power-supply-220v-dc48v": {"description":"Ultra Thin Magnetic Track-systeem — in 180-245V · uit DC48V · leverbaar in wit en zwart.","name":"Voeding 220V → DC48V"},
-      "ultra-thin-surface-mounted-track": {"description":"Ultra Thin Magnetic Track-systeem.","name":"Ultradunne opbouwrail"},
-      "track-connector": {"description":"Ultra Thin Magnetic Track-systeem — opbouw.","name":"Railkoppelstuk"},
-      "magnetic-track-pendant-light": {"description":"Ultra Thin Magnetic Track-systeem — 3000K · DC48V · Sanan LED · CRI>90 · 24°.","name":"Magneetrail hanglamp"},
-      "wire-cover-box": {"description":"Ultra Thin Magnetic Track-systeem.","name":"Kabelafdekdoos"},
-      "track-feed-box-5a": {"description":"Ultra Thin Magnetic Track-systeem — 5A.","name":"Railvoedingsdoos 5A"},
+      "water-vapour-fireplace-700": {
+        "name": "Waterdamp-sfeerhaard 700 mm — mat zwart",
+        "short": "Waterdamp-sfeerhaard · 70 cm breed",
+        "description": "Waterdamp-sfeerhaard met een levensechte 3D-vlam (waternevel + LED), 128 vlamkleuren en bediening via app. Geen rook, geen warmte — pure sfeer. Afwerking mat zwart. 230V."
+      },
+      "water-vapour-fireplace-800": {
+        "name": "Waterdamp-sfeerhaard 800 mm — mat zwart",
+        "short": "Waterdamp-sfeerhaard · 80 cm breed",
+        "description": "Waterdamp-sfeerhaard met een levensechte 3D-vlam (waternevel + LED), 128 vlamkleuren en bediening via app. Geen rook, geen warmte — pure sfeer. Afwerking mat zwart. 230V."
+      },
+      "water-vapour-fireplace-1000": {
+        "name": "Waterdamp-sfeerhaard 1000 mm — mat zwart",
+        "short": "Waterdamp-sfeerhaard · 100 cm breed",
+        "description": "Waterdamp-sfeerhaard met een levensechte 3D-vlam (waternevel + LED), 128 vlamkleuren en bediening via app. Geen rook, geen warmte — pure sfeer. Afwerking mat zwart. 230V."
+      },
+      "water-vapour-fireplace-1200": {
+        "name": "Waterdamp-sfeerhaard 1200 mm — mat zwart",
+        "short": "Waterdamp-sfeerhaard · 120 cm breed",
+        "description": "Waterdamp-sfeerhaard met een levensechte 3D-vlam (waternevel + LED), 128 vlamkleuren en bediening via app. Geen rook, geen warmte — pure sfeer. Afwerking mat zwart. 230V."
+      },
+      "water-vapour-fireplace-1500": {
+        "name": "Waterdamp-sfeerhaard 1500 mm — mat zwart",
+        "short": "Waterdamp-sfeerhaard · 150 cm breed",
+        "description": "Waterdamp-sfeerhaard met een levensechte 3D-vlam (waternevel + LED), 128 vlamkleuren en bediening via app. Geen rook, geen warmte — pure sfeer. Afwerking mat zwart. 230V."
+      },
+      "water-vapour-fireplace-1800": {
+        "name": "Waterdamp-sfeerhaard 1800 mm — mat zwart",
+        "short": "Waterdamp-sfeerhaard · 180 cm breed",
+        "description": "Waterdamp-sfeerhaard met een levensechte 3D-vlam (waternevel + LED), 128 vlamkleuren en bediening via app. Geen rook, geen warmte — pure sfeer. Afwerking mat zwart. 230V."
+      },
+      "water-vapour-fireplace-2000": {
+        "name": "Waterdamp-sfeerhaard 2000 mm — mat zwart",
+        "short": "Waterdamp-sfeerhaard · 200 cm breed",
+        "description": "Waterdamp-sfeerhaard met een levensechte 3D-vlam (waternevel + LED), 128 vlamkleuren en bediening via app. Geen rook, geen warmte — pure sfeer. Afwerking mat zwart. 230V."
+      },
+      "water-vapour-fireplace-2500": {
+        "name": "Waterdamp-sfeerhaard 2500 mm — mat zwart",
+        "short": "Waterdamp-sfeerhaard · 250 cm breed",
+        "description": "Waterdamp-sfeerhaard met een levensechte 3D-vlam (waternevel + LED), 128 vlamkleuren en bediening via app. Geen rook, geen warmte — pure sfeer. Afwerking mat zwart. 230V."
+      },
+      "water-vapour-fireplace-3000": {
+        "name": "Waterdamp-sfeerhaard 3000 mm — mat zwart",
+        "short": "Waterdamp-sfeerhaard · 300 cm breed",
+        "description": "Waterdamp-sfeerhaard met een levensechte 3D-vlam (waternevel + LED), 128 vlamkleuren en bediening via app. Geen rook, geen warmte — pure sfeer. Afwerking mat zwart. 230V."
+      },
+      "magnetic-track-floodlight": {
+        "description": "Ultra Thin Magnetic Track-systeem — 3000K · DC48V · Sanan LED · CRI>90 · 120°.",
+        "name": "Magneetrail floodlight"
+      },
+      "magnetic-track-grille-light": {
+        "description": "Ultra Thin Magnetic Track-systeem — 3000K · DC48V · Sanan LED · CRI>90 · 24°.",
+        "name": "Magneetrail grille-lamp"
+      },
+      "magnetic-track-honeycomb-grille-light": {
+        "description": "Ultra Thin Magnetic Track-systeem — 3000K · DC48V · Sanan LED · CRI>90 · 24°.",
+        "name": "Magneetrail honingraat-grillelamp"
+      },
+      "magnetic-track-folding-floodlight": {
+        "description": "Ultra Thin Magnetic Track-systeem — 3000K · DC48V · Sanan LED · CRI>90 · 120°.",
+        "name": "Magneetrail kantelbare floodlight"
+      },
+      "magnetic-track-folding-grille-light": {
+        "description": "Ultra Thin Magnetic Track-systeem — 3000K · DC48V · Sanan LED · CRI>90 · 24°.",
+        "name": "Magneetrail kantelbare grille-lamp"
+      },
+      "magnetic-track-folding-honeycomb-grille": {
+        "description": "Ultra Thin Magnetic Track-systeem — 3000K · DC48V · Sanan LED · CRI>90 · 24°.",
+        "name": "Magneetrail kantelbare honingraat-grille"
+      },
+      "magnetic-track-spotlight": {
+        "description": "Ultra Thin Magnetic Track-systeem — 3000K · DC48V · Sanan LED · CRI>90 · 24°.",
+        "name": "Magneetrail spot"
+      },
+      "magnetic-track-double-spotlight": {
+        "description": "Ultra Thin Magnetic Track-systeem — 3000K · DC48V · Sanan LED · CRI>90 · 24° · leverbaar in wit en zwart.",
+        "name": "Magneetrail dubbele spot"
+      },
+      "magnetic-track-flexible-light": {
+        "description": "Ultra Thin Magnetic Track-systeem — 3000K · DC48V · Sanan LED · CRI>90 · 360°.",
+        "name": "Magneetrail flexibele lichtlijn"
+      },
+      "power-supply-220v-dc48v": {
+        "description": "Ultra Thin Magnetic Track-systeem — in 180-245V · uit DC48V · leverbaar in wit en zwart.",
+        "name": "Voeding 220V → DC48V"
+      },
+      "ultra-thin-surface-mounted-track": {
+        "description": "Ultra Thin Magnetic Track-systeem.",
+        "name": "Ultradunne opbouwrail"
+      },
+      "track-connector": {
+        "description": "Ultra Thin Magnetic Track-systeem — opbouw.",
+        "name": "Railkoppelstuk"
+      },
+      "magnetic-track-pendant-light": {
+        "description": "Ultra Thin Magnetic Track-systeem — 3000K · DC48V · Sanan LED · CRI>90 · 24°.",
+        "name": "Magneetrail hanglamp"
+      },
+      "wire-cover-box": {
+        "description": "Ultra Thin Magnetic Track-systeem.",
+        "name": "Kabelafdekdoos"
+      },
+      "track-feed-box-5a": {
+        "description": "Ultra Thin Magnetic Track-systeem — 5A.",
+        "name": "Railvoedingsdoos 5A"
+      },
       "shower-tray-drainage-match-with-the-shower-trays-1765881447305": {
         "name": "Douchebak-afvoer",
         "short": "Douchebakafvoer, passend bij de douchebakken."
@@ -905,7 +986,11 @@
     "techText": "Resultaten zoals vermeld in de technische fiche: brandklasse, vorst-dooi, waterabsorptie, UV-veroudering, vlek- en slijtvastheid en materiaalverklaringen. De volledige fiche is te downloaden.",
     "techFire": "brandklasse",
     "techZero": "PVC, ftalaten of VOC's aangetroffen",
-    "techGroup": { "specs": "Productspecificaties", "tests": "Testresultaten", "composition": "Samenstelling en veiligheid" },
+    "techGroup": {
+      "specs": "Productspecificaties",
+      "tests": "Testresultaten",
+      "composition": "Samenstelling en veiligheid"
+    },
     "techDownload": "Download de technische fiche",
     "tech": {
       "fire": "Brandklasse",
@@ -2222,7 +2307,7 @@
     "increaseQuantity": "Aantal verhogen"
   },
   "cookieConsent": {
-    "body": "We gebruiken analyse-cookies om de website te verbeteren.",
+    "body": "We gebruiken analyse- en marketingcookies (Google Analytics, Meta Pixel) om de website en onze advertenties te verbeteren.",
     "accept": "Accepteren",
     "decline": "Weigeren",
     "more": "Meer info"
@@ -2317,69 +2402,6 @@
     "mirrorCount": "Aantal",
     "fitsTwice": "Smaller · 2 × mogelijk",
     "standaloneBasin": "Hangende wastafel"
-  },
-  "fairLead": {
-    "metaTitle": "Laat je gegevens achter · Stand C109",
-    "metaDescription": "Habitat One op 360 by Cevisama, Feria Valencia. Laat je gegevens achter, dan nemen we na de beurs contact met je op.",
-    "standWord": "Stand",
-    "hallWord": "Hal",
-    "title": "Leuk je te ontmoeten. Laat je gegevens achter.",
-    "lead": "Dan nemen we na de beurs rustig contact met je op — met precies wat jij zoekt. Geen visitekaartje nodig.",
-    "name": "Naam",
-    "email": "E-mail",
-    "phone": "Telefoon",
-    "company": "Bedrijf (optioneel)",
-    "role": "Wat voor bezoeker ben je?",
-    "role_architect": "Architect",
-    "role_ontwerper": "Ontwerper / interieur",
-    "role_aannemer": "Aannemer / bouwer",
-    "role_wederverkoper": "Ik wil jullie producten verkopen",
-    "role_particulier": "Particulier",
-    "role_anders": "Anders",
-    "wish": "Waar gaat het over?",
-    "wishPh": "Bijvoorbeeld: Flexible Stone voor een villa in Moraira — prijzen en stalen.",
-    "send": "Versturen",
-    "sending": "Versturen…",
-    "doneTitle": "Dank je wel.",
-    "doneText": "Je krijgt zo een bevestiging per e-mail. Na de beurs nemen we contact met je op.",
-    "queuedText": "De verbinding in de hal is even weg. Je gegevens staan veilig op deze telefoon en gaan vanzelf weg zodra er weer bereik is — laat deze pagina open staan.",
-    "error": "Versturen mislukt. Controleer je e-mailadres en probeer het nog eens.",
-    "privacy": "We gebruiken je gegevens alleen om na de beurs contact met je op te nemen over Habitat One. Nooit doorgegeven aan anderen; afmelden kan altijd met één mail.",
-    "fairInfo": "Alle beursinformatie",
-    "standTitle": "Bezoeker vastleggen",
-    "standLead": "Naam en e-mail zijn genoeg; de rest helpt bij het opvolgen.",
-    "standToday": "Vandaag op dit apparaat",
-    "standQueued": "{n} wacht op verbinding — blijft bewaard",
-    "standNext": "Volgende bezoeker",
-    "standMailLanguage": "Taal van de bevestigingsmail",
-    "standSave": "Opslaan en bevestiging sturen",
-    "standQrTitle": "Of laat de bezoeker het zelf doen",
-    "standQrHelp": "Laat deze code scannen met zijn eigen telefoon — dan vult hij zijn gegevens zelf in.",
-    "otherWhich": "Wat dan wel?",
-    "otherWhichPh": "bijv. fotograaf, projectontwikkelaar, pers",
-    "interestsLabel": "Waar mogen we mee komen?",
-    "interest_stalen": "Stalen / monsters",
-    "interest_prijzen": "Prijzen",
-    "interest_content": "Beeld en documentatie",
-    "interest_showroom": "Bezoek showroom Jávea",
-    "place": "Stad",
-    "placePh": "bijv. Valencia",
-    "country": "Land",
-    "mailLanguage": "Taal van de bevestiging"
-  },
-  "fairFilms": {
-    "metaTitle": "De films van onze beursstand",
-    "metaDescription": "De films die op onze stand op 360 by Cevisama liepen: materiaal, productie en toepassingen van Flexible Stone.",
-    "standWord": "Stand",
-    "hallWord": "Hal",
-    "title": "De films van onze stand",
-    "lead": "Wat er op de beurs op het scherm liep, nog een keer rustig te bekijken. Zonder geluid — de tekst staat in beeld, in het Spaans en het Engels.",
-    "materiaalTitle": "Materiaal en productie",
-    "materiaalText": "Waar Flexible Stone van gemaakt is, hoe het geproduceerd wordt en wat de technische keuring oplevert.",
-    "outro": "Vragen over een project, prijzen of stalen? Antwoord gewoon op onze mail of bel ons — we helpen graag verder.",
-    "cta": "Bekijk Flexible Stone",
-    "beursloopTitle": "De beursloop",
-    "beursloopText": "De film die de hele dag op onze stand draaide: het assortiment, de toepassingen en de sfeer."
   },
   "basinAccessories": {
     "title": "Maak je waskom compleet",

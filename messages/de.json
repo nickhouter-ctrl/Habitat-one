@@ -269,39 +269,147 @@
     "featured": "Empfohlen",
     "colour": "Farben",
     "i18n": {
-      "water-vapour-fireplace-700": {"name":"Wasserdampf-Kamin 700 mm — mattschwarz","short":"Wasserdampf-Kamin · 70 cm breit","description":"Wasserdampf-Kamin mit lebensechter 3D-Flamme (Wassernebel + LED), 128 Flammenfarben und App-Steuerung. Kein Rauch, keine Wärme — reine Atmosphäre. Oberfläche mattschwarz. 230V."},
-      "water-vapour-fireplace-800": {"name":"Wasserdampf-Kamin 800 mm — mattschwarz","short":"Wasserdampf-Kamin · 80 cm breit","description":"Wasserdampf-Kamin mit lebensechter 3D-Flamme (Wassernebel + LED), 128 Flammenfarben und App-Steuerung. Kein Rauch, keine Wärme — reine Atmosphäre. Oberfläche mattschwarz. 230V."},
-      "water-vapour-fireplace-1000": {"name":"Wasserdampf-Kamin 1000 mm — mattschwarz","short":"Wasserdampf-Kamin · 100 cm breit","description":"Wasserdampf-Kamin mit lebensechter 3D-Flamme (Wassernebel + LED), 128 Flammenfarben und App-Steuerung. Kein Rauch, keine Wärme — reine Atmosphäre. Oberfläche mattschwarz. 230V."},
-      "water-vapour-fireplace-1200": {"name":"Wasserdampf-Kamin 1200 mm — mattschwarz","short":"Wasserdampf-Kamin · 120 cm breit","description":"Wasserdampf-Kamin mit lebensechter 3D-Flamme (Wassernebel + LED), 128 Flammenfarben und App-Steuerung. Kein Rauch, keine Wärme — reine Atmosphäre. Oberfläche mattschwarz. 230V."},
-      "water-vapour-fireplace-1500": {"name":"Wasserdampf-Kamin 1500 mm — mattschwarz","short":"Wasserdampf-Kamin · 150 cm breit","description":"Wasserdampf-Kamin mit lebensechter 3D-Flamme (Wassernebel + LED), 128 Flammenfarben und App-Steuerung. Kein Rauch, keine Wärme — reine Atmosphäre. Oberfläche mattschwarz. 230V."},
-      "water-vapour-fireplace-1800": {"name":"Wasserdampf-Kamin 1800 mm — mattschwarz","short":"Wasserdampf-Kamin · 180 cm breit","description":"Wasserdampf-Kamin mit lebensechter 3D-Flamme (Wassernebel + LED), 128 Flammenfarben und App-Steuerung. Kein Rauch, keine Wärme — reine Atmosphäre. Oberfläche mattschwarz. 230V."},
-      "water-vapour-fireplace-2000": {"name":"Wasserdampf-Kamin 2000 mm — mattschwarz","short":"Wasserdampf-Kamin · 200 cm breit","description":"Wasserdampf-Kamin mit lebensechter 3D-Flamme (Wassernebel + LED), 128 Flammenfarben und App-Steuerung. Kein Rauch, keine Wärme — reine Atmosphäre. Oberfläche mattschwarz. 230V."},
-      "water-vapour-fireplace-2500": {"name":"Wasserdampf-Kamin 2500 mm — mattschwarz","short":"Wasserdampf-Kamin · 250 cm breit","description":"Wasserdampf-Kamin mit lebensechter 3D-Flamme (Wassernebel + LED), 128 Flammenfarben und App-Steuerung. Kein Rauch, keine Wärme — reine Atmosphäre. Oberfläche mattschwarz. 230V."},
-      "water-vapour-fireplace-3000": {"name":"Wasserdampf-Kamin 3000 mm — mattschwarz","short":"Wasserdampf-Kamin · 300 cm breit","description":"Wasserdampf-Kamin mit lebensechter 3D-Flamme (Wassernebel + LED), 128 Flammenfarben und App-Steuerung. Kein Rauch, keine Wärme — reine Atmosphäre. Oberfläche mattschwarz. 230V."},
-      "spc-vloer-licht-eiken-visgraat": {"name":"SPC-Boden Helle Eiche Fischgrät","description":"SPC-Boden in Holzoptik, Helle Eiche Fischgrät. Abriebfest, wasserfest und einfach zu verlegen — geeignet für Wohn- und Geschäftsräume."},
-      "spc-vloer-gerookt-eiken": {"name":"SPC-Boden Räuchereiche","description":"SPC-Boden in Holzoptik, Räuchereiche. Abriebfest, wasserfest und einfach zu verlegen — geeignet für Wohn- und Geschäftsräume."},
-      "spc-vloer-honing-eiken": {"name":"SPC-Boden Honigeiche","description":"SPC-Boden in Holzoptik, Honigeiche. Abriebfest, wasserfest und einfach zu verlegen — geeignet für Wohn- und Geschäftsräume."},
-      "spc-vloer-naturel-eiken": {"name":"SPC-Boden Eiche naturell","description":"SPC-Boden in Holzoptik, Eiche naturell. Abriebfest, wasserfest und einfach zu verlegen — geeignet für Wohn- und Geschäftsräume."},
-      "spc-vloer-greige-eiken": {"name":"SPC-Boden Eiche greige","description":"SPC-Boden in Holzoptik, Eiche greige. Abriebfest, wasserfest und einfach zu verlegen — geeignet für Wohn- und Geschäftsräume."},
-      "spc-vloer-natuur-eiken": {"name":"SPC-Boden Eiche Natur","description":"SPC-Boden in Holzoptik, Eiche Natur. Abriebfest, wasserfest und einfach zu verlegen — geeignet für Wohn- und Geschäftsräume."},
-      "spc-vloer-grijs-eiken": {"name":"SPC-Boden Eiche grau","description":"SPC-Boden in Holzoptik, Eiche grau. Abriebfest, wasserfest und einfach zu verlegen — geeignet für Wohn- und Geschäftsräume."},
-      "spc-vloer-teak-goudbruin": {"name":"SPC-Boden Teak goldbraun","description":"SPC-Boden in Holzoptik, Teak goldbraun. Abriebfest, wasserfest und einfach zu verlegen — geeignet für Wohn- und Geschäftsräume."},
-      "spc-vloer-greige-eiken-visgraat": {"name":"SPC-Boden Eiche greige Fischgrät","description":"SPC-Boden in Holzoptik, Eiche greige Fischgrät. Abriebfest, wasserfest und einfach zu verlegen — geeignet für Wohn- und Geschäftsräume."},
-      "magnetic-track-floodlight": {"description":"Ultra Thin Magnetschienensystem — 3000K · DC48V · Sanan LED · CRI>90 · 120°.","name":"Fluter für Magnetschiene"},
-      "magnetic-track-grille-light": {"description":"Ultra Thin Magnetschienensystem — 3000K · DC48V · Sanan LED · CRI>90 · 24°.","name":"Rasterleuchte für Magnetschiene"},
-      "magnetic-track-honeycomb-grille-light": {"description":"Ultra Thin Magnetschienensystem — 3000K · DC48V · Sanan LED · CRI>90 · 24°.","name":"Wabenrasterleuchte für Magnetschiene"},
-      "magnetic-track-folding-floodlight": {"description":"Ultra Thin Magnetschienensystem — 3000K · DC48V · Sanan LED · CRI>90 · 120°.","name":"Klappbarer Fluter für Magnetschiene"},
-      "magnetic-track-folding-grille-light": {"description":"Ultra Thin Magnetschienensystem — 3000K · DC48V · Sanan LED · CRI>90 · 24°.","name":"Klappbare Rasterleuchte für Magnetschiene"},
-      "magnetic-track-folding-honeycomb-grille": {"description":"Ultra Thin Magnetschienensystem — 3000K · DC48V · Sanan LED · CRI>90 · 24°.","name":"Klappbares Wabenraster für Magnetschiene"},
-      "magnetic-track-spotlight": {"description":"Ultra Thin Magnetschienensystem — 3000K · DC48V · Sanan LED · CRI>90 · 24°.","name":"Strahler für Magnetschiene"},
-      "magnetic-track-double-spotlight": {"description":"Ultra Thin Magnetschienensystem — 3000K · DC48V · Sanan LED · CRI>90 · 24° · erhältlich in Weiß und Schwarz.","name":"Doppelstrahler für Magnetschiene"},
-      "magnetic-track-flexible-light": {"description":"Ultra Thin Magnetschienensystem — 3000K · DC48V · Sanan LED · CRI>90 · 360°.","name":"Flexible Lichtleiste für Magnetschiene"},
-      "power-supply-220v-dc48v": {"description":"Ultra Thin Magnetschienensystem — Eingang 180-245V · Ausgang DC48V · erhältlich in Weiß und Schwarz.","name":"Netzteil 220V → DC48V"},
-      "ultra-thin-surface-mounted-track": {"description":"Ultra Thin Magnetschienensystem.","name":"Ultraflache Aufbauschiene"},
-      "track-connector": {"description":"Ultra Thin Magnetschienensystem — Aufbau.","name":"Schienenverbinder"},
-      "magnetic-track-pendant-light": {"description":"Ultra Thin Magnetschienensystem — 3000K · DC48V · Sanan LED · CRI>90 · 24°.","name":"Pendelleuchte für Magnetschiene"},
-      "wire-cover-box": {"description":"Ultra Thin Magnetschienensystem.","name":"Kabelabdeckbox"},
-      "track-feed-box-5a": {"description":"Ultra Thin Magnetschienensystem — 5A.","name":"Schienen-Einspeisebox 5A"},
+      "water-vapour-fireplace-700": {
+        "name": "Wasserdampf-Kamin 700 mm — mattschwarz",
+        "short": "Wasserdampf-Kamin · 70 cm breit",
+        "description": "Wasserdampf-Kamin mit lebensechter 3D-Flamme (Wassernebel + LED), 128 Flammenfarben und App-Steuerung. Kein Rauch, keine Wärme — reine Atmosphäre. Oberfläche mattschwarz. 230V."
+      },
+      "water-vapour-fireplace-800": {
+        "name": "Wasserdampf-Kamin 800 mm — mattschwarz",
+        "short": "Wasserdampf-Kamin · 80 cm breit",
+        "description": "Wasserdampf-Kamin mit lebensechter 3D-Flamme (Wassernebel + LED), 128 Flammenfarben und App-Steuerung. Kein Rauch, keine Wärme — reine Atmosphäre. Oberfläche mattschwarz. 230V."
+      },
+      "water-vapour-fireplace-1000": {
+        "name": "Wasserdampf-Kamin 1000 mm — mattschwarz",
+        "short": "Wasserdampf-Kamin · 100 cm breit",
+        "description": "Wasserdampf-Kamin mit lebensechter 3D-Flamme (Wassernebel + LED), 128 Flammenfarben und App-Steuerung. Kein Rauch, keine Wärme — reine Atmosphäre. Oberfläche mattschwarz. 230V."
+      },
+      "water-vapour-fireplace-1200": {
+        "name": "Wasserdampf-Kamin 1200 mm — mattschwarz",
+        "short": "Wasserdampf-Kamin · 120 cm breit",
+        "description": "Wasserdampf-Kamin mit lebensechter 3D-Flamme (Wassernebel + LED), 128 Flammenfarben und App-Steuerung. Kein Rauch, keine Wärme — reine Atmosphäre. Oberfläche mattschwarz. 230V."
+      },
+      "water-vapour-fireplace-1500": {
+        "name": "Wasserdampf-Kamin 1500 mm — mattschwarz",
+        "short": "Wasserdampf-Kamin · 150 cm breit",
+        "description": "Wasserdampf-Kamin mit lebensechter 3D-Flamme (Wassernebel + LED), 128 Flammenfarben und App-Steuerung. Kein Rauch, keine Wärme — reine Atmosphäre. Oberfläche mattschwarz. 230V."
+      },
+      "water-vapour-fireplace-1800": {
+        "name": "Wasserdampf-Kamin 1800 mm — mattschwarz",
+        "short": "Wasserdampf-Kamin · 180 cm breit",
+        "description": "Wasserdampf-Kamin mit lebensechter 3D-Flamme (Wassernebel + LED), 128 Flammenfarben und App-Steuerung. Kein Rauch, keine Wärme — reine Atmosphäre. Oberfläche mattschwarz. 230V."
+      },
+      "water-vapour-fireplace-2000": {
+        "name": "Wasserdampf-Kamin 2000 mm — mattschwarz",
+        "short": "Wasserdampf-Kamin · 200 cm breit",
+        "description": "Wasserdampf-Kamin mit lebensechter 3D-Flamme (Wassernebel + LED), 128 Flammenfarben und App-Steuerung. Kein Rauch, keine Wärme — reine Atmosphäre. Oberfläche mattschwarz. 230V."
+      },
+      "water-vapour-fireplace-2500": {
+        "name": "Wasserdampf-Kamin 2500 mm — mattschwarz",
+        "short": "Wasserdampf-Kamin · 250 cm breit",
+        "description": "Wasserdampf-Kamin mit lebensechter 3D-Flamme (Wassernebel + LED), 128 Flammenfarben und App-Steuerung. Kein Rauch, keine Wärme — reine Atmosphäre. Oberfläche mattschwarz. 230V."
+      },
+      "water-vapour-fireplace-3000": {
+        "name": "Wasserdampf-Kamin 3000 mm — mattschwarz",
+        "short": "Wasserdampf-Kamin · 300 cm breit",
+        "description": "Wasserdampf-Kamin mit lebensechter 3D-Flamme (Wassernebel + LED), 128 Flammenfarben und App-Steuerung. Kein Rauch, keine Wärme — reine Atmosphäre. Oberfläche mattschwarz. 230V."
+      },
+      "spc-vloer-licht-eiken-visgraat": {
+        "name": "SPC-Boden Helle Eiche Fischgrät",
+        "description": "SPC-Boden in Holzoptik, Helle Eiche Fischgrät. Abriebfest, wasserfest und einfach zu verlegen — geeignet für Wohn- und Geschäftsräume."
+      },
+      "spc-vloer-gerookt-eiken": {
+        "name": "SPC-Boden Räuchereiche",
+        "description": "SPC-Boden in Holzoptik, Räuchereiche. Abriebfest, wasserfest und einfach zu verlegen — geeignet für Wohn- und Geschäftsräume."
+      },
+      "spc-vloer-honing-eiken": {
+        "name": "SPC-Boden Honigeiche",
+        "description": "SPC-Boden in Holzoptik, Honigeiche. Abriebfest, wasserfest und einfach zu verlegen — geeignet für Wohn- und Geschäftsräume."
+      },
+      "spc-vloer-naturel-eiken": {
+        "name": "SPC-Boden Eiche naturell",
+        "description": "SPC-Boden in Holzoptik, Eiche naturell. Abriebfest, wasserfest und einfach zu verlegen — geeignet für Wohn- und Geschäftsräume."
+      },
+      "spc-vloer-greige-eiken": {
+        "name": "SPC-Boden Eiche greige",
+        "description": "SPC-Boden in Holzoptik, Eiche greige. Abriebfest, wasserfest und einfach zu verlegen — geeignet für Wohn- und Geschäftsräume."
+      },
+      "spc-vloer-natuur-eiken": {
+        "name": "SPC-Boden Eiche Natur",
+        "description": "SPC-Boden in Holzoptik, Eiche Natur. Abriebfest, wasserfest und einfach zu verlegen — geeignet für Wohn- und Geschäftsräume."
+      },
+      "spc-vloer-grijs-eiken": {
+        "name": "SPC-Boden Eiche grau",
+        "description": "SPC-Boden in Holzoptik, Eiche grau. Abriebfest, wasserfest und einfach zu verlegen — geeignet für Wohn- und Geschäftsräume."
+      },
+      "spc-vloer-teak-goudbruin": {
+        "name": "SPC-Boden Teak goldbraun",
+        "description": "SPC-Boden in Holzoptik, Teak goldbraun. Abriebfest, wasserfest und einfach zu verlegen — geeignet für Wohn- und Geschäftsräume."
+      },
+      "spc-vloer-greige-eiken-visgraat": {
+        "name": "SPC-Boden Eiche greige Fischgrät",
+        "description": "SPC-Boden in Holzoptik, Eiche greige Fischgrät. Abriebfest, wasserfest und einfach zu verlegen — geeignet für Wohn- und Geschäftsräume."
+      },
+      "magnetic-track-floodlight": {
+        "description": "Ultra Thin Magnetschienensystem — 3000K · DC48V · Sanan LED · CRI>90 · 120°.",
+        "name": "Fluter für Magnetschiene"
+      },
+      "magnetic-track-grille-light": {
+        "description": "Ultra Thin Magnetschienensystem — 3000K · DC48V · Sanan LED · CRI>90 · 24°.",
+        "name": "Rasterleuchte für Magnetschiene"
+      },
+      "magnetic-track-honeycomb-grille-light": {
+        "description": "Ultra Thin Magnetschienensystem — 3000K · DC48V · Sanan LED · CRI>90 · 24°.",
+        "name": "Wabenrasterleuchte für Magnetschiene"
+      },
+      "magnetic-track-folding-floodlight": {
+        "description": "Ultra Thin Magnetschienensystem — 3000K · DC48V · Sanan LED · CRI>90 · 120°.",
+        "name": "Klappbarer Fluter für Magnetschiene"
+      },
+      "magnetic-track-folding-grille-light": {
+        "description": "Ultra Thin Magnetschienensystem — 3000K · DC48V · Sanan LED · CRI>90 · 24°.",
+        "name": "Klappbare Rasterleuchte für Magnetschiene"
+      },
+      "magnetic-track-folding-honeycomb-grille": {
+        "description": "Ultra Thin Magnetschienensystem — 3000K · DC48V · Sanan LED · CRI>90 · 24°.",
+        "name": "Klappbares Wabenraster für Magnetschiene"
+      },
+      "magnetic-track-spotlight": {
+        "description": "Ultra Thin Magnetschienensystem — 3000K · DC48V · Sanan LED · CRI>90 · 24°.",
+        "name": "Strahler für Magnetschiene"
+      },
+      "magnetic-track-double-spotlight": {
+        "description": "Ultra Thin Magnetschienensystem — 3000K · DC48V · Sanan LED · CRI>90 · 24° · erhältlich in Weiß und Schwarz.",
+        "name": "Doppelstrahler für Magnetschiene"
+      },
+      "magnetic-track-flexible-light": {
+        "description": "Ultra Thin Magnetschienensystem — 3000K · DC48V · Sanan LED · CRI>90 · 360°.",
+        "name": "Flexible Lichtleiste für Magnetschiene"
+      },
+      "power-supply-220v-dc48v": {
+        "description": "Ultra Thin Magnetschienensystem — Eingang 180-245V · Ausgang DC48V · erhältlich in Weiß und Schwarz.",
+        "name": "Netzteil 220V → DC48V"
+      },
+      "ultra-thin-surface-mounted-track": {
+        "description": "Ultra Thin Magnetschienensystem.",
+        "name": "Ultraflache Aufbauschiene"
+      },
+      "track-connector": {
+        "description": "Ultra Thin Magnetschienensystem — Aufbau.",
+        "name": "Schienenverbinder"
+      },
+      "magnetic-track-pendant-light": {
+        "description": "Ultra Thin Magnetschienensystem — 3000K · DC48V · Sanan LED · CRI>90 · 24°.",
+        "name": "Pendelleuchte für Magnetschiene"
+      },
+      "wire-cover-box": {
+        "description": "Ultra Thin Magnetschienensystem.",
+        "name": "Kabelabdeckbox"
+      },
+      "track-feed-box-5a": {
+        "description": "Ultra Thin Magnetschienensystem — 5A.",
+        "name": "Schienen-Einspeisebox 5A"
+      },
       "shower-tray-drainage-match-with-the-shower-trays-1765881447305": {
         "name": "Duschwannen-Ablauf",
         "short": "Duschwannen-Ablauf, passend zu den Duschwannen."
@@ -914,7 +1022,11 @@
     "techText": "Ergebnisse laut Datenblatt: Brandklasse, Frost-Tau, Wasseraufnahme, UV-Alterung, Fleck- und Abriebfestigkeit sowie Materialerklärungen. Das vollständige Datenblatt steht zum Download bereit.",
     "techFire": "Brandklasse",
     "techZero": "PVC, Phthalate oder VOC nachgewiesen",
-    "techGroup": { "specs": "Produktspezifikationen", "tests": "Prüfergebnisse", "composition": "Zusammensetzung und Sicherheit" },
+    "techGroup": {
+      "specs": "Produktspezifikationen",
+      "tests": "Prüfergebnisse",
+      "composition": "Zusammensetzung und Sicherheit"
+    },
     "techDownload": "Technisches Datenblatt herunterladen",
     "tech": {
       "fire": "Brandklasse",
@@ -2231,7 +2343,7 @@
     "increaseQuantity": "Menge erhöhen"
   },
   "cookieConsent": {
-    "body": "Wir verwenden Analyse-Cookies, um diese Website zu verbessern.",
+    "body": "Wir verwenden Analyse- und Marketing-Cookies (Google Analytics, Meta Pixel), um diese Website und unsere Werbung zu verbessern.",
     "accept": "Akzeptieren",
     "decline": "Ablehnen",
     "more": "Mehr erfahren"
@@ -2326,69 +2438,6 @@
     "mirrorCount": "Anzahl",
     "fitsTwice": "Schmaler · 2 × möglich",
     "standaloneBasin": "Hängender Waschtisch"
-  },
-  "fairLead": {
-    "metaTitle": "Hinterlassen Sie Ihre Daten · Stand C109",
-    "metaDescription": "Habitat One auf der 360 by Cevisama, Feria Valencia. Hinterlassen Sie Ihre Daten — wir melden uns nach der Messe.",
-    "standWord": "Stand",
-    "hallWord": "Halle",
-    "title": "Schön, Sie kennenzulernen. Hinterlassen Sie Ihre Daten.",
-    "lead": "Nach der Messe melden wir uns in Ruhe bei Ihnen — mit genau dem, wonach Sie suchen. Keine Visitenkarte nötig.",
-    "name": "Name",
-    "email": "E-Mail",
-    "phone": "Telefon",
-    "company": "Firma (optional)",
-    "role": "Was führt Sie zu uns?",
-    "role_architect": "Architekt",
-    "role_ontwerper": "Designer / Innenarchitektur",
-    "role_aannemer": "Bauunternehmer",
-    "role_wederverkoper": "Ich möchte Ihre Produkte verkaufen",
-    "role_particulier": "Privatkunde",
-    "role_anders": "Sonstiges",
-    "wish": "Worum geht es?",
-    "wishPh": "Zum Beispiel: Flexible Stone für eine Villa in Moraira — Preise und Muster.",
-    "send": "Senden",
-    "sending": "Wird gesendet…",
-    "doneTitle": "Vielen Dank.",
-    "doneText": "Sie erhalten gleich eine Bestätigung per E-Mail. Nach der Messe melden wir uns bei Ihnen.",
-    "queuedText": "Die Verbindung in der Halle ist weg. Ihre Daten liegen sicher auf diesem Telefon und werden automatisch gesendet, sobald wieder Empfang da ist — lassen Sie diese Seite bitte offen.",
-    "error": "Senden fehlgeschlagen. Bitte prüfen Sie Ihre E-Mail-Adresse und versuchen Sie es erneut.",
-    "privacy": "Wir verwenden Ihre Daten nur, um Sie nach der Messe zu Habitat One zu kontaktieren. Keine Weitergabe an Dritte; eine E-Mail genügt zur Abmeldung.",
-    "fairInfo": "Alle Messeinformationen",
-    "standTitle": "Besucher erfassen",
-    "standLead": "Name und E-Mail genügen; der Rest hilft bei der Nachverfolgung.",
-    "standToday": "Heute auf diesem Gerät",
-    "standQueued": "{n} wartet auf Verbindung — bleibt gespeichert",
-    "standNext": "Nächster Besucher",
-    "standMailLanguage": "Sprache der Bestätigungsmail",
-    "standSave": "Speichern und Bestätigung senden",
-    "standQrTitle": "Oder der Besucher macht es selbst",
-    "standQrHelp": "Diesen Code mit dem eigenen Telefon scannen lassen — dann trägt er seine Daten selbst ein.",
-    "otherWhich": "Und zwar?",
-    "otherWhichPh": "z. B. Fotograf, Projektentwickler, Presse",
-    "interestsLabel": "Was dürfen wir Ihnen schicken?",
-    "interest_stalen": "Muster",
-    "interest_prijzen": "Preise",
-    "interest_content": "Bilder und Unterlagen",
-    "interest_showroom": "Showroom in Jávea besuchen",
-    "place": "Stadt",
-    "placePh": "z. B. Valencia",
-    "country": "Land",
-    "mailLanguage": "Sprache der Bestätigung"
-  },
-  "fairFilms": {
-    "metaTitle": "Die Filme von unserem Messestand",
-    "metaDescription": "Die Filme von unserem Stand auf der 360 by Cevisama: Material, Produktion und Anwendungen von Flexible Stone.",
-    "standWord": "Stand",
-    "hallWord": "Halle",
-    "title": "Die Filme von unserem Stand",
-    "lead": "Was auf der Messe über den Bildschirm lief, jetzt in Ruhe zum Ansehen. Ohne Ton — der Text steht im Bild, auf Spanisch und Englisch.",
-    "materiaalTitle": "Material und Produktion",
-    "materiaalText": "Woraus Flexible Stone besteht, wie es produziert wird und was die technischen Prüfungen zeigen.",
-    "outro": "Fragen zu einem Projekt, zu Preisen oder Mustern? Antworten Sie einfach auf unsere E-Mail oder rufen Sie an — wir helfen gern.",
-    "cta": "Flexible Stone entdecken",
-    "beursloopTitle": "Der Messefilm",
-    "beursloopText": "Der Film, der den ganzen Tag auf unserem Stand lief: Sortiment, Anwendungen und Atmosphäre."
   },
   "basinAccessories": {
     "title": "Ergänzen Sie Ihr Aufsatzbecken",

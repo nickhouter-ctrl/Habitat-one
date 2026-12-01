@@ -89,7 +89,7 @@ export const services: Service[] = [
     slug: "architecture-interior-design",
     icon: "Compass",
     accent: "sea",
-    image: "/projects/wip/86.jpg",
+    image: "/projects/wip/36.jpg",
     title: {
       en: "Architecture & interior design",
       nl: "Architectuur & interieurontwerp",
@@ -153,7 +153,7 @@ export const services: Service[] = [
     slug: "construction-renovation",
     icon: "HardHat",
     accent: "olive",
-    image: "/projects/wip/87.jpg",
+    image: "/projects/wip/42.jpg",
     title: {
       en: "Construction & renovation",
       nl: "Bouw & renovatie",
@@ -217,7 +217,7 @@ export const services: Service[] = [
     slug: "property-search-acquisition",
     icon: "Home",
     accent: "gold",
-    image: "/projects/wip/93.jpg",
+    image: "/projects/wip/25.jpg",
     title: {
       en: "Property search & acquisition",
       nl: "Woningzoektocht & aankoop",
@@ -281,7 +281,7 @@ export const services: Service[] = [
     slug: "anton-abogados-lawyer-javea",
     icon: "Scale",
     accent: "sea",
-    image: "/projects/wip/92.jpg",
+    image: "/projects/wip/40.jpg",
     isPartner: true,
     partner: {
       name: "Antón Abogados · Jávea/Xàbia",

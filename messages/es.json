@@ -269,39 +269,147 @@
     "featured": "Destacado",
     "colour": "Colores",
     "i18n": {
-      "water-vapour-fireplace-700": {"name":"Chimenea de vapor de agua 700 mm — negro mate","short":"Chimenea de vapor de agua · 70 cm de ancho","description":"Chimenea de vapor de agua con una llama 3D realista (niebla de agua + LED), 128 colores de llama y control por app. Sin humo ni calor — pura ambientación. Acabado negro mate. 230V."},
-      "water-vapour-fireplace-800": {"name":"Chimenea de vapor de agua 800 mm — negro mate","short":"Chimenea de vapor de agua · 80 cm de ancho","description":"Chimenea de vapor de agua con una llama 3D realista (niebla de agua + LED), 128 colores de llama y control por app. Sin humo ni calor — pura ambientación. Acabado negro mate. 230V."},
-      "water-vapour-fireplace-1000": {"name":"Chimenea de vapor de agua 1000 mm — negro mate","short":"Chimenea de vapor de agua · 100 cm de ancho","description":"Chimenea de vapor de agua con una llama 3D realista (niebla de agua + LED), 128 colores de llama y control por app. Sin humo ni calor — pura ambientación. Acabado negro mate. 230V."},
-      "water-vapour-fireplace-1200": {"name":"Chimenea de vapor de agua 1200 mm — negro mate","short":"Chimenea de vapor de agua · 120 cm de ancho","description":"Chimenea de vapor de agua con una llama 3D realista (niebla de agua + LED), 128 colores de llama y control por app. Sin humo ni calor — pura ambientación. Acabado negro mate. 230V."},
-      "water-vapour-fireplace-1500": {"name":"Chimenea de vapor de agua 1500 mm — negro mate","short":"Chimenea de vapor de agua · 150 cm de ancho","description":"Chimenea de vapor de agua con una llama 3D realista (niebla de agua + LED), 128 colores de llama y control por app. Sin humo ni calor — pura ambientación. Acabado negro mate. 230V."},
-      "water-vapour-fireplace-1800": {"name":"Chimenea de vapor de agua 1800 mm — negro mate","short":"Chimenea de vapor de agua · 180 cm de ancho","description":"Chimenea de vapor de agua con una llama 3D realista (niebla de agua + LED), 128 colores de llama y control por app. Sin humo ni calor — pura ambientación. Acabado negro mate. 230V."},
-      "water-vapour-fireplace-2000": {"name":"Chimenea de vapor de agua 2000 mm — negro mate","short":"Chimenea de vapor de agua · 200 cm de ancho","description":"Chimenea de vapor de agua con una llama 3D realista (niebla de agua + LED), 128 colores de llama y control por app. Sin humo ni calor — pura ambientación. Acabado negro mate. 230V."},
-      "water-vapour-fireplace-2500": {"name":"Chimenea de vapor de agua 2500 mm — negro mate","short":"Chimenea de vapor de agua · 250 cm de ancho","description":"Chimenea de vapor de agua con una llama 3D realista (niebla de agua + LED), 128 colores de llama y control por app. Sin humo ni calor — pura ambientación. Acabado negro mate. 230V."},
-      "water-vapour-fireplace-3000": {"name":"Chimenea de vapor de agua 3000 mm — negro mate","short":"Chimenea de vapor de agua · 300 cm de ancho","description":"Chimenea de vapor de agua con una llama 3D realista (niebla de agua + LED), 128 colores de llama y control por app. Sin humo ni calor — pura ambientación. Acabado negro mate. 230V."},
-      "spc-vloer-licht-eiken-visgraat": {"name":"Suelo SPC Roble claro espiga","description":"Suelo SPC con aspecto de madera en roble claro espiga. Resistente al desgaste y al agua, y fácil de instalar — apto para viviendas y locales comerciales."},
-      "spc-vloer-gerookt-eiken": {"name":"Suelo SPC Roble ahumado","description":"Suelo SPC con aspecto de madera en roble ahumado. Resistente al desgaste y al agua, y fácil de instalar — apto para viviendas y locales comerciales."},
-      "spc-vloer-honing-eiken": {"name":"Suelo SPC Roble miel","description":"Suelo SPC con aspecto de madera en roble miel. Resistente al desgaste y al agua, y fácil de instalar — apto para viviendas y locales comerciales."},
-      "spc-vloer-naturel-eiken": {"name":"Suelo SPC Roble natural","description":"Suelo SPC con aspecto de madera en roble natural. Resistente al desgaste y al agua, y fácil de instalar — apto para viviendas y locales comerciales."},
-      "spc-vloer-greige-eiken": {"name":"Suelo SPC Roble greige","description":"Suelo SPC con aspecto de madera en roble greige. Resistente al desgaste y al agua, y fácil de instalar — apto para viviendas y locales comerciales."},
-      "spc-vloer-natuur-eiken": {"name":"Suelo SPC Roble natura","description":"Suelo SPC con aspecto de madera en roble natura. Resistente al desgaste y al agua, y fácil de instalar — apto para viviendas y locales comerciales."},
-      "spc-vloer-grijs-eiken": {"name":"Suelo SPC Roble gris","description":"Suelo SPC con aspecto de madera en roble gris. Resistente al desgaste y al agua, y fácil de instalar — apto para viviendas y locales comerciales."},
-      "spc-vloer-teak-goudbruin": {"name":"Suelo SPC Teca marrón dorado","description":"Suelo SPC con aspecto de madera en teca marrón dorado. Resistente al desgaste y al agua, y fácil de instalar — apto para viviendas y locales comerciales."},
-      "spc-vloer-greige-eiken-visgraat": {"name":"Suelo SPC Roble greige espiga","description":"Suelo SPC con aspecto de madera en roble greige espiga. Resistente al desgaste y al agua, y fácil de instalar — apto para viviendas y locales comerciales."},
-      "magnetic-track-floodlight": {"description":"Sistema de carril magnético Ultra Thin — 3000K · DC48V · Sanan LED · CRI>90 · 120°.","name":"Proyector para carril magnético"},
-      "magnetic-track-grille-light": {"description":"Sistema de carril magnético Ultra Thin — 3000K · DC48V · Sanan LED · CRI>90 · 24°.","name":"Luminaria de rejilla para carril magnético"},
-      "magnetic-track-honeycomb-grille-light": {"description":"Sistema de carril magnético Ultra Thin — 3000K · DC48V · Sanan LED · CRI>90 · 24°.","name":"Luminaria de rejilla panal para carril magnético"},
-      "magnetic-track-folding-floodlight": {"description":"Sistema de carril magnético Ultra Thin — 3000K · DC48V · Sanan LED · CRI>90 · 120°.","name":"Proyector abatible para carril magnético"},
-      "magnetic-track-folding-grille-light": {"description":"Sistema de carril magnético Ultra Thin — 3000K · DC48V · Sanan LED · CRI>90 · 24°.","name":"Luminaria de rejilla abatible para carril magnético"},
-      "magnetic-track-folding-honeycomb-grille": {"description":"Sistema de carril magnético Ultra Thin — 3000K · DC48V · Sanan LED · CRI>90 · 24°.","name":"Rejilla panal abatible para carril magnético"},
-      "magnetic-track-spotlight": {"description":"Sistema de carril magnético Ultra Thin — 3000K · DC48V · Sanan LED · CRI>90 · 24°.","name":"Foco para carril magnético"},
-      "magnetic-track-double-spotlight": {"description":"Sistema de carril magnético Ultra Thin — 3000K · DC48V · Sanan LED · CRI>90 · 24° · disponible en blanco y negro.","name":"Foco doble para carril magnético"},
-      "magnetic-track-flexible-light": {"description":"Sistema de carril magnético Ultra Thin — 3000K · DC48V · Sanan LED · CRI>90 · 360°.","name":"Línea de luz flexible para carril magnético"},
-      "power-supply-220v-dc48v": {"description":"Sistema de carril magnético Ultra Thin — entrada 180-245V · salida DC48V · disponible en blanco y negro.","name":"Fuente de alimentación 220V → DC48V"},
-      "ultra-thin-surface-mounted-track": {"description":"Sistema de carril magnético Ultra Thin.","name":"Carril de superficie ultrafino"},
-      "track-connector": {"description":"Sistema de carril magnético Ultra Thin — de superficie.","name":"Conector de carril"},
-      "magnetic-track-pendant-light": {"description":"Sistema de carril magnético Ultra Thin — 3000K · DC48V · Sanan LED · CRI>90 · 24°.","name":"Lámpara colgante para carril magnético"},
-      "wire-cover-box": {"description":"Sistema de carril magnético Ultra Thin.","name":"Caja tapacables"},
-      "track-feed-box-5a": {"description":"Sistema de carril magnético Ultra Thin — 5A.","name":"Caja de alimentación de carril 5A"},
+      "water-vapour-fireplace-700": {
+        "name": "Chimenea de vapor de agua 700 mm — negro mate",
+        "short": "Chimenea de vapor de agua · 70 cm de ancho",
+        "description": "Chimenea de vapor de agua con una llama 3D realista (niebla de agua + LED), 128 colores de llama y control por app. Sin humo ni calor — pura ambientación. Acabado negro mate. 230V."
+      },
+      "water-vapour-fireplace-800": {
+        "name": "Chimenea de vapor de agua 800 mm — negro mate",
+        "short": "Chimenea de vapor de agua · 80 cm de ancho",
+        "description": "Chimenea de vapor de agua con una llama 3D realista (niebla de agua + LED), 128 colores de llama y control por app. Sin humo ni calor — pura ambientación. Acabado negro mate. 230V."
+      },
+      "water-vapour-fireplace-1000": {
+        "name": "Chimenea de vapor de agua 1000 mm — negro mate",
+        "short": "Chimenea de vapor de agua · 100 cm de ancho",
+        "description": "Chimenea de vapor de agua con una llama 3D realista (niebla de agua + LED), 128 colores de llama y control por app. Sin humo ni calor — pura ambientación. Acabado negro mate. 230V."
+      },
+      "water-vapour-fireplace-1200": {
+        "name": "Chimenea de vapor de agua 1200 mm — negro mate",
+        "short": "Chimenea de vapor de agua · 120 cm de ancho",
+        "description": "Chimenea de vapor de agua con una llama 3D realista (niebla de agua + LED), 128 colores de llama y control por app. Sin humo ni calor — pura ambientación. Acabado negro mate. 230V."
+      },
+      "water-vapour-fireplace-1500": {
+        "name": "Chimenea de vapor de agua 1500 mm — negro mate",
+        "short": "Chimenea de vapor de agua · 150 cm de ancho",
+        "description": "Chimenea de vapor de agua con una llama 3D realista (niebla de agua + LED), 128 colores de llama y control por app. Sin humo ni calor — pura ambientación. Acabado negro mate. 230V."
+      },
+      "water-vapour-fireplace-1800": {
+        "name": "Chimenea de vapor de agua 1800 mm — negro mate",
+        "short": "Chimenea de vapor de agua · 180 cm de ancho",
+        "description": "Chimenea de vapor de agua con una llama 3D realista (niebla de agua + LED), 128 colores de llama y control por app. Sin humo ni calor — pura ambientación. Acabado negro mate. 230V."
+      },
+      "water-vapour-fireplace-2000": {
+        "name": "Chimenea de vapor de agua 2000 mm — negro mate",
+        "short": "Chimenea de vapor de agua · 200 cm de ancho",
+        "description": "Chimenea de vapor de agua con una llama 3D realista (niebla de agua + LED), 128 colores de llama y control por app. Sin humo ni calor — pura ambientación. Acabado negro mate. 230V."
+      },
+      "water-vapour-fireplace-2500": {
+        "name": "Chimenea de vapor de agua 2500 mm — negro mate",
+        "short": "Chimenea de vapor de agua · 250 cm de ancho",
+        "description": "Chimenea de vapor de agua con una llama 3D realista (niebla de agua + LED), 128 colores de llama y control por app. Sin humo ni calor — pura ambientación. Acabado negro mate. 230V."
+      },
+      "water-vapour-fireplace-3000": {
+        "name": "Chimenea de vapor de agua 3000 mm — negro mate",
+        "short": "Chimenea de vapor de agua · 300 cm de ancho",
+        "description": "Chimenea de vapor de agua con una llama 3D realista (niebla de agua + LED), 128 colores de llama y control por app. Sin humo ni calor — pura ambientación. Acabado negro mate. 230V."
+      },
+      "spc-vloer-licht-eiken-visgraat": {
+        "name": "Suelo SPC Roble claro espiga",
+        "description": "Suelo SPC con aspecto de madera en roble claro espiga. Resistente al desgaste y al agua, y fácil de instalar — apto para viviendas y locales comerciales."
+      },
+      "spc-vloer-gerookt-eiken": {
+        "name": "Suelo SPC Roble ahumado",
+        "description": "Suelo SPC con aspecto de madera en roble ahumado. Resistente al desgaste y al agua, y fácil de instalar — apto para viviendas y locales comerciales."
+      },
+      "spc-vloer-honing-eiken": {
+        "name": "Suelo SPC Roble miel",
+        "description": "Suelo SPC con aspecto de madera en roble miel. Resistente al desgaste y al agua, y fácil de instalar — apto para viviendas y locales comerciales."
+      },
+      "spc-vloer-naturel-eiken": {
+        "name": "Suelo SPC Roble natural",
+        "description": "Suelo SPC con aspecto de madera en roble natural. Resistente al desgaste y al agua, y fácil de instalar — apto para viviendas y locales comerciales."
+      },
+      "spc-vloer-greige-eiken": {
+        "name": "Suelo SPC Roble greige",
+        "description": "Suelo SPC con aspecto de madera en roble greige. Resistente al desgaste y al agua, y fácil de instalar — apto para viviendas y locales comerciales."
+      },
+      "spc-vloer-natuur-eiken": {
+        "name": "Suelo SPC Roble natura",
+        "description": "Suelo SPC con aspecto de madera en roble natura. Resistente al desgaste y al agua, y fácil de instalar — apto para viviendas y locales comerciales."
+      },
+      "spc-vloer-grijs-eiken": {
+        "name": "Suelo SPC Roble gris",
+        "description": "Suelo SPC con aspecto de madera en roble gris. Resistente al desgaste y al agua, y fácil de instalar — apto para viviendas y locales comerciales."
+      },
+      "spc-vloer-teak-goudbruin": {
+        "name": "Suelo SPC Teca marrón dorado",
+        "description": "Suelo SPC con aspecto de madera en teca marrón dorado. Resistente al desgaste y al agua, y fácil de instalar — apto para viviendas y locales comerciales."
+      },
+      "spc-vloer-greige-eiken-visgraat": {
+        "name": "Suelo SPC Roble greige espiga",
+        "description": "Suelo SPC con aspecto de madera en roble greige espiga. Resistente al desgaste y al agua, y fácil de instalar — apto para viviendas y locales comerciales."
+      },
+      "magnetic-track-floodlight": {
+        "description": "Sistema de carril magnético Ultra Thin — 3000K · DC48V · Sanan LED · CRI>90 · 120°.",
+        "name": "Proyector para carril magnético"
+      },
+      "magnetic-track-grille-light": {
+        "description": "Sistema de carril magnético Ultra Thin — 3000K · DC48V · Sanan LED · CRI>90 · 24°.",
+        "name": "Luminaria de rejilla para carril magnético"
+      },
+      "magnetic-track-honeycomb-grille-light": {
+        "description": "Sistema de carril magnético Ultra Thin — 3000K · DC48V · Sanan LED · CRI>90 · 24°.",
+        "name": "Luminaria de rejilla panal para carril magnético"
+      },
+      "magnetic-track-folding-floodlight": {
+        "description": "Sistema de carril magnético Ultra Thin — 3000K · DC48V · Sanan LED · CRI>90 · 120°.",
+        "name": "Proyector abatible para carril magnético"
+      },
+      "magnetic-track-folding-grille-light": {
+        "description": "Sistema de carril magnético Ultra Thin — 3000K · DC48V · Sanan LED · CRI>90 · 24°.",
+        "name": "Luminaria de rejilla abatible para carril magnético"
+      },
+      "magnetic-track-folding-honeycomb-grille": {
+        "description": "Sistema de carril magnético Ultra Thin — 3000K · DC48V · Sanan LED · CRI>90 · 24°.",
+        "name": "Rejilla panal abatible para carril magnético"
+      },
+      "magnetic-track-spotlight": {
+        "description": "Sistema de carril magnético Ultra Thin — 3000K · DC48V · Sanan LED · CRI>90 · 24°.",
+        "name": "Foco para carril magnético"
+      },
+      "magnetic-track-double-spotlight": {
+        "description": "Sistema de carril magnético Ultra Thin — 3000K · DC48V · Sanan LED · CRI>90 · 24° · disponible en blanco y negro.",
+        "name": "Foco doble para carril magnético"
+      },
+      "magnetic-track-flexible-light": {
+        "description": "Sistema de carril magnético Ultra Thin — 3000K · DC48V · Sanan LED · CRI>90 · 360°.",
+        "name": "Línea de luz flexible para carril magnético"
+      },
+      "power-supply-220v-dc48v": {
+        "description": "Sistema de carril magnético Ultra Thin — entrada 180-245V · salida DC48V · disponible en blanco y negro.",
+        "name": "Fuente de alimentación 220V → DC48V"
+      },
+      "ultra-thin-surface-mounted-track": {
+        "description": "Sistema de carril magnético Ultra Thin.",
+        "name": "Carril de superficie ultrafino"
+      },
+      "track-connector": {
+        "description": "Sistema de carril magnético Ultra Thin — de superficie.",
+        "name": "Conector de carril"
+      },
+      "magnetic-track-pendant-light": {
+        "description": "Sistema de carril magnético Ultra Thin — 3000K · DC48V · Sanan LED · CRI>90 · 24°.",
+        "name": "Lámpara colgante para carril magnético"
+      },
+      "wire-cover-box": {
+        "description": "Sistema de carril magnético Ultra Thin.",
+        "name": "Caja tapacables"
+      },
+      "track-feed-box-5a": {
+        "description": "Sistema de carril magnético Ultra Thin — 5A.",
+        "name": "Caja de alimentación de carril 5A"
+      },
       "shower-tray-drainage-match-with-the-shower-trays-1765881447305": {
         "name": "Desagüe de plato de ducha",
         "short": "Desagüe de plato de ducha, a juego con los platos de ducha."
@@ -914,7 +1022,11 @@
     "techText": "Resultados según la ficha técnica: clase de fuego, hielo-deshielo, absorción de agua, envejecimiento UV, resistencia a manchas y abrasión y declaraciones del material. La ficha completa se puede descargar.",
     "techFire": "clase de fuego",
     "techZero": "PVC, ftalatos o COV detectados",
-    "techGroup": { "specs": "Especificaciones del producto", "tests": "Resultados de ensayo", "composition": "Composición y seguridad" },
+    "techGroup": {
+      "specs": "Especificaciones del producto",
+      "tests": "Resultados de ensayo",
+      "composition": "Composición y seguridad"
+    },
     "techDownload": "Descargar la ficha técnica",
     "tech": {
       "fire": "Clase de fuego",
@@ -2231,7 +2343,7 @@
     "increaseQuantity": "Aumentar cantidad"
   },
   "cookieConsent": {
-    "body": "Usamos cookies de análisis para mejorar este sitio web.",
+    "body": "Usamos cookies de análisis y de marketing (Google Analytics, Meta Pixel) para mejorar este sitio web y nuestros anuncios.",
     "accept": "Aceptar",
     "decline": "Rechazar",
     "more": "Más información"
@@ -2326,69 +2438,6 @@
     "mirrorCount": "Cantidad",
     "fitsTwice": "Más estrecho · 2 × posible",
     "standaloneBasin": "Lavabo suspendido"
-  },
-  "fairLead": {
-    "metaTitle": "Déjanos tus datos · Stand C109",
-    "metaDescription": "Habitat One en 360 by Cevisama, Feria Valencia. Déjanos tus datos y te contactamos después de la feria.",
-    "standWord": "Stand",
-    "hallWord": "Pabellón",
-    "title": "Un placer conocerte. Déjanos tus datos.",
-    "lead": "Después de la feria te contactamos con calma, con exactamente lo que buscas. No hace falta tarjeta de visita.",
-    "name": "Nombre",
-    "email": "Correo electrónico",
-    "phone": "Teléfono",
-    "company": "Empresa (opcional)",
-    "role": "¿Qué te trae por aquí?",
-    "role_architect": "Arquitecto",
-    "role_ontwerper": "Diseñador / interiorismo",
-    "role_aannemer": "Constructor",
-    "role_wederverkoper": "Quiero vender vuestros productos",
-    "role_particulier": "Cliente particular",
-    "role_anders": "Otro",
-    "wish": "¿De qué se trata?",
-    "wishPh": "Por ejemplo: Flexible Stone para una villa en Moraira — precios y muestras.",
-    "send": "Enviar",
-    "sending": "Enviando…",
-    "doneTitle": "Gracias.",
-    "doneText": "En breve recibirás una confirmación por correo. Te contactamos después de la feria.",
-    "queuedText": "Se ha caído la conexión en el pabellón. Tus datos están guardados en este teléfono y se enviarán solos en cuanto haya cobertura — deja esta página abierta.",
-    "error": "No se ha podido enviar. Revisa tu correo electrónico e inténtalo de nuevo.",
-    "privacy": "Solo usamos tus datos para contactarte sobre Habitat One después de la feria. Nunca se comparten con terceros; para darte de baja basta un correo.",
-    "fairInfo": "Toda la información de la feria",
-    "standTitle": "Registrar visitante",
-    "standLead": "Con el nombre y el correo basta; el resto ayuda en el seguimiento.",
-    "standToday": "Hoy en este dispositivo",
-    "standQueued": "{n} pendiente(s) de conexión — se guardan",
-    "standNext": "Siguiente visitante",
-    "standMailLanguage": "Idioma del correo de confirmación",
-    "standSave": "Guardar y enviar confirmación",
-    "standQrTitle": "O que lo haga el visitante",
-    "standQrHelp": "Que escanee este código con su móvil y rellene sus datos él mismo.",
-    "otherWhich": "¿Qué exactamente?",
-    "otherWhichPh": "p. ej. fotógrafo, promotor, prensa",
-    "interestsLabel": "¿Qué te enviamos?",
-    "interest_stalen": "Muestras",
-    "interest_prijzen": "Precios",
-    "interest_content": "Imágenes y documentación",
-    "interest_showroom": "Visitar el showroom en Jávea",
-    "place": "Ciudad",
-    "placePh": "p. ej. Valencia",
-    "country": "País",
-    "mailLanguage": "Idioma de la confirmación"
-  },
-  "fairFilms": {
-    "metaTitle": "Los vídeos de nuestro stand",
-    "metaDescription": "Los vídeos que se proyectaron en nuestro stand en 360 by Cevisama: material, producción y aplicaciones de Flexible Stone.",
-    "standWord": "Stand",
-    "hallWord": "Pabellón",
-    "title": "Los vídeos de nuestro stand",
-    "lead": "Lo que se veía en la pantalla de la feria, para verlo otra vez con calma. Sin sonido: el texto aparece en imagen, en español e inglés.",
-    "materiaalTitle": "Material y producción",
-    "materiaalText": "De qué está hecho Flexible Stone, cómo se produce y qué resultados dan los ensayos técnicos.",
-    "outro": "¿Dudas sobre un proyecto, precios o muestras? Responde a nuestro correo o llámanos: estaremos encantados de ayudarte.",
-    "cta": "Descubre Flexible Stone",
-    "beursloopTitle": "El vídeo del stand",
-    "beursloopText": "El vídeo que se proyectó todo el día en nuestro stand: la gama, las aplicaciones y el ambiente."
   },
   "basinAccessories": {
     "title": "Completa tu lavabo",
