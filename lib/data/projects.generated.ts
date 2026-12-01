@@ -120,6 +120,9 @@ export const catalogProjects: CatalogProject[] = [
     "beforeImage": "/projects/wip/64.jpg",
     "afterImage": "/projects/wip/16.jpg",
     "gallery": [
+      "/projects/wip/126.jpg",
+      "/projects/wip/127.jpg",
+      "/projects/wip/128.jpg",
       "/projects/wip/15.jpg",
       "/projects/wip/11.jpg",
       "/projects/wip/3.jpg",
