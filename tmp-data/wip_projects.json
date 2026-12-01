@@ -109,7 +109,9 @@
     "completion_date": "2026-11-27",
     "architectural_style": "Mediterranean",
     "meta_title": "Villa Balcón al Mar",
-    "meta_description": "A classic Spanish house in Balcón al Mar, Jávea, on its way to becoming a luxury villa: a dug-out ground floor with higher ceilings, more space and arches that frame the sea."
+    "meta_description": "A classic Spanish house in Balcón al Mar, Jávea, on its way to becoming a luxury villa: a dug-out ground floor with higher ceilings, more space and arches that frame the sea.",
+    "gallery_limit": 40,
+    "gallery_sort": "sort_order"
   },
   {
     "client_name": "",
