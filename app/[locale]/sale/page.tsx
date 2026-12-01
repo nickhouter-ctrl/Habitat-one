@@ -25,8 +25,8 @@ export default async function SalePage({ params }: { params: Promise<{ locale: s
 
   const steps = [
     { icon: Users, n: 1, img: "/site/spaces_browser.jpg" },
-    { icon: ClipboardList, n: 2, img: "/projects/wip/93.jpg" },
-    { icon: HardHat, n: 3, img: "/projects/wip/91.jpg" },
+    { icon: ClipboardList, n: 2, img: "/projects/wip/25.jpg" },
+    { icon: HardHat, n: 3, img: "/projects/wip/57.jpg" },
     { icon: Send, n: 4, img: "/site/material_card.jpg" },
   ];
 
