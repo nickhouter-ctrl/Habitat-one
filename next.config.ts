@@ -32,6 +32,14 @@ const nextConfig: NextConfig = {
   // crawlers en oude links — vang 'm af i.p.v. een 404 uit [slug].
   async redirects() {
     return [
+      // De beurspagina's (360 by Cevisama, sept 2026) zijn na de beurs weg. De
+      // QR-codes en links van de stand landen op de homepage.
+      { source: "/beurs", destination: "/", permanent: false },
+      { source: "/beurs/films", destination: "/", permanent: false },
+      { source: "/feria", destination: "/", permanent: false },
+      { source: "/:locale(nl|es|de|fr|zh)/beurs", destination: "/:locale", permanent: false },
+      { source: "/:locale(nl|es|de|fr|zh)/beurs/films", destination: "/:locale", permanent: false },
+      { source: "/:locale(nl|es|de|fr|zh)/feria", destination: "/:locale", permanent: false },
       // De vloerencollectie heet nu SPC in plaats van PVC — dat is de juiste
       // naam voor het materiaal. De oude adressen zijn gedeeld en staan in
       // Google, dus die verwijzen permanent door in plaats van een 404 te

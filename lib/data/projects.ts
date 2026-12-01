@@ -3,10 +3,7 @@ import { catalogProjects, type CatalogProject } from "./projects.generated";
 export type Project = CatalogProject & { scope: string };
 
 /** Hand-picked before/after pairs and featured ordering per project (overrides the auto-derived ones). */
-const OVERRIDES: Record<string, { before?: string; after?: string; priority?: number }> = {
-  // Villa Montgó — the clear pair: derelict white villa  →  finished villa at twilight
-  montgo: { before: "/projects/wip/72.jpg", after: "/projects/wip/93.jpg", priority: 100 },
-};
+const OVERRIDES: Record<string, { before?: string; after?: string; priority?: number }> = {};
 
 function scopeOf(p: CatalogProject): string {
   const parts = [p.type];

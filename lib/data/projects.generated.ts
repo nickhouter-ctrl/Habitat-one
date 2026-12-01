@@ -83,41 +83,6 @@ export const catalogProjects: CatalogProject[] = [
     ]
   },
   {
-    "id": 6,
-    "slug": "montgo",
-    "title": "Montgo",
-    "summary": "Complete renovation of a villa at Montgó's foot, featuring Hans van Dalen's contemporary design and high-end materials from Habitat One.",
-    "description": "Nestled at the foot of the Montgó, this villa is currently undergoing a complete renovation, transforming it into a refined and contemporary living space. The design has once again been created by Hans van Dalen, bringing a clear architectural vision that blends elegance with functionality. Using carefully selected materials from Habitat One, every element—from textures to finishes—is chosen to create a harmonious and high-end result. This project reflects our commitment to craftsmanship, detail, and creating timeless homes in exceptional locations.",
-    "location": "Xabia, Spain",
-    "type": "Renovation",
-    "style": "Contemporary",
-    "rooms": null,
-    "durationDays": null,
-    "year": 2026,
-    "featured": false,
-    "beforeImage": "/projects/wip/87.jpg",
-    "afterImage": "/projects/wip/94.jpg",
-    "gallery": [
-      "/projects/wip/91.jpg",
-      "/projects/wip/92.jpg",
-      "/projects/wip/93.jpg",
-      "/projects/wip/69.jpg",
-      "/projects/wip/89.jpg",
-      "/projects/wip/70.jpg",
-      "/projects/wip/81.jpg",
-      "/projects/wip/76.jpg",
-      "/projects/wip/86.jpg"
-    ],
-    "products": [
-      "travertine",
-      "italian-travertine-",
-      "linear-travertine",
-      "rockface-stone",
-      "ando-cement-",
-      "zen-ando-cement-board"
-    ]
-  },
-  {
     "id": 5,
     "slug": "vila-yojosa",
     "title": "Vila Yojosa",
