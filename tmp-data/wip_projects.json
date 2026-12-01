@@ -19,8 +19,7 @@
     "meta_title": "Oliva Boutique Hotel ",
     "meta_description": "A renovation project in Oliva where we are transforming an existing building into a luxury boutique hotel. The entire concept is designed by Hans van Dalen, featuring interiors fully furnished with Habitat One pieces, from the walls and finishes to the bathrooms and every detail in between",
     "created_at": "2025-08-27T07:59:28.142466",
-    "updated_at": "2026-03-25T12:49:52.775382",
-    "gallery_limit": 12
+    "updated_at": "2026-03-25T12:49:52.775382"
   },
   {
     "id": 3,
@@ -42,8 +41,7 @@
     "meta_title": "Modern Luxury Villa Renovation in Benissa by Habitat One",
     "meta_description": "Discover a standout modern villa renovation in Benissa, crafted by Hans van Dalen and Habitat One, featuring luxury finishes and flexible stone materials.",
     "created_at": "2026-03-23T14:04:44.341962",
-    "updated_at": "2026-03-30T08:02:11.424539",
-    "gallery_limit": 40
+    "updated_at": "2026-03-30T08:02:11.424539"
   },
   {
     "id": 5,
@@ -110,9 +108,7 @@
     "completion_date": "2026-11-27",
     "architectural_style": "Mediterranean",
     "meta_title": "Villa Balcón al Mar",
-    "meta_description": "A classic Spanish house in Balcón al Mar, Jávea, on its way to becoming a luxury villa: a dug-out ground floor with higher ceilings, more space and arches that frame the sea.",
-    "gallery_limit": 40,
-    "gallery_sort": "sort_order"
+    "meta_description": "A classic Spanish house in Balcón al Mar, Jávea, on its way to becoming a luxury villa: a dug-out ground floor with higher ceilings, more space and arches that frame the sea."
   },
   {
     "client_name": "",
@@ -135,8 +131,6 @@
     "completion_date": "2026-11-24",
     "architectural_style": "Mediterranean",
     "meta_title": "Sea-view Villa Cap Negre",
-    "meta_description": "A complete renovation of a sea-view home in Jávea: new floors, exposed wooden beams, rooms that open up to the sea and a brand-new pool.",
-    "gallery_limit": 40,
-    "gallery_sort": "sort_order"
+    "meta_description": "A complete renovation of a sea-view home in Jávea: new floors, exposed wooden beams, rooms that open up to the sea and a brand-new pool."
   }
 ]

@@ -133,11 +133,7 @@ export default async function ProjectDetailPage({ params }: { params: Promise<{ 
 
       {/* ---- Full-bleed stacked gallery ---- */}
       {project.gallery.length > 0 && (
-        <ProjectShowcase
-          images={project.gallery}
-          identifier="Flexible Stone"
-          title={project.title}
-        />
+        <ProjectShowcase images={project.gallery} title={project.title} />
       )}
 
       {/* ---- Materials used ---- */}

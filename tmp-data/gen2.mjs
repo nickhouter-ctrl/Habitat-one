@@ -510,10 +510,10 @@ const outProjects = wipProjects
     const renos = imgs.filter((i) => i.image_tag === "renovation");
     const after = (results[0] || imgs[0] || {}).id;
     const before = (renos[0] || results[results.length - 1] || imgs[imgs.length - 1] || {}).id;
-    // gallery: result images first, then a few renovation images, excluding the "after" id, max 9
-    // gallery_sort "sort_order": one timeline (before → progress → latest) instead of results-then-renovation
-    const pool = p.gallery_sort === "sort_order" ? [...imgs].sort((a, b) => (a.sort_order ?? 0) - (b.sort_order ?? 0)) : [...results, ...renos];
-    const galleryImgs = pool.filter((i) => i.id !== after).slice(0, p.gallery_limit ?? 9);
+    // gallery = one ascending timeline: before/construction photos (renovation, by sort_order),
+    // then progress/result photos and renders (result, by sort_order). All images, no cap.
+    const bySort = (a, b) => (a.sort_order ?? 0) - (b.sort_order ?? 0);
+    const galleryImgs = [...[...renos].sort(bySort), ...[...results].sort(bySort)];
     return {
       id: p.id,
       slug: p.slug,
