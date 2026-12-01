@@ -65,7 +65,7 @@ export default async function TipArticlePage({
     headline: a.title,
     description: a.intro,
     inLanguage: locale,
-    image: "https://www.habitat-one.com/projects/wip/87.jpg",
+    image: "https://www.habitat-one.com/projects/wip/42.jpg",
     datePublished: "2026-06-15",
     author: { "@type": "Organization", name: "Habitat One" },
     publisher: {
@@ -86,7 +86,7 @@ export default async function TipArticlePage({
     <>
       <JsonLd data={articleJsonLd} />
       <JsonLd data={breadcrumb} />
-      <PageHeader eyebrow={`${a.eyebrow} · ${a.readTime}`} title={a.title} intro={a.intro} image="/projects/wip/87.jpg" />
+      <PageHeader eyebrow={`${a.eyebrow} · ${a.readTime}`} title={a.title} intro={a.intro} image="/projects/wip/42.jpg" />
 
       <Section>
         <Container className="max-w-3xl">
