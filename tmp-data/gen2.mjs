@@ -519,7 +519,8 @@ const outProjects = wipProjects
       beforeImage: before ? `/projects/wip/${before}.jpg` : null,
       afterImage: after ? `/projects/wip/${after}.jpg` : null,
       gallery: galleryImgs.map((i) => `/projects/wip/${i.id}.jpg`),
-      products: relForProject(p),
+      // related_products in wip_projects overrides the keyword guess ([] = show no materials)
+      products: Array.isArray(p.related_products) ? p.related_products : relForProject(p),
     };
   });
 fs.writeFileSync(
