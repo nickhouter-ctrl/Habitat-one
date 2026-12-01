@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { brandOf } from "@/lib/data/brands";
-import { term } from "@/lib/data/catalog-i18n";
+import { productName, term } from "@/lib/data/catalog-i18n";
 import Image from "next/image";
 import { notFound } from "next/navigation";
 import { ArrowUpRight } from "lucide-react";
@@ -14,6 +14,7 @@ import { BackLink } from "@/components/ui/back-link";
 import { ProductCard } from "@/components/cards/product-card";
 import { ProductDetailLayout } from "@/components/product-detail-layout";
 import { productCombinations } from "@/lib/data/product-options.generated";
+import type { BasinAccessory } from "@/lib/data/basin-accessories";
 import { ProductDocuments } from "@/components/product-documents";
 import { FlexibleStonePanel } from "@/components/sections/flexible-stone-panel";
 import { flexibleStoneDatasheet, getProductDocs, type DocLocale } from "@/lib/data/product-docs";
@@ -37,11 +38,11 @@ export function generateStaticParams() {
 async function productI18n(
   locale: string,
   slug: string,
-): Promise<{ name?: string; short?: string }> {
+): Promise<{ name?: string; short?: string; description?: string }> {
   const m = (await getMessages({ locale })) as Record<string, unknown>;
   const products = (m.products as Record<string, unknown>) ?? {};
   const i18n =
-    (products.i18n as Record<string, { name?: string; short?: string }>) ?? {};
+    (products.i18n as Record<string, { name?: string; short?: string; description?: string }>) ?? {};
   return i18n[slug] ?? {};
 }
 
@@ -55,8 +56,10 @@ export async function generateMetadata({
   if (!p) return { title: "Product" };
   const tr = await productI18n(locale, slug);
   // Flexible Stone (wall-panels) names stay English in every locale.
-  const enName = p.collection === "wall-panels" ? p.name : tr.name ?? p.name;
-  const desc = tr.short ?? p.short ?? p.description ?? undefined;
+  // Zonder eigen vertaling gaat de (Nederlandse) Brauer-naam door het
+  // woordenboek — anders stond er Nederlands in de Spaanse <title>.
+  const enName = p.collection === "wall-panels" ? p.name : tr.name ?? productName(p.name, locale);
+  const desc = tr.short ?? tr.description ?? p.short ?? p.description ?? undefined;
   // Per-product social image (relative paths resolve against metadataBase;
   // Brauer photos are absolute Supabase URLs and pass through as-is).
   const ogImages = p.image ? [{ url: p.image, alt: enName }] : undefined;
@@ -91,10 +94,10 @@ const collectionIdentifierPrefix: Record<string, string> = {
   doors: "Flexible Stone · Doors",
   accessories: "Brauer · Accessories",
   "door-accessories": "Door details",
-  bloempotten: "Garden · Bloempotten",
-  verlichting: "Verlichting",
-  schakelmateriaal: "Schakelmateriaal",
-  acrylpanelen: "Solid Surface · Acrylpanelen",
+  bloempotten: "Garden · Planters",
+  verlichting: "Lighting",
+  schakelmateriaal: "Switches",
+  acrylpanelen: "Solid Surface · Acrylic Panels",
   sfeerhaarden: "Ambience · Water Vapour",
   "spc-vloeren": "Flooring · SPC",
 };
@@ -115,12 +118,14 @@ export default async function ProductDetailPage({
   const tr = await productI18n(locale, slug);
   // Flexible Stone (wall-panels) names stay English in every locale.
   const name =
-    product.collection === "wall-panels" ? product.name : tr.name ?? product.name;
+    product.collection === "wall-panels" ? product.name : tr.name ?? productName(product.name, locale);
   const lead = tr.short ?? product.short ?? null;
   // Product-omschrijvingen bestaan in nl/de/en/es; talen zonder eigen vertaling
   // (fr/zh) vallen terug op Engels vóór de onvertaalde brontekst.
   const i18n = product.descriptionI18n as Record<string, string | undefined> | null | undefined;
-  const localized = i18n?.[locale] ?? i18n?.en;
+  // Vertaling in messages (products.i18n.<slug>.description) gaat vóór de
+  // productdata: daar staan SPC, verlichting en sfeerhaarden zonder es/fr/zh.
+  const localized = tr.description ?? i18n?.[locale] ?? i18n?.en;
   const description = localized ?? product.description ?? null;
 
   const related = relatedProducts(product, 8);
@@ -210,6 +215,10 @@ export default async function ProductDetailPage({
             spaceList={spaceList}
             variantVideos={media?.videos}
             combinations={productCombinations[product.id]}
+            basinAccessories={product.brand === "brauer" && product.productType === "Waskommen"
+              ? catalogProducts.filter(p => p.brand === "brauer" && ["Klikwaste", "Design sifon", "Design sifon compact"].includes(p.name))
+                .map(p => ({ slug: p.slug, name: p.name, kind: p.name === "Klikwaste" ? "waste" : "siphon", combinations: productCombinations[p.id] ?? [] } satisfies BasinAccessory))
+              : undefined}
             inStock={product.availability === "stock"}
             labels={{
               aboutThisProduct: t("aboutThisProduct"),

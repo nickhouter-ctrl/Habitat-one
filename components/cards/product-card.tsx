@@ -8,7 +8,7 @@ import { Link } from "@/i18n/navigation";
 import { hasColourOptions, type CatalogProduct } from "@/lib/data/catalog";
 import { PriceTag } from "@/components/account/price-tag";
 import { brandOf } from "@/lib/data/brands";
-import { productName } from "@/lib/data/catalog-i18n";
+import { productName, term } from "@/lib/data/catalog-i18n";
 import { useLocale } from "next-intl";
 import { cn } from "@/lib/utils";
 
@@ -169,14 +169,14 @@ export function ProductCard({
               {kleurStalen.slice(0, 8).map((w) => (
                 <span
                   key={w.value}
-                  title={w.label}
+                  title={term(w.label, locale)}
                   onMouseEnter={() => setAangewezen(w.value)}
                   className={cn(
                     "relative block h-5 w-5 overflow-hidden rounded-full border bg-paper transition-colors",
                     (aangewezen ?? kleur) === w.value ? "border-ink" : "border-ink/15 hover:border-ink/50",
                   )}
                 >
-                  <Image src={w.image!} alt={w.label} fill sizes="20px" className="scale-[1.6] object-cover" />
+                  <Image src={w.image!} alt={term(w.label, locale)} fill sizes="20px" className="scale-[1.6] object-cover" />
                 </span>
               ))}
             </span>

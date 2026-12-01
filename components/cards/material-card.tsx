@@ -1,8 +1,9 @@
 import Image from "next/image";
 import { ArrowUpRight } from "lucide-react";
+import { useLocale } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { TiltCard } from "@/components/ui/tilt-card";
-import type { CatalogMaterial } from "@/lib/data/catalog";
+import { materialName, type CatalogMaterial } from "@/lib/data/catalog";
 import { cn } from "@/lib/utils";
 
 export function MaterialCard({
@@ -16,6 +17,8 @@ export function MaterialCard({
   countLabel?: string;
   className?: string;
 }) {
+  // Naam in de taal van de pagina (nameI18n); material.name is Nederlands.
+  const name = materialName(material.slug, useLocale());
   const desc = description ?? material.description;
   return (
     <TiltCard className={cn("h-full", className)} intensity={8} lift={7}>
@@ -24,7 +27,7 @@ export function MaterialCard({
           {material.image ? (
             <Image
               src={material.image}
-              alt={material.name}
+              alt={name}
               fill
               sizes="(max-width:640px) 50vw, (max-width:1024px) 33vw, 25vw"
               className="object-cover transition-transform duration-[1.2s] ease-out group-hover:scale-110"
@@ -34,7 +37,7 @@ export function MaterialCard({
           )}
           <div className="absolute inset-0 bg-gradient-to-t from-clay-800 via-clay-800/20 to-transparent" />
           <div className="absolute inset-x-0 bottom-0 p-5">
-            <h3 className="font-display text-2xl leading-tight">{material.name}</h3>
+            <h3 className="font-display text-2xl leading-tight">{name}</h3>
             {desc && <p className="mt-1.5 line-clamp-2 text-sm text-cream/70">{desc}</p>}
             <span className="mt-3 inline-flex items-center gap-1.5 text-[0.72rem] font-semibold uppercase tracking-[0.16em] text-terracotta-300 transition-colors group-hover:text-cream">
               {countLabel}

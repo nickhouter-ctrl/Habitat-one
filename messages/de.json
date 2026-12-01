@@ -1,8 +1,8 @@
 {
   "meta": {
     "siteName": "Habitat One",
-    "title": "Habitat One — Transparent bauen & Materialien in Jávea/Xàbia",
-    "description": "Habitat One ist ein Experience Center für innovative, hochwertige Baumaterialien in Jávea/Xàbia. Volle Transparenz über Produkte, Lieferanten, Preise und Margen — plus ein vertrautes Netzwerk aus Architekten, Bauunternehmern, Anwälten und Gestores."
+    "title": "Baumaterialien in Jávea/Xàbia — Habitat One",
+    "description": "Baustoffhändler und Showroom in Jávea/Xàbia an der Costa Blanca: flexibler Stein, SPC-Böden, Wandverkleidung, Brauer-Armaturen und mehr. Transparente Preise, nach Termin."
   },
   "nav": {
     "home": "Start",
@@ -22,6 +22,7 @@
     "openMenu": "Menü öffnen",
     "searchPlaceholder": "Produkte, Kollektionen, Räume suchen…",
     "location": "Standort",
+    "buildingMaterials": "Baumaterialien in Jávea",
     "inspiration": "Inspiration",
     "inspEvents": "Veranstaltungen",
     "inspInspireren": "Inspirieren lassen",
@@ -60,6 +61,7 @@
     "scroll": "Scrollen",
     "badge": "Experience Center · Jávea/Xàbia, Costa Blanca",
     "title": "See, Feel & Experience.",
+    "h1": "Baumaterialien in Jávea/Xàbia · Costa Blanca",
     "subtitle": "Habitat One ist ein Experience Center für innovative, hochwertige Baumaterialien. Sehen, fühlen und vergleichen — mit voller Transparenz über Produkte, Lieferanten, Preise und Margen sowie einem vertrauten Netzwerk, das dein gesamtes Projekt begleitet.",
     "ctaPrimary": "Entdecke die Materialien"
   },
@@ -267,6 +269,147 @@
     "featured": "Empfohlen",
     "colour": "Farben",
     "i18n": {
+      "water-vapour-fireplace-700": {
+        "name": "Wasserdampf-Kamin 700 mm — mattschwarz",
+        "short": "Wasserdampf-Kamin · 70 cm breit",
+        "description": "Wasserdampf-Kamin mit lebensechter 3D-Flamme (Wassernebel + LED), 128 Flammenfarben und App-Steuerung. Kein Rauch, keine Wärme — reine Atmosphäre. Oberfläche mattschwarz. 230V."
+      },
+      "water-vapour-fireplace-800": {
+        "name": "Wasserdampf-Kamin 800 mm — mattschwarz",
+        "short": "Wasserdampf-Kamin · 80 cm breit",
+        "description": "Wasserdampf-Kamin mit lebensechter 3D-Flamme (Wassernebel + LED), 128 Flammenfarben und App-Steuerung. Kein Rauch, keine Wärme — reine Atmosphäre. Oberfläche mattschwarz. 230V."
+      },
+      "water-vapour-fireplace-1000": {
+        "name": "Wasserdampf-Kamin 1000 mm — mattschwarz",
+        "short": "Wasserdampf-Kamin · 100 cm breit",
+        "description": "Wasserdampf-Kamin mit lebensechter 3D-Flamme (Wassernebel + LED), 128 Flammenfarben und App-Steuerung. Kein Rauch, keine Wärme — reine Atmosphäre. Oberfläche mattschwarz. 230V."
+      },
+      "water-vapour-fireplace-1200": {
+        "name": "Wasserdampf-Kamin 1200 mm — mattschwarz",
+        "short": "Wasserdampf-Kamin · 120 cm breit",
+        "description": "Wasserdampf-Kamin mit lebensechter 3D-Flamme (Wassernebel + LED), 128 Flammenfarben und App-Steuerung. Kein Rauch, keine Wärme — reine Atmosphäre. Oberfläche mattschwarz. 230V."
+      },
+      "water-vapour-fireplace-1500": {
+        "name": "Wasserdampf-Kamin 1500 mm — mattschwarz",
+        "short": "Wasserdampf-Kamin · 150 cm breit",
+        "description": "Wasserdampf-Kamin mit lebensechter 3D-Flamme (Wassernebel + LED), 128 Flammenfarben und App-Steuerung. Kein Rauch, keine Wärme — reine Atmosphäre. Oberfläche mattschwarz. 230V."
+      },
+      "water-vapour-fireplace-1800": {
+        "name": "Wasserdampf-Kamin 1800 mm — mattschwarz",
+        "short": "Wasserdampf-Kamin · 180 cm breit",
+        "description": "Wasserdampf-Kamin mit lebensechter 3D-Flamme (Wassernebel + LED), 128 Flammenfarben und App-Steuerung. Kein Rauch, keine Wärme — reine Atmosphäre. Oberfläche mattschwarz. 230V."
+      },
+      "water-vapour-fireplace-2000": {
+        "name": "Wasserdampf-Kamin 2000 mm — mattschwarz",
+        "short": "Wasserdampf-Kamin · 200 cm breit",
+        "description": "Wasserdampf-Kamin mit lebensechter 3D-Flamme (Wassernebel + LED), 128 Flammenfarben und App-Steuerung. Kein Rauch, keine Wärme — reine Atmosphäre. Oberfläche mattschwarz. 230V."
+      },
+      "water-vapour-fireplace-2500": {
+        "name": "Wasserdampf-Kamin 2500 mm — mattschwarz",
+        "short": "Wasserdampf-Kamin · 250 cm breit",
+        "description": "Wasserdampf-Kamin mit lebensechter 3D-Flamme (Wassernebel + LED), 128 Flammenfarben und App-Steuerung. Kein Rauch, keine Wärme — reine Atmosphäre. Oberfläche mattschwarz. 230V."
+      },
+      "water-vapour-fireplace-3000": {
+        "name": "Wasserdampf-Kamin 3000 mm — mattschwarz",
+        "short": "Wasserdampf-Kamin · 300 cm breit",
+        "description": "Wasserdampf-Kamin mit lebensechter 3D-Flamme (Wassernebel + LED), 128 Flammenfarben und App-Steuerung. Kein Rauch, keine Wärme — reine Atmosphäre. Oberfläche mattschwarz. 230V."
+      },
+      "spc-vloer-licht-eiken-visgraat": {
+        "name": "SPC-Boden Helle Eiche Fischgrät",
+        "description": "SPC-Boden in Holzoptik, Helle Eiche Fischgrät. Abriebfest, wasserfest und einfach zu verlegen — geeignet für Wohn- und Geschäftsräume."
+      },
+      "spc-vloer-gerookt-eiken": {
+        "name": "SPC-Boden Räuchereiche",
+        "description": "SPC-Boden in Holzoptik, Räuchereiche. Abriebfest, wasserfest und einfach zu verlegen — geeignet für Wohn- und Geschäftsräume."
+      },
+      "spc-vloer-honing-eiken": {
+        "name": "SPC-Boden Honigeiche",
+        "description": "SPC-Boden in Holzoptik, Honigeiche. Abriebfest, wasserfest und einfach zu verlegen — geeignet für Wohn- und Geschäftsräume."
+      },
+      "spc-vloer-naturel-eiken": {
+        "name": "SPC-Boden Eiche naturell",
+        "description": "SPC-Boden in Holzoptik, Eiche naturell. Abriebfest, wasserfest und einfach zu verlegen — geeignet für Wohn- und Geschäftsräume."
+      },
+      "spc-vloer-greige-eiken": {
+        "name": "SPC-Boden Eiche greige",
+        "description": "SPC-Boden in Holzoptik, Eiche greige. Abriebfest, wasserfest und einfach zu verlegen — geeignet für Wohn- und Geschäftsräume."
+      },
+      "spc-vloer-natuur-eiken": {
+        "name": "SPC-Boden Eiche Natur",
+        "description": "SPC-Boden in Holzoptik, Eiche Natur. Abriebfest, wasserfest und einfach zu verlegen — geeignet für Wohn- und Geschäftsräume."
+      },
+      "spc-vloer-grijs-eiken": {
+        "name": "SPC-Boden Eiche grau",
+        "description": "SPC-Boden in Holzoptik, Eiche grau. Abriebfest, wasserfest und einfach zu verlegen — geeignet für Wohn- und Geschäftsräume."
+      },
+      "spc-vloer-teak-goudbruin": {
+        "name": "SPC-Boden Teak goldbraun",
+        "description": "SPC-Boden in Holzoptik, Teak goldbraun. Abriebfest, wasserfest und einfach zu verlegen — geeignet für Wohn- und Geschäftsräume."
+      },
+      "spc-vloer-greige-eiken-visgraat": {
+        "name": "SPC-Boden Eiche greige Fischgrät",
+        "description": "SPC-Boden in Holzoptik, Eiche greige Fischgrät. Abriebfest, wasserfest und einfach zu verlegen — geeignet für Wohn- und Geschäftsräume."
+      },
+      "magnetic-track-floodlight": {
+        "description": "Ultra Thin Magnetschienensystem — 3000K · DC48V · Sanan LED · CRI>90 · 120°.",
+        "name": "Fluter für Magnetschiene"
+      },
+      "magnetic-track-grille-light": {
+        "description": "Ultra Thin Magnetschienensystem — 3000K · DC48V · Sanan LED · CRI>90 · 24°.",
+        "name": "Rasterleuchte für Magnetschiene"
+      },
+      "magnetic-track-honeycomb-grille-light": {
+        "description": "Ultra Thin Magnetschienensystem — 3000K · DC48V · Sanan LED · CRI>90 · 24°.",
+        "name": "Wabenrasterleuchte für Magnetschiene"
+      },
+      "magnetic-track-folding-floodlight": {
+        "description": "Ultra Thin Magnetschienensystem — 3000K · DC48V · Sanan LED · CRI>90 · 120°.",
+        "name": "Klappbarer Fluter für Magnetschiene"
+      },
+      "magnetic-track-folding-grille-light": {
+        "description": "Ultra Thin Magnetschienensystem — 3000K · DC48V · Sanan LED · CRI>90 · 24°.",
+        "name": "Klappbare Rasterleuchte für Magnetschiene"
+      },
+      "magnetic-track-folding-honeycomb-grille": {
+        "description": "Ultra Thin Magnetschienensystem — 3000K · DC48V · Sanan LED · CRI>90 · 24°.",
+        "name": "Klappbares Wabenraster für Magnetschiene"
+      },
+      "magnetic-track-spotlight": {
+        "description": "Ultra Thin Magnetschienensystem — 3000K · DC48V · Sanan LED · CRI>90 · 24°.",
+        "name": "Strahler für Magnetschiene"
+      },
+      "magnetic-track-double-spotlight": {
+        "description": "Ultra Thin Magnetschienensystem — 3000K · DC48V · Sanan LED · CRI>90 · 24° · erhältlich in Weiß und Schwarz.",
+        "name": "Doppelstrahler für Magnetschiene"
+      },
+      "magnetic-track-flexible-light": {
+        "description": "Ultra Thin Magnetschienensystem — 3000K · DC48V · Sanan LED · CRI>90 · 360°.",
+        "name": "Flexible Lichtleiste für Magnetschiene"
+      },
+      "power-supply-220v-dc48v": {
+        "description": "Ultra Thin Magnetschienensystem — Eingang 180-245V · Ausgang DC48V · erhältlich in Weiß und Schwarz.",
+        "name": "Netzteil 220V → DC48V"
+      },
+      "ultra-thin-surface-mounted-track": {
+        "description": "Ultra Thin Magnetschienensystem.",
+        "name": "Ultraflache Aufbauschiene"
+      },
+      "track-connector": {
+        "description": "Ultra Thin Magnetschienensystem — Aufbau.",
+        "name": "Schienenverbinder"
+      },
+      "magnetic-track-pendant-light": {
+        "description": "Ultra Thin Magnetschienensystem — 3000K · DC48V · Sanan LED · CRI>90 · 24°.",
+        "name": "Pendelleuchte für Magnetschiene"
+      },
+      "wire-cover-box": {
+        "description": "Ultra Thin Magnetschienensystem.",
+        "name": "Kabelabdeckbox"
+      },
+      "track-feed-box-5a": {
+        "description": "Ultra Thin Magnetschienensystem — 5A.",
+        "name": "Schienen-Einspeisebox 5A"
+      },
       "shower-tray-drainage-match-with-the-shower-trays-1765881447305": {
         "name": "Duschwannen-Ablauf",
         "short": "Duschwannen-Ablauf, passend zu den Duschwannen."
@@ -879,7 +1022,11 @@
     "techText": "Ergebnisse laut Datenblatt: Brandklasse, Frost-Tau, Wasseraufnahme, UV-Alterung, Fleck- und Abriebfestigkeit sowie Materialerklärungen. Das vollständige Datenblatt steht zum Download bereit.",
     "techFire": "Brandklasse",
     "techZero": "PVC, Phthalate oder VOC nachgewiesen",
-    "techGroup": { "specs": "Produktspezifikationen", "tests": "Prüfergebnisse", "composition": "Zusammensetzung und Sicherheit" },
+    "techGroup": {
+      "specs": "Produktspezifikationen",
+      "tests": "Prüfergebnisse",
+      "composition": "Zusammensetzung und Sicherheit"
+    },
     "techDownload": "Technisches Datenblatt herunterladen",
     "tech": {
       "fire": "Brandklasse",
@@ -1190,7 +1337,7 @@
     "errorEmail": "Bitte geben Sie eine gültige E-Mail-Adresse ein.",
     "infoTitle": "Habitat One",
     "addressLabel": "Showroom & Studio",
-    "address": "Camí de la Fontana 3, Locales 2, 3 en 5, 03730 Jávea/Xàbia (Alicante), Spanien",
+    "address": "Camí de la Fontana 3, Locales 2, 3 y 5, 03730 Jávea/Xàbia (Alicante), Spanien",
     "phoneLabel": "Telefon",
     "emailLabel": "E-Mail",
     "hoursLabel": "Öffnungszeiten",
@@ -1292,6 +1439,8 @@
     "eyebrow": "So findest du uns",
     "title": "Unser Standort in Jávea/Xàbia",
     "intro": "Das Habitat One Experience Center liegt im Herzen von Jávea/Xàbia an der Costa Blanca. Komm vorbei, um Materialien in echt zu sehen, zu fühlen und zu vergleichen — mit kostenlosen Parkplätzen direkt vor der Tür.",
+    "metaTitle": "Showroom für Baumaterialien in Jávea/Xàbia — Adresse & Besuch",
+    "metaDescription": "Showroom für Baumaterialien in der Camí de la Fontana 3, Jávea/Xàbia (Alicante). Kostenlose Parkplätze, Besuch nach Termin von Montag bis Samstag.",
     "addressTitle": "Adresse",
     "hoursTitle": "Besuch nach Vereinbarung",
     "gettingHereTitle": "So kommst du her",
@@ -2228,6 +2377,7 @@
     "empty": "Keine Produkte in dieser Kombination.",
     "moreInfo": "Markeninformationen",
     "brauerTitle": "BRAUER bei Habitat One",
+    "brauerMetaTitle": "BRAUER-Armaturen & Badmöbel in Jávea (Xàbia)",
     "brauerLead": "Armaturen, Duschrinnen, Badmöbel und Glas in sechs Ausführungen — von Chrom und Mattschwarz bis gebürstetem Kupfer, Gold, Gunmetal und Edelstahl. Wählen Sie eine Serie und eine Farbe und ziehen Sie sie durch das ganze Bad.",
     "brauerStoryTitle": "Über BRAUER",
     "brauerStory": "BRAUER ist eine ursprünglich deutsche Marke aus dem Ruhrgebiet, seit 2020 in niederländischer Hand mit Sitz in Tiel. Die Armaturen bestehen aus massivem Messing mit zusätzlicher Nickelschicht und einer hochwertigen PVD-Beschichtung, die die Farbe tiefer und die Oberfläche härter macht. Kartuschen und Perlatoren stammen von Kerox, Neoperl und Vernet.",
@@ -2288,5 +2438,98 @@
     "mirrorCount": "Anzahl",
     "fitsTwice": "Schmaler · 2 × möglich",
     "standaloneBasin": "Hängender Waschtisch"
+  },
+  "basinAccessories": {
+    "title": "Ergänzen Sie Ihr Aufsatzbecken",
+    "intro": "Fügen Sie auf Wunsch ein Click-Clack-Ablaufventil und einen Siphon hinzu. Wählen Sie die Farbe für jedes Zubehörteil.",
+    "waste": "Click-Clack-Ablaufventil",
+    "siphon": "Siphon",
+    "none": "Nicht hinzufügen",
+    "selected": "Das Becken und {count, plural, one {das gewählte Zubehörteil werden} other {die # gewählten Zubehörteile werden}} als separate Artikel zum Angebot hinzugefügt."
+  },
+  "localSeo": {
+    "metaTitle": "Baumaterialien in Jávea (Xàbia), Costa Blanca",
+    "metaDescription": "Baumaterialien in Jávea/Xàbia: flexibler Stein, SPC-Böden, Wandpaneele, Türen, Kamine und Brauer-Armaturen. Showroom in der Camí de la Fontana 3. Besuch nach Termin.",
+    "breadcrumb": "Baumaterialien in Jávea",
+    "eyebrow": "Jávea/Xàbia · Marina Alta · Costa Blanca",
+    "h1": "Baumaterialien in Jávea (Xàbia)",
+    "intro": "Habitat One ist ein Anbieter von Baumaterialien und Oberflächen mit eigenem Showroom in Jávea/Xàbia. Hier sehen, fühlen und vergleichen Sie Materialien, bevor Sie sich entscheiden — mit transparenten Preisen und Beratung für Bauherren, Bauunternehmer, Renovierer und Architekten an der ganzen Costa Blanca.",
+    "ctaVisit": "Besuch planen",
+    "ctaDirections": "Anfahrt",
+    "whyTitle": "Warum Ihre Baumaterialien von Habitat One",
+    "why": [
+      {
+        "t": "Erst sehen und fühlen",
+        "d": "Echte Muster und ganze Paneele in unserem Showroom in Jávea. Keine Oberfläche nur nach einem Foto auswählen."
+      },
+      {
+        "t": "Transparente Preise",
+        "d": "Sie sehen, woher jedes Material kommt, was es kostet und wie sich unser Preis zusammensetzt. Keine Überraschungen im Angebot."
+      },
+      {
+        "t": "Ein Ansprechpartner für Ihr Projekt",
+        "d": "Materialien für Boden, Wand, Bad und Außenbereich, dazu ein vertrautes Netzwerk aus Architekten, Bauunternehmern, Anwälten und Gestores."
+      }
+    ],
+    "rangeTitle": "Was Sie bei uns finden",
+    "rangeIntro": "Eine Auswahl an Baumaterialien und Oberflächen von Herstellern, die wir gut kennen, passend zum mediterranen Klima.",
+    "range": {
+      "wall-panels": "Flexibler Stein: dünne Naturstein-Platten für Fassaden, Innenwände und Bäder.",
+      "spc-vloeren": "Wasserfeste, formstabile SPC-Böden, einfach über dem bestehenden Boden verlegt.",
+      "acrylpanelen": "Acrylpaneele für Bad und Küche: fugenlos, hygienisch und pflegeleicht.",
+      "backer-boards": "XPS-Bauplatten zum Fliesen, Abdichten und für den Bau von Duschen, Bänken und Möbeln.",
+      "doors": "Innentüren und Türbeschläge.",
+      "sfeerhaarden": "Kamine und Öfen für innen und außen.",
+      "verlichting": "Beleuchtung für innen und außen.",
+      "schakelmateriaal": "Design-Schalter und -Steckdosen.",
+      "bloempotten": "Pflanzgefäße für Terrasse, Garten und Patio.",
+      "bathroom": "Armaturen, Duschen und Badaccessoires von Brauer."
+    },
+    "audienceTitle": "Für Privatkunden und Profis",
+    "audience": [
+      {
+        "t": "Privatkunden",
+        "d": "Sie bauen oder renovieren in Jávea? Bringen Sie Pläne oder Fotos mit, und wir vergleichen gemeinsam die Optionen — auf Deutsch, Englisch, Spanisch oder Niederländisch."
+      },
+      {
+        "t": "Bauunternehmer und Renovierer",
+        "d": "Zeigen Sie Ihren Kunden die Materialien im Showroom und fordern Sie ein Angebot pro Projekt an."
+      },
+      {
+        "t": "Architekten und Innenarchitekten",
+        "d": "Technische Datenblätter, Muster und ein Ort, um Ihren Kunden Oberflächen zu präsentieren."
+      }
+    ],
+    "areaTitle": "Einzugsgebiet",
+    "areaText": "Unser Showroom liegt in Jávea/Xàbia. Wir arbeiten für Kunden und Profis in der gesamten Marina Alta und an der Costa Blanca, unter anderem in:",
+    "visitTitle": "Besuchen Sie unseren Showroom in Jávea",
+    "visitText": "Camí de la Fontana 3, Locales 2, 3 y 5, 03730 Jávea/Xàbia (Alicante). Kostenlose Parkplätze vor der Tür. Besuch nach Termin, Montag bis Samstag.",
+    "faqTitle": "Häufige Fragen",
+    "faq": [
+      {
+        "q": "Wo kaufe ich Baumaterialien in Jávea?",
+        "a": "Bei Habitat One, Camí de la Fontana 3 in Jávea/Xàbia. In unserem Showroom sehen und vergleichen Sie flexiblen Stein, SPC-Böden, Acrylpaneele, XPS-Platten, Türen, Kamine, Beleuchtung und Brauer-Armaturen. Besuche nach Termin."
+      },
+      {
+        "q": "Welche Baumaterialien bieten Sie an?",
+        "a": "Vor allem Ausbaumaterialien für Wände, Böden, Bäder und Außenbereiche: flexibler Stein, SPC-Böden, Acrylpaneele, XPS-Fliesenträgerplatten, Türen, Kamine, Beleuchtung, Schalter, Pflanzgefäße und Brauer-Armaturen."
+      },
+      {
+        "q": "Arbeiten Sie auch mit Bauunternehmern und Architekten?",
+        "a": "Ja. Bauunternehmer, Renovierer, Architekten und Innenarchitekten können den Showroom mit ihren Kunden besuchen, Muster und Datenblätter anfordern und ein Angebot pro Projekt erhalten."
+      },
+      {
+        "q": "Brauche ich einen Termin für den Showroom?",
+        "a": "Ja, Besuche sind immer nach Termin, Montag bis Samstag — so haben wir volle Zeit für Ihr Projekt. Buchen Sie online oder rufen Sie uns an."
+      },
+      {
+        "q": "Sind Sie auch außerhalb von Jávea tätig?",
+        "a": "Ja. Wir arbeiten in der gesamten Marina Alta und an der Costa Blanca, unter anderem in Dénia, Benitachell, Moraira, Teulada, Benissa, Calpe, Pedreguer und Gata de Gorgos."
+      },
+      {
+        "q": "Wie funktionieren Ihre Preise?",
+        "a": "Völlig transparent: Wir zeigen, woher jedes Material kommt, was es kostet und wie sich unser Preis zusammensetzt. Fordern Sie ein unverbindliches Angebot für Ihr Projekt an."
+      }
+    ]
   }
 }

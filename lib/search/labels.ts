@@ -5,6 +5,8 @@
 
 import { getTranslations } from "next-intl/server";
 import type { SearchLabels } from "@/lib/search";
+import { getProductBySlug } from "@/lib/data/catalog";
+import { productName } from "@/lib/data/catalog-i18n";
 
 export async function getSearchLabels(locale: string): Promise<SearchLabels> {
   const t = await getTranslations({ locale, namespace: "products" });
@@ -14,7 +16,13 @@ export async function getSearchLabels(locale: string): Promise<SearchLabels> {
   const kind = { collection: "kindCategory", space: "kindSpace", service: "kindService" } as const;
 
   return {
-    productName: (slug) => (t.has(`i18n.${slug}.name`) ? t(`i18n.${slug}.name`) : null),
+    // Zonder eigen vertaling: Brauer-namen (Nederlands in de bron) via het
+    // woordenboek, zodat er in /es geen Nederlandse zoeksuggesties verschijnen.
+    productName: (slug) => {
+      if (t.has(`i18n.${slug}.name`)) return t(`i18n.${slug}.name`);
+      const p = getProductBySlug(slug);
+      return p?.brand ? productName(p.name, locale) : null;
+    },
     productShort: (slug) => (t.has(`i18n.${slug}.short`) ? t(`i18n.${slug}.short`) : null),
     collectionLabel: (key) => (t.has(key) ? t(key) : key),
     spaceName: (slug) => (ts.has(`names.${slug}`) ? ts(`names.${slug}`) : slug),

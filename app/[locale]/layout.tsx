@@ -65,15 +65,6 @@ export async function generateMetadata({
       title: t("title"),
       description: t("description"),
     },
-    keywords: [
-      "bouwmaterialen Jávea",
-      "experience center Costa Blanca",
-      "Flexible Stone",
-      "sfeerhaarden",
-      "bouwen in Spanje",
-      "renoveren Costa Blanca",
-      "transparant bouwen",
-    ],
     // Google Search Console: set GOOGLE_SITE_VERIFICATION in Vercel to the
     // "content" value of the HTML-tag verification method (or verify by DNS).
     // Meta Business-verificatie via bedrijfsdomein (17-11-2026); laten staan,

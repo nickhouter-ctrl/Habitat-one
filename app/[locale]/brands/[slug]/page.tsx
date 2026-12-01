@@ -8,7 +8,7 @@ import { CtaBanner } from "@/components/sections/cta-banner";
 import { Container, Section } from "@/components/ui/section";
 import { catalogProducts, kleurStalen } from "@/lib/data/catalog";
 import { BRANDS } from "@/lib/data/brands";
-import { term } from "@/lib/data/catalog-i18n";
+import { productName, term } from "@/lib/data/catalog-i18n";
 import { meubelOnderdelen } from "@/lib/data/brauer-meubels.generated";
 import { Link } from "@/i18n/navigation";
 import { seoAlternates } from "@/lib/seo/alternates";
@@ -33,9 +33,13 @@ export async function generateMetadata({
   const { locale, slug } = await params;
   const merk = BRANDS[slug];
   if (!merk) return {};
+  // Was "BRAUER bij Habitat One" in elke taal — nu een echte, vertaalde
+  // titel en omschrijving met de lokale zoekterm.
+  const t = await getTranslations({ locale, namespace: "brands" });
+  const isBrauer = slug === "brauer";
   return {
-    title: merk.name,
-    description: `${merk.name} bij Habitat One`,
+    title: isBrauer ? t("brauerMetaTitle") : merk.name,
+    description: isBrauer ? t("brauerLead") : t("brauerTitle").replace("BRAUER", merk.name),
     alternates: seoAlternates(locale, `/brands/${slug}`),
   };
 }
@@ -70,7 +74,7 @@ export default async function BrandPage({
     const p = catalogProducts.find((x) => x.brand === slug && x.productType === type && x.image && !overslaan.includes(x.image));
     if (!p) return null;
     const staal = kleur ? p.optionAxes?.find((a) => a.key === "kleur")?.values.find((w) => w.value === kleur && w.image)?.image : null;
-    return { src: staal ?? p.image!, alt: p.name };
+    return { src: staal ?? p.image!, alt: productName(p.name, locale) };
   };
   /** Tegelbeeld voor een producttype: om de beurt een andere afwerking, zodat
    *  de tegels samen alle kleuren laten zien in plaats van alleen chroom. */

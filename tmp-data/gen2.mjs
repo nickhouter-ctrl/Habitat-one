@@ -1,4 +1,5 @@
 import fs from "fs";
+import { buildBasinCatalog } from "./brauer-basins.mjs";
 
 const D = "tmp-data";
 const J = (f) => JSON.parse(fs.readFileSync(`${D}/${f}`, "utf8"));
@@ -18,6 +19,14 @@ const wipProjects = J("wip_projects.json");
 // foto's, en wordt door de CRM-push in zijn geheel herschreven. Ontbreekt het,
 // dan verandert er niets aan de bestaande producten.
 const productOptions = fs.existsSync(`${D}/product_options.json`) ? J("product_options.json") : [];
+const basinCatalog = buildBasinCatalog(J("brauer_meubels.json").onderdelen);
+for (const p of basinCatalog.products) {
+  if (products.some(existing => existing.id === p.id || existing.slug === p.slug)) {
+    throw new Error(`Duplicate derived basin: ${p.slug}`);
+  }
+  products.push(p);
+}
+productOptions.push(...basinCatalog.options);
 const optionsByProduct = Object.fromEntries(productOptions.map((o) => [o.product_id, o]));
 const wipImages = J("wip_images.json");
 

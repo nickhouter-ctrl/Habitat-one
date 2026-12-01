@@ -129,17 +129,20 @@ export function Hero() {
           style={{ y: reduceMotion ? 0 : textY, opacity: reduceMotion ? 1 : fade }}
           className="container-x relative z-10 flex h-full flex-col justify-end pb-24 md:pb-24"
         >
-          <motion.span
+          {/* De H1 draagt de zoekterm ("bouwmaterialen in Xàbia"); de grote
+              slogan eronder is beeld, geen kop — Google weegt de H1 zwaar en
+              "See, Feel & Experience." zegt niets over wat we doen. */}
+          <motion.h1
             initial={{ opacity: 0, y: 12 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6 }}
             className="text-[0.7rem] font-medium uppercase tracking-[0.32em] text-paper/85"
           >
-            {t("eyebrow")}
-          </motion.span>
+            {t("h1")}
+          </motion.h1>
 
           <MaskReveal
-            as="h1"
+            as="p"
             inView={false}
             splitBy="word"
             className="mt-5 max-w-4xl text-[2.6rem] leading-[1.04] text-paper sm:text-5xl md:text-[4.4rem] lg:text-[5rem]"
@@ -211,8 +214,8 @@ export function Hero() {
 
         {/* Pijlen — alleen bij hover op desktop; op mobiel veeg je */}
         {[
-          { r: -1 as const, kant: "left-4 md:left-8", Icoon: ChevronLeft, label: "Vorige" },
-          { r: 1 as const, kant: "right-4 md:right-8", Icoon: ChevronRight, label: "Volgende" },
+          { r: -1 as const, kant: "left-4 md:left-8", Icoon: ChevronLeft, label: tAll("common.previous") },
+          { r: 1 as const, kant: "right-4 md:right-8", Icoon: ChevronRight, label: tAll("common.next") },
         ].map(({ r, kant, Icoon, label }) => (
           <button
             key={r}
