@@ -1956,6 +1956,8 @@
     "resellerBody": "Möchtest du Flexible Stone in deinem Geschäft oder Showroom verkaufen? Als Vertriebspartner kannst du bessere Einkaufspreise erhalten. Dafür vereinbaren wir zunächst gemeinsam die Zusammenarbeit und ihre Bedingungen. Der Geschäftskundenrabatt von 20% gilt für Projekteinkäufe etwa von Bauunternehmen und Handwerkern; Händlerpreise werden separat vereinbart.",
     "resellerCta": "Partnerschaft besprechen",
     "retailPrice": "Endkundenpreis",
+    "normalPrice": "Normaler Preis",
+    "yourPrice": "Ihr Preis",
     "businessDiscount": "{percent}% Geschäftskundenrabatt",
     "priceFrom": "ab",
     "inclVat": "inkl. MwSt.",
