@@ -94,15 +94,30 @@ export function PriceTag({
   const discounted = !incl && typeof retail === "number" && Number.isFinite(retail) && retail > min.price && min.price > 0;
   const percentage = discounted ? Math.round((1 - min.price / retail) * 1000) / 10 : 0;
 
+  if (discounted) {
+    const vanaf = multiple ? `${t("priceFrom")} ` : "";
+    return (
+      <span className={`block font-semibold text-neutral-900 ${className}`}>
+        <span className="block text-[0.85em] font-normal text-neutral-500">
+          <span className="mr-1 text-xs font-medium uppercase tracking-wide">{t("normalPrice")}</span>
+          {vanaf}<del>{formatEur(retail, locale)}</del>{" "}
+          <span className="text-xs">{t("exclVat")}</span>
+        </span>
+        <span className="block">
+          <span className="mr-1 text-xs font-medium uppercase tracking-wide text-neutral-700">{t("yourPrice")}</span>
+          {vanaf}{formatEur(shown, locale)}{" "}
+          <span className="text-xs font-normal text-neutral-500">{t("exclVat")}</span>
+        </span>
+        {percentage > 0 && <span className="mt-1 block text-xs font-medium text-terracotta-600">{t("businessDiscount", { percent: new Intl.NumberFormat(locale, { maximumFractionDigits: 1 }).format(percentage) })}</span>}
+      </span>
+    );
+  }
+
   return (
     <span className={`font-semibold text-neutral-900 ${className}`}>
-      {discounted && <span className="mb-1 block text-xs font-normal text-neutral-500">
-        {t("retailPrice")} {multiple ? `${t("priceFrom")} ` : ""}<del>{formatEur(retail, locale)}</del> {t("exclVat")}
-      </span>}
       {multiple ? `${t("priceFrom")} ` : ""}
       {formatEur(shown, locale)}{" "}
       <span className="text-xs font-normal text-neutral-500">{incl ? t("inclVat") : t("exclVat")}</span>
-      {discounted && percentage > 0 && <span className="mt-1 block text-xs font-medium text-terracotta-600">{t("businessDiscount", { percent: new Intl.NumberFormat(locale, { maximumFractionDigits: 1 }).format(percentage) })}</span>}
     </span>
   );
 }
