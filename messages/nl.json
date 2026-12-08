@@ -2403,7 +2403,9 @@
     "siphon": "Sifon",
     "mirrorCount": "Aantal",
     "fitsTwice": "Smaller · 2 × mogelijk",
-    "standaloneBasin": "Hangende wastafel"
+    "standaloneBasin": "Hangende wastafel",
+    "uspPriceTitle": "Laagste prijsgarantie",
+    "uspPriceBody": "Zie je hetzelfde BRAUER-product elders goedkoper bij een officiële verkoper? Laat het ons weten vóór je bestelt, dan krijg je het bij ons voor dezelfde prijs."
   },
   "basinAccessories": {
     "title": "Maak je waskom compleet",
@@ -2497,5 +2499,27 @@
         "a": "Volledig transparant: we laten zien waar elk materiaal vandaan komt, wat het kost en hoe onze prijs is opgebouwd. Vraag vrijblijvend een offerte aan voor je project."
       }
     ]
+  },
+  "priceMatch": {
+    "badge": "Laagste prijsgarantie",
+    "trigger": "Elders goedkoper gezien?",
+    "title": "Laagste prijsgarantie",
+    "intro": "Vind je hetzelfde {brand}-product elders goedkoper? Dan krijg je het bij ons voor dezelfde prijs.",
+    "c1": "Exact hetzelfde product: zelfde artikelnummer, kleur en uitvoering.",
+    "c2": "Aangeboden door een officiële verkoper in de EU en leverbaar — geen uitverkoop, showroommodellen, marktplaatsen of tweedehands.",
+    "c3": "We vergelijken de totaalprijs inclusief btw en verzending naar Spanje.",
+    "c4": "Meld het vóór je bestelt; we bevestigen de prijs binnen één werkdag.",
+    "link": "Link naar het aanbod",
+    "price": "Prijs daar (incl. btw en verzending)",
+    "name": "Naam",
+    "phone": "Telefoon (optioneel)",
+    "email": "E-mail",
+    "message": "Opmerking (optioneel)",
+    "submit": "Verstuur",
+    "submitting": "Versturen…",
+    "close": "Sluiten",
+    "successTitle": "Bedankt — we kijken ernaar.",
+    "successText": "Je hoort binnen één werkdag van ons met de prijs die je bij ons krijgt.",
+    "error": "Versturen mislukt. Probeer het opnieuw of mail ons direct."
   }
 }

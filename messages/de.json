@@ -2439,7 +2439,9 @@
     "siphon": "Siphon",
     "mirrorCount": "Anzahl",
     "fitsTwice": "Schmaler · 2 × möglich",
-    "standaloneBasin": "Hängender Waschtisch"
+    "standaloneBasin": "Hängender Waschtisch",
+    "uspPriceTitle": "Tiefpreisgarantie",
+    "uspPriceBody": "Dasselbe BRAUER-Produkt bei einem offiziellen Händler günstiger gesehen? Sagen Sie es uns vor der Bestellung, dann bekommen Sie es bei uns zum selben Preis."
   },
   "basinAccessories": {
     "title": "Ergänzen Sie Ihr Aufsatzbecken",
@@ -2533,5 +2535,27 @@
         "a": "Völlig transparent: Wir zeigen, woher jedes Material kommt, was es kostet und wie sich unser Preis zusammensetzt. Fordern Sie ein unverbindliches Angebot für Ihr Projekt an."
       }
     ]
+  },
+  "priceMatch": {
+    "badge": "Tiefpreisgarantie",
+    "trigger": "Woanders günstiger gesehen?",
+    "title": "Tiefpreisgarantie",
+    "intro": "Dasselbe {brand}-Produkt woanders günstiger gefunden? Dann bekommen Sie es bei uns zum selben Preis.",
+    "c1": "Genau dasselbe Produkt: gleiche Artikelnummer, Farbe und Ausführung.",
+    "c2": "Angeboten von einem offiziellen Händler in der EU und lieferbar – keine Abverkäufe, Ausstellungsstücke, Marktplätze oder Gebrauchtware.",
+    "c3": "Wir vergleichen den Gesamtpreis inklusive MwSt. und Lieferung nach Spanien.",
+    "c4": "Melden Sie es vor der Bestellung; wir bestätigen den Preis innerhalb eines Werktags.",
+    "link": "Link zum Angebot",
+    "price": "Preis dort (inkl. MwSt. und Versand)",
+    "name": "Name",
+    "phone": "Telefon (optional)",
+    "email": "E-Mail",
+    "message": "Anmerkung (optional)",
+    "submit": "Senden",
+    "submitting": "Wird gesendet…",
+    "close": "Schließen",
+    "successTitle": "Danke – wir sehen es uns an.",
+    "successText": "Sie hören innerhalb eines Werktags von uns, mit dem Preis, den Sie bei uns bekommen.",
+    "error": "Senden fehlgeschlagen. Bitte erneut versuchen oder uns direkt mailen."
   }
 }

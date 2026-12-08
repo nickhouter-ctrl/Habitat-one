@@ -11,6 +11,7 @@ import { ProductQuoteActions } from "@/components/product-quote-actions";
 import { BasinQuoteActions } from "@/components/basin-quote-actions";
 import type { BasinAccessory } from "@/lib/data/basin-accessories";
 import { PriceTag } from "@/components/account/price-tag";
+import { PriceMatch } from "@/components/price-match";
 import { brandOf } from "@/lib/data/brands";
 import { term, productName } from "@/lib/data/catalog-i18n";
 import { useLocale } from "next-intl";
@@ -475,6 +476,9 @@ export function ProductDetailLayout({
               </p>
             );
           })()}
+          {merk && (
+            <PriceMatch sku={gekozenCombinatie?.sku || activeVariant?.sku || product.sku || null} name={naam} brand={merk.name} />
+          )}
         </div>
 
         {lead && !repeatsDimensions(lead, activeDim) && (

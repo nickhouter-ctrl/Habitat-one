@@ -156,12 +156,13 @@ export default async function BrandPage({
       {/* Waarom dit merk — drie punten die op de catalogus zelf zijn gebaseerd. */}
       <Section className="bg-sand-50">
         <Container>
-          <div className="grid gap-10 md:grid-cols-3 md:gap-12">
+          <div className="grid gap-10 md:grid-cols-2 md:gap-12 lg:grid-cols-4">
             {(
               [
                 ["uspColoursTitle", "uspColoursBody"],
                 ["uspDesignTitle", "uspDesignBody"],
                 ["uspQualityTitle", "uspQualityBody"],
+                ["uspPriceTitle", "uspPriceBody"],
               ] as const
             ).map(([titel, tekst]) => (
               <div key={titel}>
