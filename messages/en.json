@@ -2379,7 +2379,9 @@
     "siphon": "Siphon",
     "mirrorCount": "Quantity",
     "fitsTwice": "Narrower · 2 × possible",
-    "standaloneBasin": "Wall-hung washbasin"
+    "standaloneBasin": "Wall-hung washbasin",
+    "uspPriceTitle": "Lowest price guarantee",
+    "uspPriceBody": "Found the same BRAUER product cheaper at an official retailer? Let us know before you order and you'll get it from us for the same price."
   },
   "basinAccessories": {
     "title": "Complete your basin",
@@ -2473,5 +2475,27 @@
         "a": "Fully transparent: we show you where each material comes from, what it costs and how our price is built up. Ask for a no-obligation quote for your project."
       }
     ]
+  },
+  "priceMatch": {
+    "badge": "Lowest price guarantee",
+    "trigger": "Seen it cheaper elsewhere?",
+    "title": "Lowest price guarantee",
+    "intro": "Found the same {brand} product cheaper elsewhere? You'll get it from us for the same price.",
+    "c1": "Exactly the same product: same article number, colour and finish.",
+    "c2": "Offered by an official retailer in the EU and available — no clearance, showroom models, marketplaces or second-hand.",
+    "c3": "We compare the total price including VAT and delivery to Spain.",
+    "c4": "Let us know before you order; we confirm the price within one working day.",
+    "link": "Link to the offer",
+    "price": "Price there (incl. VAT and delivery)",
+    "name": "Name",
+    "phone": "Phone (optional)",
+    "email": "Email",
+    "message": "Note (optional)",
+    "submit": "Send",
+    "submitting": "Sending…",
+    "close": "Close",
+    "successTitle": "Thank you — we're looking into it.",
+    "successText": "You'll hear from us within one working day with the price you'll get from us.",
+    "error": "Sending failed. Please try again or email us directly."
   }
 }

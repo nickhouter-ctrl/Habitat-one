@@ -2439,7 +2439,9 @@
     "siphon": "Sifón",
     "mirrorCount": "Cantidad",
     "fitsTwice": "Más estrecho · 2 × posible",
-    "standaloneBasin": "Lavabo suspendido"
+    "standaloneBasin": "Lavabo suspendido",
+    "uspPriceTitle": "Garantía de precio más bajo",
+    "uspPriceBody": "¿Ha visto el mismo producto BRAUER más barato en un distribuidor oficial? Avísenos antes de comprar y se lo dejamos al mismo precio."
   },
   "basinAccessories": {
     "title": "Completa tu lavabo",
@@ -2533,5 +2535,27 @@
         "a": "Con total transparencia: te mostramos de dónde viene cada material, cuánto cuesta y cómo se compone nuestro precio. Pide un presupuesto sin compromiso para tu proyecto."
       }
     ]
+  },
+  "priceMatch": {
+    "badge": "Garantía de precio más bajo",
+    "trigger": "¿Lo ha visto más barato?",
+    "title": "Garantía de precio más bajo",
+    "intro": "¿Ha encontrado el mismo producto {brand} más barato en otro sitio? Se lo dejamos al mismo precio.",
+    "c1": "Exactamente el mismo producto: misma referencia, color y acabado.",
+    "c2": "Ofrecido por un distribuidor oficial en la UE y disponible: sin liquidaciones, modelos de exposición, marketplaces ni segunda mano.",
+    "c3": "Comparamos el precio total con IVA y envío a España incluidos.",
+    "c4": "Avísenos antes de hacer el pedido; confirmamos el precio en un día laborable.",
+    "link": "Enlace a la oferta",
+    "price": "Precio allí (IVA y envío incluidos)",
+    "name": "Nombre",
+    "phone": "Teléfono (opcional)",
+    "email": "Correo electrónico",
+    "message": "Comentario (opcional)",
+    "submit": "Enviar",
+    "submitting": "Enviando…",
+    "close": "Cerrar",
+    "successTitle": "Gracias, lo revisamos.",
+    "successText": "Le responderemos en un día laborable con el precio que le ofrecemos.",
+    "error": "No se ha podido enviar. Inténtelo de nuevo o escríbanos directamente."
   }
 }

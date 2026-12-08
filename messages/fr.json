@@ -2439,7 +2439,9 @@
     "siphon": "Siphon",
     "mirrorCount": "Quantité",
     "fitsTwice": "Plus étroit · 2 × possible",
-    "standaloneBasin": "Plan-vasque suspendu"
+    "standaloneBasin": "Plan-vasque suspendu",
+    "uspPriceTitle": "Garantie du prix le plus bas",
+    "uspPriceBody": "Vous avez vu le même produit BRAUER moins cher chez un revendeur officiel ? Prévenez-nous avant de commander et vous l'aurez chez nous au même prix."
   },
   "basinAccessories": {
     "title": "Complétez votre vasque",
@@ -2533,5 +2535,27 @@
         "a": "En toute transparence : nous montrons d’où vient chaque matériau, ce qu’il coûte et comment notre prix est construit. Demandez un devis sans engagement pour votre projet."
       }
     ]
+  },
+  "priceMatch": {
+    "badge": "Garantie du prix le plus bas",
+    "trigger": "Vu moins cher ailleurs ?",
+    "title": "Garantie du prix le plus bas",
+    "intro": "Vous avez trouvé le même produit {brand} moins cher ailleurs ? Vous l'aurez chez nous au même prix.",
+    "c1": "Exactement le même produit : même référence, couleur et finition.",
+    "c2": "Proposé par un revendeur officiel dans l'UE et disponible — pas de déstockage, modèles d'exposition, marketplaces ni occasion.",
+    "c3": "Nous comparons le prix total TVA et livraison en Espagne comprises.",
+    "c4": "Prévenez-nous avant de commander ; nous confirmons le prix sous un jour ouvré.",
+    "link": "Lien vers l'offre",
+    "price": "Prix là-bas (TVA et livraison comprises)",
+    "name": "Nom",
+    "phone": "Téléphone (facultatif)",
+    "email": "E-mail",
+    "message": "Remarque (facultatif)",
+    "submit": "Envoyer",
+    "submitting": "Envoi…",
+    "close": "Fermer",
+    "successTitle": "Merci — nous regardons cela.",
+    "successText": "Vous aurez de nos nouvelles sous un jour ouvré avec le prix que nous vous proposons.",
+    "error": "Échec de l'envoi. Réessayez ou écrivez-nous directement."
   }
 }
