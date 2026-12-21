@@ -964,7 +964,11 @@
     "availableFrom": "En stock a partir del {date}",
     "onOrder": "Bajo pedido",
     "showMore": "Ver más",
-    "catalogIntro": "Encuentra materiales y productos para tu proyecto."
+    "catalogIntro": "Encuentra materiales y productos para tu proyecto.",
+    "metaTitle": "Materiales de construcción en la Costa Blanca",
+    "panelMetaTitle": "{name} – panel de pared Flexible Stone",
+    "panelMetaDescription": "{name}: panel de pared flexible de la colección Flexible Stone, {size}. Se adapta a paredes curvas y se coloca sin juntas. Showroom en Xàbia/Jávea.",
+    "flexibleStoneMetaTitle": "Paneles de pared Flexible Stone, showroom en Xàbia"
   },
   "flexibleStone": {
     "whatEyebrow": "¿Qué es Flexible Stone?",
@@ -1226,7 +1230,8 @@
       "garden": "El jardín une la casa con la tierra. Caminos de piedra envejecida, muros de contención de piedra seca, plantación autóctona — olivo, almendro, lavanda, romero — e iluminación cuidada, todo en materiales que envejecen con elegancia al exterior.",
       "pool-area": "La zona de piscina es la que más sufre: cloro, sal y sol pleno. Prescribimos perímetros de piscina, coronaciones, tarimas antideslizantes y duchas exteriores en acabados que sobreviven de verdad — y siguen luciendo serenos.",
       "outdoor-kitchen": "La cocina exterior convierte el verano en la temporada principal. Encimeras de piedra o solid surface, revestimientos de gran formato, una barbacoa y almacenaje integrados, carpintería resistente a la intemperie — todo pensado para vivir fuera todo el año en la Costa Blanca."
-    }
+    },
+    "metaTitle": "Materiales por estancia: cocina, baño, terraza"
   },
   "projects": {
     "eyebrow": "Antes y después",
@@ -1245,7 +1250,8 @@
     "galleryTitle": "El proyecto en imágenes",
     "style": "Estilo",
     "duration": "Duración",
-    "days": "días"
+    "days": "días",
+    "metaTitle": "Proyectos en Xàbia y Benissa: antes y después"
   },
   "services": {
     "eyebrow": "Qué hacemos",
@@ -1256,7 +1262,8 @@
     "whatWeHandle": "De qué nos ocupamos",
     "talkAbout": "Habla con nosotros sobre",
     "viewService": "Leer más",
-    "requestThis": "Solicitar este servicio"
+    "requestThis": "Solicitar este servicio",
+    "metaTitle": "Diseño, obra y compra de vivienda en Xàbia"
   },
   "sale": {
     "eyebrow": "Inmobiliaria · Jávea/Xàbia",
@@ -1307,7 +1314,8 @@
     "ctaTitle": "¿Listo para construir de otra manera?",
     "ctaText": "Visita nuestro experience center en Jávea/Xàbia o ponte en contacto — estaremos encantados de ayudarte a tomar las decisiones adecuadas.",
     "teamTitle": "Las personas con las que trabajarás",
-    "teamNote": "Un equipo muy unido y una red cuidadosamente seleccionada de colaboradores que conocemos y en quienes confiamos personalmente — arquitectos, constructores, abogados, gestores y asesores técnicos en la Costa Blanca."
+    "teamNote": "Un equipo muy unido y una red cuidadosamente seleccionada de colaboradores que conocemos y en quienes confiamos personalmente — arquitectos, constructores, abogados, gestores y asesores técnicos en la Costa Blanca.",
+    "metaTitle": "Quiénes somos: plataforma y showroom en Xàbia"
   },
   "contact": {
     "eyebrow": "Saluda",

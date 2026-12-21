@@ -928,7 +928,11 @@
     "availableFrom": "Uit voorraad leverbaar per {date}",
     "onOrder": "Op bestelling",
     "showMore": "Meer tonen",
-    "catalogIntro": "Vind materialen en producten voor jouw project."
+    "catalogIntro": "Vind materialen en producten voor jouw project.",
+    "metaTitle": "Bouwmaterialen voor huizen aan de Costa Blanca",
+    "panelMetaTitle": "{name} – Flexible Stone wandpaneel",
+    "panelMetaDescription": "{name}: flexibel wandpaneel uit de Flexible Stone-collectie, {size}. Buigt mee met gebogen muren, zonder voegen geplaatst. Showroom in Jávea/Xàbia.",
+    "flexibleStoneMetaTitle": "Flexible Stone wandpanelen, showroom in Jávea"
   },
   "flexibleStone": {
     "whatEyebrow": "Wat is Flexible Stone?",
@@ -1190,7 +1194,8 @@
       "garden": "De tuin verbindt het huis met het land. Getrommelde stenen paden, droogstenen keermuren, inheemse beplanting — olijf, amandel, lavendel, rozemarijn — en doordachte verlichting, allemaal in materialen die buiten mooi verouderen.",
       "pool-area": "Het zwembad krijgt het zwaarst te verduren van alle ruimtes: chloor, zout en volle zon. We schrijven zwembadranden, boordstenen, antislip-terrasdelen en buitendouches voor in afwerkingen die het bewezen overleven — en sereen blijven ogen.",
       "outdoor-kitchen": "De buitenkeuken maakt van de zomer het hoofdseizoen. Werkbladen van steen of solid surface, grootformaat bekleding, een ingebouwde barbecue en opbergruimte, weerbestendig timmerwerk — alles gedetailleerd om het hele jaar buiten te leven aan de Costa Blanca."
-    }
+    },
+    "metaTitle": "Materialen per ruimte: keuken, badkamer, terras"
   },
   "projects": {
     "eyebrow": "Voor & na",
@@ -1209,7 +1214,8 @@
     "galleryTitle": "Het project in beeld",
     "style": "Stijl",
     "duration": "Duur",
-    "days": "dagen"
+    "days": "dagen",
+    "metaTitle": "Projecten in Jávea en Benissa: voor en na"
   },
   "services": {
     "eyebrow": "Wat wij doen",
@@ -1220,7 +1226,8 @@
     "whatWeHandle": "Wat wij regelen",
     "talkAbout": "Praat met ons over",
     "viewService": "Lees meer",
-    "requestThis": "Deze dienst aanvragen"
+    "requestThis": "Deze dienst aanvragen",
+    "metaTitle": "Diensten: ontwerp, bouw en aankoop in Jávea"
   },
   "sale": {
     "eyebrow": "Vastgoed · Jávea/Xàbia",
@@ -1271,7 +1278,8 @@
     "ctaTitle": "Klaar om anders te bouwen?",
     "ctaText": "Bezoek ons experience center in Jávea/Xàbia of neem contact op — we helpen je graag bij de juiste keuzes.",
     "teamTitle": "De mensen met wie je werkt",
-    "teamNote": "Een hecht team plus een zorgvuldig samengesteld netwerk van partners die we persoonlijk kennen en vertrouwen — architecten, aannemers, advocaten, gestors en technische adviseurs aan de Costa Blanca."
+    "teamNote": "Een hecht team plus een zorgvuldig samengesteld netwerk van partners die we persoonlijk kennen en vertrouwen — architecten, aannemers, advocaten, gestors en technische adviseurs aan de Costa Blanca.",
+    "metaTitle": "Over ons: materialenplatform en showroom in Jávea"
   },
   "contact": {
     "eyebrow": "Zeg hallo",

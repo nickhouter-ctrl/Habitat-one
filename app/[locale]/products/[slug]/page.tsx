@@ -59,17 +59,38 @@ export async function generateMetadata({
   // Zonder eigen vertaling gaat de (Nederlandse) Brauer-naam door het
   // woordenboek — anders stond er Nederlands in de Spaanse <title>.
   const enName = p.collection === "wall-panels" ? p.name : tr.name ?? productName(p.name, locale);
-  const desc = tr.short ?? tr.description ?? p.short ?? p.description ?? undefined;
+  let title = enName;
+  let desc = tr.short ?? tr.description ?? p.short ?? p.description ?? undefined;
+  // Flexible Stone: `short`/`description` uit de catalogus zijn vaak alleen een
+  // maat ("3000mmx600mm") — dat werd de snippet. Zonder eigen vertaalde
+  // beschrijving een echte titel + description, met de maat erin.
+  const panelSize = p.collection === "wall-panels" && !tr.description ? panelSizeOf(p.short, p.description) : null;
+  if (panelSize) {
+    const t = await getTranslations({ locale, namespace: "products" });
+    title = t("panelMetaTitle", { name: enName });
+    desc = t("panelMetaDescription", { name: enName, size: panelSize });
+  }
   // Per-product social image (relative paths resolve against metadataBase;
   // Brauer photos are absolute Supabase URLs and pass through as-is).
   const ogImages = p.image ? [{ url: p.image, alt: enName }] : undefined;
   return {
-    title: enName,
+    title,
     description: desc,
     alternates: seoAlternates(locale, `/products/${slug}`),
-    openGraph: { title: enName, description: desc, type: "website", url: `/products/${slug}`, images: ogImages },
-    twitter: { card: "summary_large_image", title: enName, description: desc, images: p.image ? [p.image] : undefined },
+    openGraph: { title, description: desc, type: "website", url: `/products/${slug}`, images: ogImages },
+    twitter: { card: "summary_large_image", title, description: desc, images: p.image ? [p.image] : undefined },
   };
+}
+
+/** Maat/maten ("3000mmx600mm", "1200*600", "1200 × 600 mm") uit het eerste
+ *  catalogusveld dat er een heeft, genormaliseerd naar "3000 × 600 mm" (meer
+ *  formaten: "2940 × 970 / 3060 × 1180 mm"); null als er geen maat in staat. */
+function panelSizeOf(...fields: (string | null | undefined)[]): string | null {
+  for (const f of fields) {
+    const sizes = [...(f ?? "").matchAll(/(\d{3,4})\s*(?:mm)?\s*[x×*]\s*(\d{3,4})/gi)].map((m) => `${m[1]} × ${m[2]}`);
+    if (sizes.length) return `${[...new Set(sizes)].join(" / ")} mm`;
+  }
+  return null;
 }
 
 const collectionKey = {

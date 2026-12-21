@@ -53,7 +53,7 @@ export default async function SpaceDetailPage({ params }: { params: Promise<{ lo
   const cprefix = locale === "en" ? "" : `/${locale}`;
   const _bc = breadcrumbJsonLd([
     { name: "Home", url: `https://www.habitat-one.com${cprefix}` },
-    { name: "Ruimtes", url: `https://www.habitat-one.com${cprefix}/spaces` },
+    { name: t("title"), url: `https://www.habitat-one.com${cprefix}/spaces` },
     { name, url: `https://www.habitat-one.com${cprefix}/spaces/${slug}` },
   ]);
 

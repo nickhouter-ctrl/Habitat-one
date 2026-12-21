@@ -15,7 +15,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "projects" });
   return {
-    alternates: seoAlternates(locale, "/projects"), title: t("title"), description: t("intro") };
+    alternates: seoAlternates(locale, "/projects"), title: t("metaTitle"), description: t("intro") };
 }
 
 export default async function ProjectsPage({ params }: { params: Promise<{ locale: string }> }) {

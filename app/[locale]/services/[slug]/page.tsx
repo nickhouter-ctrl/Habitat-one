@@ -23,7 +23,12 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   const { locale, slug } = await params;
   const s = getService(slug);
   if (!s) return { title: "Service" };
-  return { alternates: seoAlternates(locale, `/services/${slug}`), title: loc(s.title, locale), description: loc(s.tagline, locale) };
+  return {
+    alternates: seoAlternates(locale, `/services/${slug}`),
+    title: loc(s.title, locale),
+    // De intro (±150–220 tekens, 6 talen) i.p.v. de korte tagline (±60 tekens).
+    description: loc(s.intro, locale),
+  };
 }
 
 const subjectFor: Record<string, string> = {
