@@ -964,7 +964,11 @@
     "availableFrom": "Ab {date} ab Lager lieferbar",
     "onOrder": "Auf Bestellung",
     "showMore": "Mehr anzeigen",
-    "catalogIntro": "Finde Materialien und Produkte für dein Projekt."
+    "catalogIntro": "Finde Materialien und Produkte für dein Projekt.",
+    "metaTitle": "Baumaterialien für Häuser an der Costa Blanca",
+    "panelMetaTitle": "{name} – Flexible Stone Wandpaneel",
+    "panelMetaDescription": "{name}: flexibles Wandpaneel aus der Flexible-Stone-Kollektion, {size}. Folgt gebogenen Wänden, ohne Fugen verlegt. Showroom in Jávea/Xàbia.",
+    "flexibleStoneMetaTitle": "Flexible Stone Wandpaneele, Showroom in Jávea"
   },
   "flexibleStone": {
     "whatEyebrow": "Was ist Flexible Stone?",
@@ -1226,7 +1230,8 @@
       "garden": "Der Garten verbindet das Haus mit dem Land. Wege aus getrommeltem Stein, Trockenstein-Stützmauern, heimische Bepflanzung — Olive, Mandel, Lavendel, Rosmarin — und durchdachte Beleuchtung, alles in Materialien, die draußen schön altern.",
       "pool-area": "Der Poolbereich wird am härtesten beansprucht: Chlor, Salz und volle Sonne. Wir geben Pooleinfassungen, Abdeckungen, rutschfeste Decks und Außenduschen in Oberflächen vor, die das bewiesenermaßen überstehen — und ruhig aussehen bleiben.",
       "outdoor-kitchen": "Die Außenküche macht den Sommer zur Hauptsaison. Arbeitsplatten aus Stein oder Solid Surface, großformatige Verkleidungen, ein eingebauter Grill und Stauraum, wetterfeste Tischlerei — alles darauf ausgelegt, an der Costa Blanca das ganze Jahr draußen zu leben."
-    }
+    },
+    "metaTitle": "Materialien nach Raum: Küche, Bad, Terrasse"
   },
   "projects": {
     "eyebrow": "Vorher & nachher",
@@ -1245,7 +1250,8 @@
     "galleryTitle": "Das Projekt in Bildern",
     "style": "Stil",
     "duration": "Dauer",
-    "days": "Tage"
+    "days": "Tage",
+    "metaTitle": "Projekte in Jávea und Benissa: vorher und nachher"
   },
   "services": {
     "eyebrow": "Was wir tun",
@@ -1256,7 +1262,8 @@
     "whatWeHandle": "Worum wir uns kümmern",
     "talkAbout": "Sprechen Sie mit uns über",
     "viewService": "Weiterlesen",
-    "requestThis": "Diese Leistung anfragen"
+    "requestThis": "Diese Leistung anfragen",
+    "metaTitle": "Planung, Bau und Immobilienkauf in Jávea"
   },
   "sale": {
     "eyebrow": "Immobilien · Jávea/Xàbia",
@@ -1307,7 +1314,8 @@
     "ctaTitle": "Bereit, anders zu bauen?",
     "ctaText": "Besuche unser Experience Center in Jávea/Xàbia oder nimm Kontakt auf — wir helfen dir gern bei den richtigen Entscheidungen.",
     "teamTitle": "Die Menschen, mit denen Sie arbeiten",
-    "teamNote": "Ein eingespieltes Team plus ein sorgfältig zusammengestelltes Netzwerk aus Partnern, die wir persönlich kennen und denen wir vertrauen — Architekten, Bauunternehmer, Anwälte, Gestores und technische Berater an der Costa Blanca."
+    "teamNote": "Ein eingespieltes Team plus ein sorgfältig zusammengestelltes Netzwerk aus Partnern, die wir persönlich kennen und denen wir vertrauen — Architekten, Bauunternehmer, Anwälte, Gestores und technische Berater an der Costa Blanca.",
+    "metaTitle": "Über uns: Materialplattform und Showroom in Jávea"
   },
   "contact": {
     "eyebrow": "Sagen Sie Hallo",

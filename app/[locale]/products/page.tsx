@@ -20,7 +20,8 @@ export async function generateMetadata({
   const t = await getTranslations({ locale, namespace: "products" });
   return {
     alternates: seoAlternates(locale, "/products"),
-    title: t("title"),
+    // Meta-titel apart van de h1 (t("title")): zegt waar het over gaat.
+    title: t("metaTitle"),
     description: t("intro"),
   };
 }

@@ -49,7 +49,7 @@ export default async function ProjectDetailPage({ params }: { params: Promise<{ 
   const cprefix = locale === "en" ? "" : `/${locale}`;
   const _bc = breadcrumbJsonLd([
     { name: "Home", url: `https://www.habitat-one.com${cprefix}` },
-    { name: "Projecten", url: `https://www.habitat-one.com${cprefix}/projects` },
+    { name: t("title"), url: `https://www.habitat-one.com${cprefix}/projects` },
     { name: project.title, url: `https://www.habitat-one.com${cprefix}/projects/${slug}` },
   ]);
 

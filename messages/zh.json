@@ -964,7 +964,11 @@
     "availableFrom": "{date} 起有库存",
     "onOrder": "订购生产",
     "showMore": "显示更多",
-    "catalogIntro": "寻找适合您项目的材料和产品。"
+    "catalogIntro": "寻找适合您项目的材料和产品。",
+    "metaTitle": "Costa Blanca 住宅建筑材料",
+    "panelMetaTitle": "{name} – Flexible Stone 柔性墙板",
+    "panelMetaDescription": "{name}：Flexible Stone 系列柔性墙板，规格 {size}。可贴合弧形墙面，安装无需填缝。展厅位于 Jávea/Xàbia，预约参观。",
+    "flexibleStoneMetaTitle": "Flexible Stone 柔性墙板，Jávea 展厅"
   },
   "flexibleStone": {
     "whatEyebrow": "什么是 Flexible Stone？",
@@ -1226,7 +1230,8 @@
       "garden": "花园把房子与土地连在一起。翻滚石铺就的小径、干砌石挡土墙、原生植物——橄榄、扁桃、薰衣草、迷迭香——以及考究的照明，所有材料都能在户外优雅地老去。",
       "pool-area": "泳池区承受着所有空间中最严酷的考验：氯、盐与烈日。我们为池畔、压顶石、防滑铺装与户外淋浴指定经过验证的饰面——经得住岁月，也守得住宁静。",
       "outdoor-kitchen": "户外厨房让夏天成为一年的主场。石材或实体面材台面、大幅面饰面板、嵌入式烧烤炉与储物、耐候的细木工——每个细节都为在 Costa Blanca 常年户外生活而打磨。"
-    }
+    },
+    "metaTitle": "按空间选材：厨房、浴室、露台"
   },
   "projects": {
     "eyebrow": "改造前后",
@@ -1245,7 +1250,8 @@
     "galleryTitle": "项目影像",
     "style": "风格",
     "duration": "工期",
-    "days": "天"
+    "days": "天",
+    "metaTitle": "Jávea 与 Benissa 项目案例：改造前后"
   },
   "services": {
     "eyebrow": "我们的服务",
@@ -1256,7 +1262,8 @@
     "whatWeHandle": "我们负责的事项",
     "talkAbout": "欢迎咨询",
     "viewService": "阅读更多",
-    "requestThis": "申请该服务"
+    "requestThis": "申请该服务",
+    "metaTitle": "Jávea 设计、施工与购房服务"
   },
   "sale": {
     "eyebrow": "房产 · Jávea/Xàbia",
@@ -1307,7 +1314,8 @@
     "ctaTitle": "准备好换一种方式建造了吗？",
     "ctaText": "欢迎造访我们位于 Jávea/Xàbia 的体验中心，或与我们联系——我们乐于帮您做出正确的选择。",
     "teamTitle": "与您并肩同行的人",
-    "teamNote": "一支紧密协作的团队，加上我们亲自认识并信任、精心甄选的合作网络——Costa Blanca 的建筑师、承包商、律师、行政代办（gestor）与技术顾问。"
+    "teamNote": "一支紧密协作的团队，加上我们亲自认识并信任、精心甄选的合作网络——Costa Blanca 的建筑师、承包商、律师、行政代办（gestor）与技术顾问。",
+    "metaTitle": "关于我们：Jávea 建材平台与展厅"
   },
   "contact": {
     "eyebrow": "打个招呼",

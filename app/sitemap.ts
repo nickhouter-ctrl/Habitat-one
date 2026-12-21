@@ -2,9 +2,28 @@ import type { MetadataRoute } from "next";
 import { locales } from "@/i18n/routing";
 import { catalogProducts, catalogSpaces, collectionHref, collections } from "@/lib/data/catalog";
 import { services } from "@/lib/data/services";
+import { projects } from "@/lib/data/projects";
 import { getPublishedProperties } from "@/lib/data/properties";
 
 const BASE = "https://www.habitat-one.com";
+
+// Laatste inhoudelijke wijziging per groep. Bewust vaste datums i.p.v.
+// `new Date()`: die gaf elke URL bij elke generatie dezelfde "vandaag"-datum,
+// en zo'n lastmod negeert Google. Zet de datum van een groep vooruit wanneer
+// de inhoud ervan echt verandert (tekst, producten, projecten) — niet bij
+// een refactor of stijlwijziging.
+const LASTMOD = {
+  /** Vaste pagina's en hubs (teksten in messages/*.json, titels). */
+  pages: new Date("2026-12-21"),
+  /** Catalogus: lib/data/products.generated.ts + catalog.ts + productmeta. */
+  products: new Date("2026-12-21"),
+  /** lib/data/projects.generated.ts */
+  projects: new Date("2026-12-01"),
+  /** lib/data/services.ts + meta-descriptions. */
+  services: new Date("2026-12-21"),
+  /** Ruimtes: spaces.generated.ts + spaces.* in messages. */
+  spaces: new Date("2026-12-08"),
+} as const;
 
 // localePrefix is "as-needed" with defaultLocale "en", so English has no
 // prefix and the other locales are prefixed (/nl, /es, /de).
@@ -20,6 +39,7 @@ function entry(
   opts: {
     changeFrequency?: MetadataRoute.Sitemap[number]["changeFrequency"];
     priority?: number;
+    lastModified?: Date;
     /** Eigen afbeeldingen op deze pagina — levert een image-sitemap-entry op,
      *  zodat de productfoto's in Google Afbeeldingen terecht kunnen komen. */
     images?: string[];
@@ -30,7 +50,7 @@ function entry(
   languages["x-default"] = urlFor("en", path);
   return {
     url: urlFor("en", path),
-    lastModified: new Date(),
+    lastModified: opts.lastModified ?? LASTMOD.pages,
     changeFrequency: opts.changeFrequency ?? "monthly",
     priority: opts.priority ?? 0.6,
     alternates: { languages },
@@ -91,20 +111,41 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       entry(p, {
         priority: p === "/products/flexible-stone" ? 0.9 : 0.8,
         changeFrequency: "weekly",
+        lastModified: LASTMOD.products,
       }),
     ),
     ...catalogProducts.map((p) =>
-      entry(`/products/${p.slug}`, { priority: 0.7, images: ownImage(p.image) }),
+      entry(`/products/${p.slug}`, {
+        priority: 0.7,
+        images: ownImage(p.image),
+        lastModified: LASTMOD.products,
+      }),
     ),
-    ...catalogSpaces.map((s) => entry(`/spaces/${s.slug}`, { priority: 0.6 })),
-    ...services.map((s) => entry(`/services/${s.slug}`, { priority: 0.6 })),
+    ...catalogSpaces.map((s) => entry(`/spaces/${s.slug}`, { priority: 0.6, lastModified: LASTMOD.spaces })),
+    ...services.map((s) => entry(`/services/${s.slug}`, { priority: 0.6, lastModified: LASTMOD.services })),
+    // Projectpagina's: het lokale bewijs (Jávea, Benissa) — zelfde hoofdbeeld
+    // als de pagina zelf (na-foto, anders de eerste galerijfoto).
+    ...projects.map((p) =>
+      entry(`/projects/${p.slug}`, {
+        priority: 0.7,
+        images: ownImage(p.afterImage ?? p.gallery[0]),
+        lastModified: LASTMOD.projects,
+      }),
+    ),
   ];
 
   // Properties come from the CRM — never let a fetch hiccup break the sitemap.
   try {
     const properties = await getPublishedProperties();
     for (const prop of properties) {
-      items.push(entry(`/properties/${prop.id}`, { priority: 0.6, changeFrequency: "weekly" }));
+      const updated = new Date(prop.updatedAt);
+      items.push(
+        entry(`/properties/${prop.id}`, {
+          priority: 0.6,
+          changeFrequency: "weekly",
+          ...(Number.isNaN(updated.getTime()) ? {} : { lastModified: updated }),
+        }),
+      );
     }
   } catch {
     /* CRM unavailable at build — ship the rest of the sitemap regardless. */

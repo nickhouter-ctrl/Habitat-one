@@ -13,7 +13,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "spaces" });
   return {
-    alternates: seoAlternates(locale, "/spaces"), title: t("title"), description: t("intro") };
+    alternates: seoAlternates(locale, "/spaces"), title: t("metaTitle"), description: t("intro") };
 }
 
 export default async function SpacesPage({ params }: { params: Promise<{ locale: string }> }) {

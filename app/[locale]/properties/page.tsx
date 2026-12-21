@@ -29,7 +29,8 @@ export async function generateMetadata({
   const ui = PROPERTIES_UI[(locale as Locale) ?? "en"] ?? PROPERTIES_UI.en;
   return {
     alternates: seoAlternates(locale, "/properties"),
-    title: `${ui.title} — Habitat One`,
+    // Geen eigen merknaam: de layout-template voegt " · Habitat One" al toe.
+    title: ui.title,
     description: ui.intro,
   };
 }

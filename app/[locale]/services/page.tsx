@@ -18,7 +18,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "services" });
   return {
-    alternates: seoAlternates(locale, "/services"), title: t("title"), description: t("intro") };
+    alternates: seoAlternates(locale, "/services"), title: t("metaTitle"), description: t("intro") };
 }
 
 const accentBg: Record<string, string> = {
