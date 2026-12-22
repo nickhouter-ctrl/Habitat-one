@@ -183,21 +183,11 @@ export default async function ProductDetailPage({
 
   const cprefix = locale === "en" ? "" : `/${locale}`;
 
-  const productJsonLd: Record<string, unknown> = {
-    "@context": "https://schema.org",
-    "@type": "Product",
-    name,
-    description: lead ?? description ?? undefined,
-    image: /^https?:\/\//.test(heroImage) ? heroImage : `https://www.habitat-one.com${heroImage}`,
-    sku: product.sku ?? undefined,
-    category: collectionLabel,
-    brand: {
-      "@type": "Brand",
-      name: brandOf(product)?.name ?? "Habitat One",
-    },
-    // Moet de URL van *deze* taalversie zijn — anders wijst elke vertaling naar EN.
-    url: `https://www.habitat-one.com${cprefix}/products/${slug}`,
-  };
+  // Geen schema.org/Product: Google eist daarbij `offers` (prijs), `review` of
+  // `aggregateRating`. Prijzen zijn hier alleen zichtbaar voor ingelogde
+  // accounts, en markup mag niets tonen wat niet op de pagina staat. Zonder die
+  // velden gaf Search Console een kritiek probleem (22-12-2026); het kruimelpad
+  // blijft wel staan.
 
   // Home › Range › Collectie › Product — /products is de echte hub, dus die
   // hoort als tussenniveau in het kruimelpad.
@@ -210,7 +200,6 @@ export default async function ProductDetailPage({
 
   return (
     <>
-      <JsonLd data={productJsonLd} />
       <JsonLd data={breadcrumb} />
       {/* ---- Quiet header — back-link + breadcrumb ---- */}
       <section className="bg-paper pt-24 pb-4 md:pt-28">
