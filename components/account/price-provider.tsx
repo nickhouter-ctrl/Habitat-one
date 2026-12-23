@@ -33,6 +33,20 @@ export function usePrices() {
   return useContext(PriceCtx);
 }
 
+/**
+ * De normale prijs (ex. btw) van een product — wat iedereen op de site ziet.
+ *
+ * De CRM-portal stuurt per product de prijs van het prijsniveau van de klant
+ * plus `retailPrice`, de normale prijs. Sinds 23-12-2026 toont de site geen
+ * zakelijke korting meer, dus winnen we hier altijd de normale prijs terug.
+ * De korting zelf blijft in het CRM staan: die gaat over wat een klant
+ * uiteindelijk gefactureerd krijgt, niet over wat de website laat zien.
+ */
+export function normalePrijs(p: { price: number; retailPrice?: number | null }): number {
+  const retail = p.retailPrice;
+  return typeof retail === "number" && Number.isFinite(retail) && retail > p.price ? retail : p.price;
+}
+
 /** Zoek een prijs: eerst op SKU, anders op (genormaliseerde) productnaam. */
 export function resolvePrice(
   state: Pick<State, "prices" | "byName">,

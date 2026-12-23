@@ -4,7 +4,7 @@ import { useLocale, useTranslations } from "next-intl";
 import { Lock } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { formatEur } from "@/lib/account/intl";
-import { usePrices, resolvePrice } from "./price-provider";
+import { usePrices, resolvePrice, normalePrijs } from "./price-provider";
 
 /** Nette psychologische prijs: rond naar het dichtstbijzijnde hele bedrag en eindig op ,95. */
 function charm(n: number): number {
@@ -16,8 +16,11 @@ function charm(n: number): number {
 }
 
 /**
- * Toont de prijs (ex. btw) voor de ingelogde klant, of — uitgelogd — een subtiele
+ * Toont de prijs voor de ingelogde klant, of — uitgelogd — een subtiele
  * "prijs met account"-melding die naar de accountaanvraag linkt.
+ *
+ * Iedereen ziet dezelfde normale prijs incl. btw: particulier en zakelijk
+ * maken op de site geen verschil meer (keuze Nick 23-12-2026).
  */
 export function PriceTag({
   sku,
@@ -45,7 +48,7 @@ export function PriceTag({
   const locale = useLocale();
   const t = useTranslations("account");
   const state = usePrices();
-  const { loggedIn, tier, loading } = state;
+  const { loggedIn, loading } = state;
 
   if (loading) return <span className={`inline-block h-4 w-16 animate-pulse rounded bg-black/5 ${className}`} aria-hidden />;
 
@@ -83,41 +86,18 @@ export function PriceTag({
   }
   if (found.length === 0) return <span className={`text-xs text-neutral-400 ${className}`}>{t("priceOnRequest")}</span>;
 
-  const min = found.reduce((a, b) => (b.price < a.price ? b : a));
-  const multiple = new Set(found.map((f) => f.price)).size > 1;
+  const min = found.reduce((a, b) => (normalePrijs(b) < normalePrijs(a) ? b : a));
+  const multiple = new Set(found.map(normalePrijs)).size > 1;
 
-  // Particulier ziet incl. btw (charm-prijs op ,95), zakelijk (aannemer) ziet excl. btw (exact).
-  const incl = tier === "particulier";
-  const shown = incl ? charm(min.price * (1 + min.vat / 100)) : min.price;
-
-  const retail = min.retailPrice;
-  const discounted = !incl && typeof retail === "number" && Number.isFinite(retail) && retail > min.price && min.price > 0;
-  const percentage = discounted ? Math.round((1 - min.price / retail) * 1000) / 10 : 0;
-
-  if (discounted) {
-    const vanaf = multiple ? `${t("priceFrom")} ` : "";
-    return (
-      <span className={`block font-semibold text-neutral-900 ${className}`}>
-        <span className="block text-[0.85em] font-normal text-neutral-500">
-          <span className="mr-1 text-xs font-medium uppercase tracking-wide">{t("normalPrice")}</span>
-          {vanaf}<del>{formatEur(retail, locale)}</del>{" "}
-          <span className="text-xs">{t("exclVat")}</span>
-        </span>
-        <span className="block">
-          <span className="mr-1 text-xs font-medium uppercase tracking-wide text-neutral-700">{t("yourPrice")}</span>
-          {vanaf}{formatEur(shown, locale)}{" "}
-          <span className="text-xs font-normal text-neutral-500">{t("exclVat")}</span>
-        </span>
-        {percentage > 0 && <span className="mt-1 block text-xs font-medium text-terracotta-600">{t("businessDiscount", { percent: new Intl.NumberFormat(locale, { maximumFractionDigits: 1 }).format(percentage) })}</span>}
-      </span>
-    );
-  }
+  // De normale prijs incl. btw, met een charm-prijs op ,95 — voor elke klant
+  // dezelfde. Geen doorgestreepte prijs en geen kortingsregel meer.
+  const shown = charm(normalePrijs(min) * (1 + min.vat / 100));
 
   return (
     <span className={`font-semibold text-neutral-900 ${className}`}>
       {multiple ? `${t("priceFrom")} ` : ""}
       {formatEur(shown, locale)}{" "}
-      <span className="text-xs font-normal text-neutral-500">{incl ? t("inclVat") : t("exclVat")}</span>
+      <span className="text-xs font-normal text-neutral-500">{t("inclVat")}</span>
     </span>
   );
 }

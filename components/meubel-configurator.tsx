@@ -5,7 +5,7 @@ import Image from "next/image";
 import { useLocale, useTranslations } from "next-intl";
 import { Check, ChevronRight, Plus, X } from "lucide-react";
 
-import { usePrices } from "@/components/account/price-provider";
+import { usePrices, normalePrijs } from "@/components/account/price-provider";
 import { useQuote } from "@/components/quote-context";
 import { formatEur } from "@/lib/account/intl";
 import { term } from "@/lib/data/catalog-i18n";
@@ -276,8 +276,9 @@ export function MeubelConfigurator() {
   type Deel = { o: MeubelOnderdeel; n: number };
   const delen: Deel[] = ([[kast, 1], [blad, 1], [waskom, waskomAantal], [plug, wasbakken], [sifon, wasbakken], [spiegel, spiegelAantal], [hogeKast, 1], [greep, 1]] as [MeubelOnderdeel | null, number][])
     .filter((d): d is [MeubelOnderdeel, number] => !!d[0] && d[1] > 0).map(([o, n]) => ({ o, n }));
-  const incl = prijzen.tier === "particulier";
-  const prijsVan = (o: MeubelOnderdeel): number | null => { const p = prijzen.prices[o.sku]; return p && p.price > 0 ? (incl ? Math.round(p.price * (1 + p.vat / 100)) : p.price) : null; };
+  // Dezelfde regel als op de productkaarten: de normale prijs incl. btw, voor
+  // iedereen gelijk.
+  const prijsVan = (o: MeubelOnderdeel): number | null => { const p = prijzen.prices[o.sku]; return p && p.price > 0 ? Math.round(normalePrijs(p) * (1 + p.vat / 100)) : null; };
   const bekend = delen.map((d) => { const p = prijsVan(d.o); return p == null ? null : p * d.n; }).filter((p): p is number => p != null);
   const totaal = bekend.reduce((a, b) => a + b, 0);
   const [toegevoegd, setToegevoegd] = useState(false);

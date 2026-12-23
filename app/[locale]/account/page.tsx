@@ -63,7 +63,7 @@ export default async function AccountPage({ params }: { params: Promise<{ locale
           {me.account.businessName && <p className="text-sm text-ink-soft">{me.account.businessName}</p>}
         </div>
         <div className="rounded-xl border border-black/10 bg-white p-4">
-          <p className="text-xs uppercase tracking-wide text-ink-soft">{t("priceLevel")}</p>
+          <p className="text-xs uppercase tracking-wide text-ink-soft">{t("accountType")}</p>
           <p className="mt-1 font-medium">{me.account.tier === "aannemer" ? t("business") : t("private")}</p>
           <p className="text-sm text-ink-soft">{t("pricesVisibleNote")}</p>
         </div>
