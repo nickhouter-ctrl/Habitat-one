@@ -22,6 +22,10 @@ type Article = {
   ctaText: string;
 };
 
+// Alleen bestaande slugs: een onbekende slug geeft een echte 404 in plaats van
+// een gestreamde 200 met noindex (die Google als 'uitgesloten door noindex' telt).
+export const dynamicParams = false;
+
 export function generateStaticParams() {
   return PUBLISHED.map((slug) => ({ slug }));
 }

@@ -17,6 +17,10 @@ import { CtaBanner } from "@/components/sections/cta-banner";
 import { projects, getProject } from "@/lib/data/projects";
 import { getProductBySlug } from "@/lib/data/catalog";
 
+// Alleen bestaande slugs: een onbekende slug geeft een echte 404 in plaats van
+// een gestreamde 200 met noindex (die Google als 'uitgesloten door noindex' telt).
+export const dynamicParams = false;
+
 export function generateStaticParams() {
   return projects.map((p) => ({ slug: p.slug }));
 }

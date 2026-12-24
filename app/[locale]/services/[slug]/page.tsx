@@ -15,6 +15,10 @@ import { CtaBanner } from "@/components/sections/cta-banner";
 import { services, getService } from "@/lib/data/services";
 import { loc } from "@/lib/i18n-content";
 
+// Alleen bestaande slugs: een onbekende slug geeft een echte 404 in plaats van
+// een gestreamde 200 met noindex (die Google als 'uitgesloten door noindex' telt).
+export const dynamicParams = false;
+
 export function generateStaticParams() {
   return services.map((s) => ({ slug: s.slug }));
 }

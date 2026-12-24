@@ -17,6 +17,10 @@ import { CtaBanner } from "@/components/sections/cta-banner";
 import { catalogSpaces, getSpaceBySlug, getMaterialBySlug, productsForSpace } from "@/lib/data/catalog";
 import { spaceCover, spaceGallery } from "@/lib/data/space-media";
 
+// Alleen bestaande slugs: een onbekende slug geeft een echte 404 in plaats van
+// een gestreamde 200 met noindex (die Google als 'uitgesloten door noindex' telt).
+export const dynamicParams = false;
+
 export function generateStaticParams() {
   return catalogSpaces.map((s) => ({ slug: s.slug }));
 }

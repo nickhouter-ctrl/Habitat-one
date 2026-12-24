@@ -14,6 +14,10 @@ import { meubelOnderdelen } from "@/lib/data/brauer-meubels.generated";
 import { Link } from "@/i18n/navigation";
 import { seoAlternates } from "@/lib/seo/alternates";
 
+// Alleen bestaande slugs: een onbekende slug geeft een echte 404 in plaats van
+// een gestreamde 200 met noindex (die Google als 'uitgesloten door noindex' telt).
+export const dynamicParams = false;
+
 export function generateStaticParams() {
   return Object.values(BRANDS).filter((m) => m.catalogus).map((m) => ({ slug: m.slug }));
 }
