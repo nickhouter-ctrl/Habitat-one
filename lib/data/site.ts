@@ -15,7 +15,7 @@ export const site = {
   name: "Habitat One",
   email: "hi@habitat-one.com",
   phones,
-  // Voettekst, beurspagina's en de schema.org-gegevens hebben één veld.
+  // Voettekst en de schema.org-gegevens hebben één veld.
   phone: phones[0].display,
   phoneHref: phones[0].href,
   whatsapp: phones[0].display,
