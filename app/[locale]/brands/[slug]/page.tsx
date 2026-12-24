@@ -1,3 +1,4 @@
+import { Suspense } from "react";
 import type { Metadata } from "next";
 import Image from "next/image";
 import { notFound } from "next/navigation";
@@ -210,20 +211,22 @@ export default async function BrandPage({
 
       <Section>
         <Container>
-          <BrandExplorer
-            products={producten}
-            labels={{
-              all: t("all"),
-              series: t("series"),
-              type: t("type"),
-              colour: t("colour"),
-              one: t("product"),
-              many: t("products"),
-              empty: t("empty"),
-              more: t("more"),
-              less: t("less"),
-            }}
-          />
+          <Suspense fallback={<div className="min-h-[60vh]" />}>
+            <BrandExplorer
+              products={producten}
+              labels={{
+                all: t("all"),
+                series: t("series"),
+                type: t("type"),
+                colour: t("colour"),
+                one: t("product"),
+                many: t("products"),
+                empty: t("empty"),
+                more: t("more"),
+                less: t("less"),
+              }}
+            />
+          </Suspense>
         </Container>
       </Section>
 

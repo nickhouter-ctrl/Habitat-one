@@ -170,7 +170,14 @@ export async function CollectionLuxuryPage({
                 {identifier}
               </p>
             </div>
-            <div className="relative mt-5 aspect-[16/9] w-full overflow-hidden bg-paper">
+            {/* De kale hero had geen kop: deze pagina's begonnen zonder titel,
+                en dus ook zonder H1 voor Google. */}
+            <div className="container-x mt-6 max-w-3xl">
+              <p className="text-[0.7rem] font-medium uppercase tracking-[0.32em] text-ink-soft">{t("title")}</p>
+              <h1 className="mt-4 text-[2.2rem] font-medium leading-[1.04] tracking-[-0.022em] text-ink sm:text-5xl">{title}</h1>
+              <p className="mt-4 text-base leading-relaxed text-ink-soft md:text-[1.05rem]">{description}</p>
+            </div>
+            <div className="relative mt-8 aspect-[16/9] w-full overflow-hidden bg-paper">
               <Image src={heroImage} alt={title} fill priority sizes="100vw" className="object-cover" />
             </div>
             <div className="container-x mt-5 flex flex-wrap items-center justify-between gap-y-3 border-t border-ink/10 py-4 text-[0.66rem] uppercase tracking-[0.32em] text-ink-soft">

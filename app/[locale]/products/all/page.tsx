@@ -1,3 +1,4 @@
+import { Suspense } from "react";
 import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { seoAlternates } from "@/lib/seo/alternates";
@@ -59,7 +60,12 @@ export default async function AllProductsPage({
       {/* ---- Explorer (sidebar + grid) ---- */}
       <Section className="bg-paper pt-6 md:pt-8">
         <Container>
-          <ProductsExplorer products={sorted} />
+          {/* Zonder deze Suspense valt de hele pagina terug op rendering in de
+              browser (useSearchParams in de explorer), en stond er voor Google
+              geen enkele regel tekst in de HTML — kop noch producten. */}
+          <Suspense fallback={<div className="min-h-[60vh]" />}>
+            <ProductsExplorer products={sorted} />
+          </Suspense>
         </Container>
       </Section>
 
