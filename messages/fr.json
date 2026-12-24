@@ -734,58 +734,58 @@
         "name": "Double variateur"
       },
       "stopcontact-randaarde": {
-        "name": "Prise (avec terre)"
+        "name": "Prise avec terre 16A"
       },
       "tuimelschakelaar-4-voudig-breed-146": {
-        "name": "Interrupteur à levier 4 postes large (146 mm)"
+        "name": "Interrupteur à levier, 4 postes, large"
       },
       "wipschakelaar-4-voudig-breed-146": {
-        "name": "Interrupteur à bascule 4 postes large (146 mm)"
+        "name": "Interrupteur à bascule, 4 postes large"
       },
       "hotelpaneel-niet-storen": {
-        "name": "Panneau d’hôtel ‘Ne pas déranger / Faire la chambre / Sonnette’"
+        "name": "Panneau de porte pour l’hôtellerie"
       },
       "tuimelschakelaar-1-voudig": {
-        "name": "Interrupteur à levier 1 poste"
+        "name": "Interrupteur à levier, 1 poste"
       },
       "tuimelschakelaar-2-voudig": {
-        "name": "Interrupteur à levier 2 postes"
+        "name": "Interrupteur à levier, 2 postes"
       },
       "tuimelschakelaar-3-voudig": {
-        "name": "Interrupteur à levier 3 postes"
+        "name": "Interrupteur à levier, 3 postes"
       },
       "tuimelschakelaar-4-voudig": {
-        "name": "Interrupteur à levier 4 postes"
+        "name": "Interrupteur à levier, 4 postes"
       },
       "deurbel-tuimelschakelaar": {
-        "name": "Interrupteur de sonnette à levier"
+        "name": "Bouton de sonnette à levier"
       },
       "wipschakelaar-1-voudig": {
-        "name": "Interrupteur à bascule 1 poste"
+        "name": "Interrupteur à bascule, 1 poste"
       },
       "wipschakelaar-2-voudig": {
-        "name": "Interrupteur à bascule 2 postes"
+        "name": "Interrupteur à bascule, 2 postes"
       },
       "wipschakelaar-3-voudig": {
-        "name": "Interrupteur à bascule 3 postes"
+        "name": "Interrupteur à bascule, 3 postes"
       },
       "wipschakelaar-4-voudig": {
-        "name": "Interrupteur à bascule 4 postes"
+        "name": "Interrupteur à bascule, 4 postes"
       },
       "deurbel-wipschakelaar": {
-        "name": "Interrupteur de sonnette à bascule"
+        "name": "Bouton de sonnette à bascule"
       },
       "wandspot-led-8w-ip65": {
-        "name": "Spot mural LED 8W IP65"
+        "name": "Spot mural extérieur 8W"
       },
       "grondspot-led-3w-ip65": {
         "name": "Spot de sol LED 3W IP65"
       },
       "grondspot-led-20w-ip65": {
-        "name": "Spot de sol LED 20W IP65"
+        "name": "Spot de sol rond 20W"
       },
       "grondspot-led-12w-ip65": {
-        "name": "Spot de sol LED 12W IP65"
+        "name": "Spot de sol rond 12W"
       },
       "grondspot-led-ip65": {
         "name": "Spot de sol LED IP65"

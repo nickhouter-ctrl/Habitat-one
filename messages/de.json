@@ -728,64 +728,64 @@
         "name": "Pendelstange 1 m"
       },
       "ventilatorsnelheidsregelaar": {
-        "name": "Ventilator-Drehzahlregler"
+        "name": "Lüfter-Drehzahlregler"
       },
       "dubbele-dimmer": {
-        "name": "Doppel-Dimmer"
+        "name": "Doppeldimmer"
       },
       "stopcontact-randaarde": {
-        "name": "Steckdose (Schutzkontakt)"
+        "name": "Schutzkontaktsteckdose 16A"
       },
       "tuimelschakelaar-4-voudig-breed-146": {
-        "name": "Kippschalter 4-fach breit (146 mm)"
+        "name": "Kippschalter, 4-fach breit"
       },
       "wipschakelaar-4-voudig-breed-146": {
-        "name": "Wippschalter 4-fach breit (146 mm)"
+        "name": "Wippschalter, 4-fach breit"
       },
       "hotelpaneel-niet-storen": {
-        "name": "Hotelpaneel ‚Bitte nicht stören / Aufräumen / Klingel‘"
+        "name": "Hotel-Türpanel"
       },
       "tuimelschakelaar-1-voudig": {
-        "name": "Kippschalter 1-fach"
+        "name": "Kippschalter, 1-fach"
       },
       "tuimelschakelaar-2-voudig": {
-        "name": "Kippschalter 2-fach"
+        "name": "Kippschalter, 2-fach"
       },
       "tuimelschakelaar-3-voudig": {
-        "name": "Kippschalter 3-fach"
+        "name": "Kippschalter, 3-fach"
       },
       "tuimelschakelaar-4-voudig": {
-        "name": "Kippschalter 4-fach"
+        "name": "Kippschalter, 4-fach"
       },
       "deurbel-tuimelschakelaar": {
         "name": "Klingel-Kippschalter"
       },
       "wipschakelaar-1-voudig": {
-        "name": "Wippschalter 1-fach"
+        "name": "Wippschalter, 1-fach"
       },
       "wipschakelaar-2-voudig": {
-        "name": "Wippschalter 2-fach"
+        "name": "Wippschalter, 2-fach"
       },
       "wipschakelaar-3-voudig": {
-        "name": "Wippschalter 3-fach"
+        "name": "Wippschalter, 3-fach"
       },
       "wipschakelaar-4-voudig": {
-        "name": "Wippschalter 4-fach"
+        "name": "Wippschalter, 4-fach"
       },
       "deurbel-wipschakelaar": {
         "name": "Klingel-Wippschalter"
       },
       "wandspot-led-8w-ip65": {
-        "name": "LED-Wandstrahler 8W IP65"
+        "name": "Außen-Wandspot 8W"
       },
       "grondspot-led-3w-ip65": {
         "name": "LED-Bodenstrahler 3W IP65"
       },
       "grondspot-led-20w-ip65": {
-        "name": "LED-Bodenstrahler 20W IP65"
+        "name": "Runder Bodeneinbaustrahler 20W"
       },
       "grondspot-led-12w-ip65": {
-        "name": "LED-Bodenstrahler 12W IP65"
+        "name": "Runder Bodeneinbaustrahler 12W"
       },
       "grondspot-led-ip65": {
         "name": "LED-Bodenstrahler IP65"

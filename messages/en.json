@@ -674,58 +674,58 @@
         "name": "Double Dimmer"
       },
       "stopcontact-randaarde": {
-        "name": "Socket (earthed)"
+        "name": "Earthed Socket 16A"
       },
       "tuimelschakelaar-4-voudig-breed-146": {
-        "name": "Toggle Switch 4-gang wide (146 mm)"
+        "name": "Toggle Switch, 4-Gang Wide"
       },
       "wipschakelaar-4-voudig-breed-146": {
-        "name": "Rocker Switch 4-gang wide (146 mm)"
+        "name": "Rocker Switch, 4-Gang Wide"
       },
       "hotelpaneel-niet-storen": {
-        "name": "Hotel Panel ‘Do Not Disturb / Make Up / Bell’"
+        "name": "Hospitality Door Panel"
       },
       "tuimelschakelaar-1-voudig": {
-        "name": "Toggle Switch 1-gang"
+        "name": "Toggle Switch, 1-Gang"
       },
       "tuimelschakelaar-2-voudig": {
-        "name": "Toggle Switch 2-gang"
+        "name": "Toggle Switch, 2-Gang"
       },
       "tuimelschakelaar-3-voudig": {
-        "name": "Toggle Switch 3-gang"
+        "name": "Toggle Switch, 3-Gang"
       },
       "tuimelschakelaar-4-voudig": {
-        "name": "Toggle Switch 4-gang"
+        "name": "Toggle Switch, 4-Gang"
       },
       "deurbel-tuimelschakelaar": {
-        "name": "Doorbell Toggle Switch"
+        "name": "Toggle Doorbell Switch"
       },
       "wipschakelaar-1-voudig": {
-        "name": "Rocker Switch 1-gang"
+        "name": "Rocker Switch, 1-Gang"
       },
       "wipschakelaar-2-voudig": {
-        "name": "Rocker Switch 2-gang"
+        "name": "Rocker Switch, 2-Gang"
       },
       "wipschakelaar-3-voudig": {
-        "name": "Rocker Switch 3-gang"
+        "name": "Rocker Switch, 3-Gang"
       },
       "wipschakelaar-4-voudig": {
-        "name": "Rocker Switch 4-gang"
+        "name": "Rocker Switch, 4-Gang"
       },
       "deurbel-wipschakelaar": {
-        "name": "Doorbell Rocker Switch"
+        "name": "Rocker Doorbell Switch"
       },
       "wandspot-led-8w-ip65": {
-        "name": "LED Wall Spot 8W IP65"
+        "name": "Outdoor Wall Spot 8W"
       },
       "grondspot-led-3w-ip65": {
         "name": "LED Ground Spot 3W IP65"
       },
       "grondspot-led-20w-ip65": {
-        "name": "LED Ground Spot 20W IP65"
+        "name": "Round Ground Spot 20W"
       },
       "grondspot-led-12w-ip65": {
-        "name": "LED Ground Spot 12W IP65"
+        "name": "Round Ground Spot 12W"
       },
       "grondspot-led-ip65": {
         "name": "LED Ground Spot IP65"

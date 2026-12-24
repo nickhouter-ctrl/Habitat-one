@@ -19,6 +19,15 @@ const wipProjects = J("wip_projects.json");
 // foto's, en wordt door de CRM-push in zijn geheel herschreven. Ontbreekt het,
 // dan verandert er niets aan de bestaande producten.
 const productOptions = fs.existsSync(`${D}/product_options.json`) ? J("product_options.json") : [];
+/**
+ * VEOLUNO-content per leverancier-SKU: de beschrijvingen en de studio-packshots
+ * uit het Veoluno-project (~/projects/Veoluno). Onze verlichting en
+ * schakelmateriaal komen bij dezelfde fabriek vandaan; daar staat de content
+ * in zes talen en met echte packshots van 1600 px, hier stonden kleine
+ * leveranciersfoto's. De namen lopen via `messages/<taal>.json`
+ * (products.i18n.<slug>.name), want daar leest de site productnamen.
+ */
+const veoluno = fs.existsSync(`${D}/veoluno-content.json`) ? J("veoluno-content.json") : {};
 const basinCatalog = buildBasinCatalog(J("brauer_meubels.json").onderdelen);
 for (const p of basinCatalog.products) {
   if (products.some(existing => existing.id === p.id || existing.slug === p.slug)) {
@@ -170,6 +179,8 @@ const outProducts = products
     // pagina en zonder vertaalsleutel, en dan klapt de render.
     const collection = COLLECTIONS.has(clean(p.collection)) ? clean(p.collection) : collectionFor(clean(p.name));
     const brand = clean(p.brand) ? clean(p.brand).toLowerCase() : (MERK_PER_COLLECTIE[collection] ?? null);
+    const vl = veoluno[clean(p.sku)] ?? null;
+    const vlBeeld = vl?.images?.length ? vl.images : null;
 
     return {
       id,
@@ -177,10 +188,10 @@ const outProducts = products
       slug: p.slug,
       sku: clean(p.sku) || null,
       short: clean(p.short_description) || null,
-      description: clean(p.description) || null,
-      descriptionI18n: (p.description_i18n && typeof p.description_i18n === "object") ? p.description_i18n : null,
+      description: vl?.descriptions?.en || clean(p.description) || null,
+      descriptionI18n: vl?.descriptions ?? ((p.description_i18n && typeof p.description_i18n === "object") ? p.description_i18n : null),
       additionalSizes: Array.isArray(p.additional_sizes) ? p.additional_sizes.filter((x) => typeof x === "string" && x.trim()) : null,
-      image: cardImage,
+      image: vlBeeld ? vlBeeld[0] : cardImage,
       featured: !!p.featured,
       dimensions: dims(p) || (() => {
         const sd = p.short_description ? String(p.short_description).trim() : "";
@@ -204,7 +215,7 @@ const outProducts = products
       optionAxes: optionsByProduct[id]?.axes ?? null,
       // alle uitvoerings-SKU's, voor de "vanaf"-prijs op de kaart (prijzen komen live uit het CRM)
       variantSkus: optionsByProduct[id]?.combinations?.length ? [...new Set(optionsByProduct[id].combinations.map((c) => c.sku).filter(Boolean))] : null,
-      variants: vs,
+      variants: vlBeeld && vs.length === 1 ? [{ ...vs[0], images: vlBeeld }] : vs,
     };
   });
 

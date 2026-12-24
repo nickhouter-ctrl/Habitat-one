@@ -2997,15 +2997,16 @@ export const catalogProducts: CatalogProduct[] = [
     "slug": "tuimelschakelaar-1-voudig",
     "sku": "GL-005",
     "short": null,
-    "description": "Wisselschakelaar 1-voudig, RVS in geborsteld brons. 86×86 mm, 10A, 110–250V, CE.",
+    "description": "Two-way switch, 1-gang, stainless steel. 86 × 86 mm, 10A, 110–250V.",
     "descriptionI18n": {
-      "nl": "Wisselschakelaar 1-voudig, RVS in geborsteld brons. 86×86 mm, 10A, 110–250V, CE.",
-      "en": "Two-way switch, 1-gang, stainless steel in brushed bronze. 86×86 mm, 10A, 110–250V, CE.",
-      "de": "Wechselschalter, 1-fach, Edelstahl in gebürsteter Bronze. 86×86 mm, 10A, 110–250V, CE.",
-      "es": "Interruptor conmutador de 1 elemento, acero inoxidable en bronce cepillado. 86×86 mm, 10A, 110–250V, CE."
+      "nl": "Wisselschakelaar 1-voudig, RVS. 86 × 86 mm, 10A, 110–250V.",
+      "en": "Two-way switch, 1-gang, stainless steel. 86 × 86 mm, 10A, 110–250V.",
+      "de": "Wechselschalter, 1-fach, Edelstahl. 86 × 86 mm, 10 A, 110–250 V.",
+      "es": "Interruptor conmutador de 1 elemento, acero inoxidable. 86 × 86 mm, 10A, 110–250V.",
+      "fr": "Interrupteur va-et-vient, 1 poste, acier inoxydable. 86 × 86 mm, 10A, 110–250V."
     },
     "additionalSizes": null,
-    "image": "/products/v/9205.jpg",
+    "image": "/products/veoluno/vl-sw105-01-1.jpg",
     "featured": false,
     "dimensions": "86 × 86 mm",
     "materials": [],
@@ -3025,7 +3026,9 @@ export const catalogProducts: CatalogProduct[] = [
         "colorHex": "#9c8456",
         "sku": "GL-005",
         "images": [
-          "/products/v/9205.jpg"
+          "/products/veoluno/vl-sw105-01-1.jpg",
+          "/products/veoluno/vl-sw105-01-2.jpg",
+          "/products/veoluno/vl-sw105-01-3.jpg"
         ]
       }
     ]
@@ -3036,15 +3039,16 @@ export const catalogProducts: CatalogProduct[] = [
     "slug": "tuimelschakelaar-2-voudig",
     "sku": "GL-006",
     "short": null,
-    "description": "Wisselschakelaar 2-voudig, RVS in geborsteld brons. 86×86 mm, 10A, CE.",
+    "description": "Two-way switch, 2-gang, stainless steel. 86 × 86 mm, 10A.",
     "descriptionI18n": {
-      "nl": "Wisselschakelaar 2-voudig, RVS in geborsteld brons. 86×86 mm, 10A, CE.",
-      "en": "Two-way switch, 2-gang, stainless steel in brushed bronze. 86×86 mm, 10A, CE.",
-      "de": "Wechselschalter, 2-fach, Edelstahl in gebürsteter Bronze. 86×86 mm, 10A, CE.",
-      "es": "Interruptor conmutador de 2 elementos, acero inoxidable en bronce cepillado. 86×86 mm, 10A, CE."
+      "nl": "Wisselschakelaar 2-voudig, RVS. 86 × 86 mm, 10A.",
+      "en": "Two-way switch, 2-gang, stainless steel. 86 × 86 mm, 10A.",
+      "de": "Wechselschalter, 2-fach, Edelstahl. 86 × 86 mm, 10 A.",
+      "es": "Interruptor conmutador de 2 elementos, acero inoxidable. 86 × 86 mm, 10A.",
+      "fr": "Interrupteur va-et-vient, 2 postes, acier inoxydable. 86 × 86 mm, 10A."
     },
     "additionalSizes": null,
-    "image": "/products/v/9206.jpg",
+    "image": "/products/veoluno/vl-sw106-01-1.jpg",
     "featured": false,
     "dimensions": "86 × 86 mm",
     "materials": [],
@@ -3064,7 +3068,9 @@ export const catalogProducts: CatalogProduct[] = [
         "colorHex": "#9c8456",
         "sku": "GL-006",
         "images": [
-          "/products/v/9206.jpg"
+          "/products/veoluno/vl-sw106-01-1.jpg",
+          "/products/veoluno/vl-sw106-01-2.jpg",
+          "/products/veoluno/vl-sw106-01-3.jpg"
         ]
       }
     ]
@@ -3075,15 +3081,16 @@ export const catalogProducts: CatalogProduct[] = [
     "slug": "tuimelschakelaar-3-voudig",
     "sku": "GL-007",
     "short": null,
-    "description": "Wisselschakelaar 3-voudig, RVS in geborsteld brons. 86×86 mm, 10A, CE.",
+    "description": "Two-way switch, 3-gang, stainless steel. 86 × 86 mm, 10A.",
     "descriptionI18n": {
-      "nl": "Wisselschakelaar 3-voudig, RVS in geborsteld brons. 86×86 mm, 10A, CE.",
-      "en": "Two-way switch, 3-gang, stainless steel in brushed bronze. 86×86 mm, 10A, CE.",
-      "de": "Wechselschalter, 3-fach, Edelstahl in gebürsteter Bronze. 86×86 mm, 10A, CE.",
-      "es": "Interruptor conmutador de 3 elementos, acero inoxidable en bronce cepillado. 86×86 mm, 10A, CE."
+      "nl": "Wisselschakelaar 3-voudig, RVS. 86 × 86 mm, 10A.",
+      "en": "Two-way switch, 3-gang, stainless steel. 86 × 86 mm, 10A.",
+      "de": "Wechselschalter, 3-fach, Edelstahl. 86 × 86 mm, 10 A.",
+      "es": "Interruptor conmutador de 3 elementos, acero inoxidable. 86 × 86 mm, 10A.",
+      "fr": "Interrupteur va-et-vient, 3 postes, acier inoxydable. 86 × 86 mm, 10A."
     },
     "additionalSizes": null,
-    "image": "/products/v/9207.jpg",
+    "image": "/products/veoluno/vl-sw107-01-1.jpg",
     "featured": false,
     "dimensions": "86 × 86 mm",
     "materials": [],
@@ -3103,7 +3110,9 @@ export const catalogProducts: CatalogProduct[] = [
         "colorHex": "#9c8456",
         "sku": "GL-007",
         "images": [
-          "/products/v/9207.jpg"
+          "/products/veoluno/vl-sw107-01-1.jpg",
+          "/products/veoluno/vl-sw107-01-2.jpg",
+          "/products/veoluno/vl-sw107-01-3.jpg"
         ]
       }
     ]
@@ -3114,15 +3123,16 @@ export const catalogProducts: CatalogProduct[] = [
     "slug": "tuimelschakelaar-4-voudig",
     "sku": "GL-008",
     "short": null,
-    "description": "Wisselschakelaar 4-voudig, RVS in geborsteld brons. 86×86 mm, 10A, CE.",
+    "description": "Two-way switch, 4-gang, stainless steel. 86 × 86 mm, 10A.",
     "descriptionI18n": {
-      "nl": "Wisselschakelaar 4-voudig, RVS in geborsteld brons. 86×86 mm, 10A, CE.",
-      "en": "Two-way switch, 4-gang, stainless steel in brushed bronze. 86×86 mm, 10A, CE.",
-      "de": "Wechselschalter, 4-fach, Edelstahl in gebürsteter Bronze. 86×86 mm, 10A, CE.",
-      "es": "Interruptor conmutador de 4 elementos, acero inoxidable en bronce cepillado. 86×86 mm, 10A, CE."
+      "nl": "Wisselschakelaar 4-voudig, RVS. 86 × 86 mm, 10A.",
+      "en": "Two-way switch, 4-gang, stainless steel. 86 × 86 mm, 10A.",
+      "de": "Wechselschalter, 4-fach, Edelstahl. 86 × 86 mm, 10 A.",
+      "es": "Interruptor conmutador de 4 elementos, acero inoxidable. 86 × 86 mm, 10A.",
+      "fr": "Interrupteur va-et-vient, 4 postes, acier inoxydable. 86 × 86 mm, 10A."
     },
     "additionalSizes": null,
-    "image": "/products/v/9208.jpg",
+    "image": "/products/veoluno/vl-sw108-01-1.jpg",
     "featured": true,
     "dimensions": "86 × 86 mm",
     "materials": [],
@@ -3142,7 +3152,9 @@ export const catalogProducts: CatalogProduct[] = [
         "colorHex": "#9c8456",
         "sku": "GL-008",
         "images": [
-          "/products/v/9208.jpg"
+          "/products/veoluno/vl-sw108-01-1.jpg",
+          "/products/veoluno/vl-sw108-01-2.jpg",
+          "/products/veoluno/vl-sw108-01-3.jpg"
         ]
       }
     ]
@@ -3153,15 +3165,16 @@ export const catalogProducts: CatalogProduct[] = [
     "slug": "deurbel-tuimelschakelaar",
     "sku": "GL-009",
     "short": null,
-    "description": "Deurbelschakelaar (tuimelaar), RVS in geborsteld brons. 86×86 mm, CE.",
+    "description": "Doorbell switch (toggle), stainless steel. 86 × 86 mm.",
     "descriptionI18n": {
-      "nl": "Deurbelschakelaar (tuimelaar), RVS in geborsteld brons. 86×86 mm, CE.",
-      "en": "Doorbell switch (toggle), stainless steel in brushed bronze. 86×86 mm, CE.",
-      "de": "Klingelschalter (Kippschalter), Edelstahl in gebürsteter Bronze. 86×86 mm, CE.",
-      "es": "Pulsador de timbre (palanca), acero inoxidable en bronce cepillado. 86×86 mm, CE."
+      "nl": "Deurbelschakelaar (tuimelaar), RVS. 86 × 86 mm.",
+      "en": "Doorbell switch (toggle), stainless steel. 86 × 86 mm.",
+      "de": "Klingelschalter (Kippschalter), Edelstahl. 86 × 86 mm.",
+      "es": "Pulsador de timbre (palanca), acero inoxidable. 86 × 86 mm.",
+      "fr": "Bouton de sonnette (à levier), acier inoxydable. 86 × 86 mm."
     },
     "additionalSizes": null,
-    "image": "/products/v/9209.jpg",
+    "image": "/products/veoluno/vl-sw109-01-1.jpg",
     "featured": false,
     "dimensions": "86 × 86 mm",
     "materials": [],
@@ -3181,7 +3194,9 @@ export const catalogProducts: CatalogProduct[] = [
         "colorHex": "#9c8456",
         "sku": "GL-009",
         "images": [
-          "/products/v/9209.jpg"
+          "/products/veoluno/vl-sw109-01-1.jpg",
+          "/products/veoluno/vl-sw109-01-2.jpg",
+          "/products/veoluno/vl-sw109-01-3.jpg"
         ]
       }
     ]
@@ -3192,15 +3207,16 @@ export const catalogProducts: CatalogProduct[] = [
     "slug": "wipschakelaar-1-voudig",
     "sku": "GL-010",
     "short": null,
-    "description": "Wisselschakelaar 1-voudig (wip), RVS in geborsteld brons. 86×86 mm, 10A, CE.",
+    "description": "Two-way switch, 1-gang (rocker), stainless steel. 86 × 86 mm, 10A.",
     "descriptionI18n": {
-      "nl": "Wisselschakelaar 1-voudig (wip), RVS in geborsteld brons. 86×86 mm, 10A, CE.",
-      "en": "Two-way switch, 1-gang (rocker), stainless steel in brushed bronze. 86×86 mm, 10A, CE.",
-      "de": "Wechselschalter, 1-fach (Wippe), Edelstahl in gebürsteter Bronze. 86×86 mm, 10A, CE.",
-      "es": "Interruptor conmutador de 1 elemento (basculante), acero inoxidable en bronce cepillado. 86×86 mm, 10A, CE."
+      "nl": "Wisselschakelaar 1-voudig (wip), RVS. 86 × 86 mm, 10A.",
+      "en": "Two-way switch, 1-gang (rocker), stainless steel. 86 × 86 mm, 10A.",
+      "de": "Wechselschalter, 1-fach (Wippe), Edelstahl. 86 × 86 mm, 10 A.",
+      "es": "Interruptor conmutador de 1 elemento (basculante), acero inoxidable. 86 × 86 mm, 10A.",
+      "fr": "Interrupteur va-et-vient, 1 poste (à bascule), inox. 86 × 86 mm, 10A."
     },
     "additionalSizes": null,
-    "image": "/products/v/9210.jpg",
+    "image": "/products/veoluno/vl-sw110-01-1.jpg",
     "featured": false,
     "dimensions": "86 × 86 mm",
     "materials": [],
@@ -3220,7 +3236,9 @@ export const catalogProducts: CatalogProduct[] = [
         "colorHex": "#9c8456",
         "sku": "GL-010",
         "images": [
-          "/products/v/9210.jpg"
+          "/products/veoluno/vl-sw110-01-1.jpg",
+          "/products/veoluno/vl-sw110-01-2.jpg",
+          "/products/veoluno/vl-sw110-01-3.jpg"
         ]
       }
     ]
@@ -3231,15 +3249,16 @@ export const catalogProducts: CatalogProduct[] = [
     "slug": "wipschakelaar-2-voudig",
     "sku": "GL-011",
     "short": null,
-    "description": "Wisselschakelaar 2-voudig (wip), RVS in geborsteld brons. 86×86 mm, 10A, CE.",
+    "description": "Two-way switch, 2-gang (rocker), stainless steel. 86 × 86 mm, 10A.",
     "descriptionI18n": {
-      "nl": "Wisselschakelaar 2-voudig (wip), RVS in geborsteld brons. 86×86 mm, 10A, CE.",
-      "en": "Two-way switch, 2-gang (rocker), stainless steel in brushed bronze. 86×86 mm, 10A, CE.",
-      "de": "Wechselschalter, 2-fach (Wippe), Edelstahl in gebürsteter Bronze. 86×86 mm, 10A, CE.",
-      "es": "Interruptor conmutador de 2 elementos (basculante), acero inoxidable en bronce cepillado. 86×86 mm, 10A, CE."
+      "nl": "Wisselschakelaar 2-voudig (wip), RVS. 86 × 86 mm, 10A.",
+      "en": "Two-way switch, 2-gang (rocker), stainless steel. 86 × 86 mm, 10A.",
+      "de": "Wechselschalter, 2-fach (Wippe), Edelstahl. 86 × 86 mm, 10 A.",
+      "es": "Interruptor conmutador de 2 elementos (basculante), acero inoxidable. 86 × 86 mm, 10A.",
+      "fr": "Interrupteur va-et-vient, 2 postes (à bascule), acier inoxydable. 86 × 86 mm, 10A."
     },
     "additionalSizes": null,
-    "image": "/products/v/9211.jpg",
+    "image": "/products/veoluno/vl-sw111-01-1.jpg",
     "featured": false,
     "dimensions": "86 × 86 mm",
     "materials": [],
@@ -3259,7 +3278,9 @@ export const catalogProducts: CatalogProduct[] = [
         "colorHex": "#9c8456",
         "sku": "GL-011",
         "images": [
-          "/products/v/9211.jpg"
+          "/products/veoluno/vl-sw111-01-1.jpg",
+          "/products/veoluno/vl-sw111-01-2.jpg",
+          "/products/veoluno/vl-sw111-01-3.jpg"
         ]
       }
     ]
@@ -3270,15 +3291,16 @@ export const catalogProducts: CatalogProduct[] = [
     "slug": "wipschakelaar-3-voudig",
     "sku": "GL-012",
     "short": null,
-    "description": "Wisselschakelaar 3-voudig (wip), RVS in geborsteld brons. 86×86 mm, 10A, CE.",
+    "description": "Two-way switch, 3-gang (rocker), stainless steel. 86 × 86 mm, 10A.",
     "descriptionI18n": {
-      "nl": "Wisselschakelaar 3-voudig (wip), RVS in geborsteld brons. 86×86 mm, 10A, CE.",
-      "en": "Two-way switch, 3-gang (rocker), stainless steel in brushed bronze. 86×86 mm, 10A, CE.",
-      "de": "Wechselschalter, 3-fach (Wippe), Edelstahl in gebürsteter Bronze. 86×86 mm, 10A, CE.",
-      "es": "Interruptor conmutador de 3 elementos (basculante), acero inoxidable en bronce cepillado. 86×86 mm, 10A, CE."
+      "nl": "Wisselschakelaar 3-voudig (wip), RVS. 86 × 86 mm, 10A.",
+      "en": "Two-way switch, 3-gang (rocker), stainless steel. 86 × 86 mm, 10A.",
+      "de": "Wechselschalter, 3-fach (Wippe), Edelstahl. 86 × 86 mm, 10 A.",
+      "es": "Interruptor conmutador de 3 elementos (basculante), acero inoxidable. 86 × 86 mm, 10A.",
+      "fr": "Interrupteur va-et-vient, 3 postes (à bascule), acier inoxydable. 86 × 86 mm, 10A."
     },
     "additionalSizes": null,
-    "image": "/products/v/9212.jpg",
+    "image": "/products/veoluno/vl-sw112-01-1.jpg",
     "featured": false,
     "dimensions": "86 × 86 mm",
     "materials": [],
@@ -3298,7 +3320,9 @@ export const catalogProducts: CatalogProduct[] = [
         "colorHex": "#9c8456",
         "sku": "GL-012",
         "images": [
-          "/products/v/9212.jpg"
+          "/products/veoluno/vl-sw112-01-1.jpg",
+          "/products/veoluno/vl-sw112-01-2.jpg",
+          "/products/veoluno/vl-sw112-01-3.jpg"
         ]
       }
     ]
@@ -3309,15 +3333,16 @@ export const catalogProducts: CatalogProduct[] = [
     "slug": "wipschakelaar-4-voudig",
     "sku": "GL-013",
     "short": null,
-    "description": "Wisselschakelaar 4-voudig (wip), RVS in geborsteld brons. 86×86 mm, 10A, CE.",
+    "description": "Two-way switch, 4-gang (rocker), stainless steel. 86 × 86 mm, 10A.",
     "descriptionI18n": {
-      "nl": "Wisselschakelaar 4-voudig (wip), RVS in geborsteld brons. 86×86 mm, 10A, CE.",
-      "en": "Two-way switch, 4-gang (rocker), stainless steel in brushed bronze. 86×86 mm, 10A, CE.",
-      "de": "Wechselschalter, 4-fach (Wippe), Edelstahl in gebürsteter Bronze. 86×86 mm, 10A, CE.",
-      "es": "Interruptor conmutador de 4 elementos (basculante), acero inoxidable en bronce cepillado. 86×86 mm, 10A, CE."
+      "nl": "Wisselschakelaar 4-voudig (wip), RVS. 86 × 86 mm, 10A.",
+      "en": "Two-way switch, 4-gang (rocker), stainless steel. 86 × 86 mm, 10A.",
+      "de": "Wechselschalter, 4-fach (Wippe), Edelstahl. 86 × 86 mm, 10 A.",
+      "es": "Interruptor conmutador de 4 elementos (basculante), acero inoxidable. 86 × 86 mm, 10A.",
+      "fr": "Interrupteur va-et-vient, 4 postes (à bascule), inox. 86 × 86 mm, 10A."
     },
     "additionalSizes": null,
-    "image": "/products/v/9213.jpg",
+    "image": "/products/veoluno/vl-sw113-01-1.jpg",
     "featured": false,
     "dimensions": "86 × 86 mm",
     "materials": [],
@@ -3337,7 +3362,9 @@ export const catalogProducts: CatalogProduct[] = [
         "colorHex": "#9c8456",
         "sku": "GL-013",
         "images": [
-          "/products/v/9213.jpg"
+          "/products/veoluno/vl-sw113-01-1.jpg",
+          "/products/veoluno/vl-sw113-01-2.jpg",
+          "/products/veoluno/vl-sw113-01-3.jpg"
         ]
       }
     ]
@@ -3348,15 +3375,16 @@ export const catalogProducts: CatalogProduct[] = [
     "slug": "deurbel-wipschakelaar",
     "sku": "GL-014",
     "short": null,
-    "description": "Deurbelschakelaar (wip), RVS in geborsteld brons. 86×86 mm, CE.",
+    "description": "Doorbell switch (rocker), stainless steel. 86 × 86 mm.",
     "descriptionI18n": {
-      "nl": "Deurbelschakelaar (wip), RVS in geborsteld brons. 86×86 mm, CE.",
-      "en": "Doorbell switch (rocker), stainless steel in brushed bronze. 86×86 mm, CE.",
-      "de": "Klingelschalter (Wippe), Edelstahl in gebürsteter Bronze. 86×86 mm, CE.",
-      "es": "Pulsador de timbre (basculante), acero inoxidable en bronce cepillado. 86×86 mm, CE."
+      "nl": "Deurbelschakelaar (wip), RVS. 86 × 86 mm.",
+      "en": "Doorbell switch (rocker), stainless steel. 86 × 86 mm.",
+      "de": "Klingelschalter (Wippe), Edelstahl. 86 × 86 mm.",
+      "es": "Pulsador de timbre (basculante), acero inoxidable. 86 × 86 mm.",
+      "fr": "Bouton de sonnette (à bascule), acier inoxydable. 86 × 86 mm."
     },
     "additionalSizes": null,
-    "image": "/products/v/9214.jpg",
+    "image": "/products/veoluno/vl-sw114-01-1.jpg",
     "featured": false,
     "dimensions": "86 × 86 mm",
     "materials": [],
@@ -3376,7 +3404,9 @@ export const catalogProducts: CatalogProduct[] = [
         "colorHex": "#9c8456",
         "sku": "GL-014",
         "images": [
-          "/products/v/9214.jpg"
+          "/products/veoluno/vl-sw114-01-1.jpg",
+          "/products/veoluno/vl-sw114-01-2.jpg",
+          "/products/veoluno/vl-sw114-01-3.jpg"
         ]
       }
     ]
@@ -3387,15 +3417,16 @@ export const catalogProducts: CatalogProduct[] = [
     "slug": "ventilatorsnelheidsregelaar",
     "sku": "GL-015",
     "short": null,
-    "description": "Ventilatorsnelheidsregelaar, RVS in geborsteld brons. 86×86 mm, 110–250V, CE.",
+    "description": "Fan speed controller, stainless steel. 86 × 86 mm, 110–250V.",
     "descriptionI18n": {
-      "nl": "Ventilatorsnelheidsregelaar, RVS in geborsteld brons. 86×86 mm, 110–250V, CE.",
-      "en": "Fan speed controller, stainless steel in brushed bronze. 86×86 mm, 110–250V, CE.",
-      "de": "Ventilator-Drehzahlregler, Edelstahl in gebürsteter Bronze. 86×86 mm, 110–250V, CE.",
-      "es": "Regulador de velocidad de ventilador, acero inoxidable en bronce cepillado. 86×86 mm, 110–250V, CE."
+      "nl": "Ventilatorsnelheidsregelaar, RVS. 86 × 86 mm, 110–250V.",
+      "en": "Fan speed controller, stainless steel. 86 × 86 mm, 110–250V.",
+      "de": "Lüfter-Drehzahlregler, Edelstahl. 86 × 86 mm, 110–250 V.",
+      "es": "Regulador de velocidad de ventilador, acero inoxidable. 86 × 86 mm, 110–250V.",
+      "fr": "Variateur de vitesse pour ventilateur, acier inoxydable. 86 × 86 mm, 110–250V."
     },
     "additionalSizes": null,
-    "image": "/products/v/9215.jpg",
+    "image": "/products/veoluno/vl-sw115-01-1.jpg",
     "featured": false,
     "dimensions": "86 × 86 mm",
     "materials": [],
@@ -3415,7 +3446,9 @@ export const catalogProducts: CatalogProduct[] = [
         "colorHex": "#9c8456",
         "sku": "GL-015",
         "images": [
-          "/products/v/9215.jpg"
+          "/products/veoluno/vl-sw115-01-1.jpg",
+          "/products/veoluno/vl-sw115-01-2.jpg",
+          "/products/veoluno/vl-sw115-01-3.jpg"
         ]
       }
     ]
@@ -3426,15 +3459,16 @@ export const catalogProducts: CatalogProduct[] = [
     "slug": "dubbele-dimmer",
     "sku": "GL-016",
     "short": null,
-    "description": "Dubbele lichtdimmer, RVS in geborsteld brons. 86×86 mm, 110–250V, CE.",
+    "description": "Double light dimmer, stainless steel. 86 × 86 mm, 110–250V.",
     "descriptionI18n": {
-      "nl": "Dubbele lichtdimmer, RVS in geborsteld brons. 86×86 mm, 110–250V, CE.",
-      "en": "Double light dimmer, stainless steel in brushed bronze. 86×86 mm, 110–250V, CE.",
-      "de": "Doppel-Lichtdimmer, Edelstahl in gebürsteter Bronze. 86×86 mm, 110–250V, CE.",
-      "es": "Doble regulador de luz, acero inoxidable en bronce cepillado. 86×86 mm, 110–250V, CE."
+      "nl": "Dubbele lichtdimmer, RVS. 86 × 86 mm, 110–250V.",
+      "en": "Double light dimmer, stainless steel. 86 × 86 mm, 110–250V.",
+      "de": "Doppelter Lichtdimmer, Edelstahl. 86 × 86 mm, 110–250 V.",
+      "es": "Doble regulador de luz, acero inoxidable. 86 × 86 mm, 110–250V.",
+      "fr": "Double variateur de lumière, acier inoxydable. 86 × 86 mm, 110–250V."
     },
     "additionalSizes": null,
-    "image": "/products/v/9216.jpg",
+    "image": "/products/veoluno/vl-sw116-01-1.jpg",
     "featured": true,
     "dimensions": "86 × 86 mm",
     "materials": [],
@@ -3454,7 +3488,9 @@ export const catalogProducts: CatalogProduct[] = [
         "colorHex": "#9c8456",
         "sku": "GL-016",
         "images": [
-          "/products/v/9216.jpg"
+          "/products/veoluno/vl-sw116-01-1.jpg",
+          "/products/veoluno/vl-sw116-01-2.jpg",
+          "/products/veoluno/vl-sw116-01-3.jpg"
         ]
       }
     ]
@@ -3465,15 +3501,16 @@ export const catalogProducts: CatalogProduct[] = [
     "slug": "stopcontact-randaarde",
     "sku": "GL-017",
     "short": null,
-    "description": "Europees stopcontact (randaarde) 16A, RVS in geborsteld brons. 86×86 mm, CE.",
+    "description": "European socket (earthed) 16A, stainless steel. 86 × 86 mm.",
     "descriptionI18n": {
-      "nl": "Europees stopcontact (randaarde) 16A, RVS in geborsteld brons. 86×86 mm, CE.",
-      "en": "European socket (earthed) 16A, stainless steel in brushed bronze. 86×86 mm, CE.",
-      "de": "Europäische Steckdose (Schutzkontakt) 16A, Edelstahl in gebürsteter Bronze. 86×86 mm, CE.",
-      "es": "Enchufe europeo (con toma de tierra) 16A, acero inoxidable en bronce cepillado. 86×86 mm, CE."
+      "nl": "Europees stopcontact (randaarde) 16A, RVS. 86 × 86 mm.",
+      "en": "European socket (earthed) 16A, stainless steel. 86 × 86 mm.",
+      "de": "Europäische Steckdose (mit Schutzkontakt) 16 A, Edelstahl. 86 × 86 mm.",
+      "es": "Enchufe europeo (con toma de tierra) 16A, acero inoxidable. 86 × 86 mm.",
+      "fr": "Prise européenne (avec terre) 16A, acier inoxydable. 86 × 86 mm."
     },
     "additionalSizes": null,
-    "image": "/products/v/9217.jpg",
+    "image": "/products/veoluno/vl-sw117-01-1.jpg",
     "featured": false,
     "dimensions": "86 × 86 mm",
     "materials": [],
@@ -3493,7 +3530,9 @@ export const catalogProducts: CatalogProduct[] = [
         "colorHex": "#9c8456",
         "sku": "GL-017",
         "images": [
-          "/products/v/9217.jpg"
+          "/products/veoluno/vl-sw117-01-1.jpg",
+          "/products/veoluno/vl-sw117-01-2.jpg",
+          "/products/veoluno/vl-sw117-01-3.jpg"
         ]
       }
     ]
@@ -3504,15 +3543,16 @@ export const catalogProducts: CatalogProduct[] = [
     "slug": "tuimelschakelaar-4-voudig-breed-146",
     "sku": "GL-018",
     "short": null,
-    "description": "Brede 4-voudige tuimelschakelaar, RVS in geborsteld brons. 146×86 mm, 10A, CE.",
+    "description": "Wide 4-gang toggle switch, stainless steel. 146 × 86 mm, 10A.",
     "descriptionI18n": {
-      "nl": "Brede 4-voudige tuimelschakelaar, RVS in geborsteld brons. 146×86 mm, 10A, CE.",
-      "en": "Wide 4-gang toggle switch, stainless steel in brushed bronze. 146×86 mm, 10A, CE.",
-      "de": "Breiter 4-fach-Kippschalter, Edelstahl in gebürsteter Bronze. 146×86 mm, 10A, CE.",
-      "es": "Interruptor de palanca cuádruple ancho, acero inoxidable en bronce cepillado. 146×86 mm, 10A, CE."
+      "nl": "Brede 4-voudige tuimelschakelaar, RVS. 146 × 86 mm, 10A.",
+      "en": "Wide 4-gang toggle switch, stainless steel. 146 × 86 mm, 10A.",
+      "de": "Breiter Kippschalter, 4-fach, Edelstahl. 146 × 86 mm, 10 A.",
+      "es": "Interruptor de palanca cuádruple ancho, acero inoxidable. 146 × 86 mm, 10A.",
+      "fr": "Interrupteur à levier large 4 postes, acier inoxydable. 146 × 86 mm, 10A."
     },
     "additionalSizes": null,
-    "image": "/products/v/9218.jpg",
+    "image": "/products/veoluno/vl-sw118-01-1.jpg",
     "featured": false,
     "dimensions": "146 × 86 mm",
     "materials": [],
@@ -3532,7 +3572,9 @@ export const catalogProducts: CatalogProduct[] = [
         "colorHex": "#9c8456",
         "sku": "GL-018",
         "images": [
-          "/products/v/9218.jpg"
+          "/products/veoluno/vl-sw118-01-1.jpg",
+          "/products/veoluno/vl-sw118-01-2.jpg",
+          "/products/veoluno/vl-sw118-01-3.jpg"
         ]
       }
     ]
@@ -3543,15 +3585,16 @@ export const catalogProducts: CatalogProduct[] = [
     "slug": "wipschakelaar-4-voudig-breed-146",
     "sku": "GL-019",
     "short": null,
-    "description": "Brede 4-voudige wipschakelaar, RVS in geborsteld brons. 146×86 mm, 10A, CE.",
+    "description": "Wide 4-gang rocker switch, stainless steel. 146 × 86 mm, 10A.",
     "descriptionI18n": {
-      "nl": "Brede 4-voudige wipschakelaar, RVS in geborsteld brons. 146×86 mm, 10A, CE.",
-      "en": "Wide 4-gang rocker switch, stainless steel in brushed bronze. 146×86 mm, 10A, CE.",
-      "de": "Breiter 4-fach-Wippschalter, Edelstahl in gebürsteter Bronze. 146×86 mm, 10A, CE.",
-      "es": "Interruptor basculante cuádruple ancho, acero inoxidable en bronce cepillado. 146×86 mm, 10A, CE."
+      "nl": "Brede 4-voudige wipschakelaar, RVS. 146 × 86 mm, 10A.",
+      "en": "Wide 4-gang rocker switch, stainless steel. 146 × 86 mm, 10A.",
+      "de": "Breiter Wippschalter, 4-fach, Edelstahl. 146 × 86 mm, 10 A.",
+      "es": "Interruptor basculante cuádruple ancho, acero inoxidable. 146 × 86 mm, 10A.",
+      "fr": "Interrupteur à bascule large 4 postes, acier inoxydable. 146 × 86 mm, 10A."
     },
     "additionalSizes": null,
-    "image": "/products/v/9219.jpg",
+    "image": "/products/veoluno/vl-sw119-01-1.jpg",
     "featured": false,
     "dimensions": "146 × 86 mm",
     "materials": [],
@@ -3571,7 +3614,9 @@ export const catalogProducts: CatalogProduct[] = [
         "colorHex": "#9c8456",
         "sku": "GL-019",
         "images": [
-          "/products/v/9219.jpg"
+          "/products/veoluno/vl-sw119-01-1.jpg",
+          "/products/veoluno/vl-sw119-01-2.jpg",
+          "/products/veoluno/vl-sw119-01-3.jpg"
         ]
       }
     ]
@@ -3582,15 +3627,16 @@ export const catalogProducts: CatalogProduct[] = [
     "slug": "hotelpaneel-niet-storen",
     "sku": "GL-020",
     "short": null,
-    "description": "Touch-deurpaneel: Niet storen, kamer opmaken en deurbel. RVS in geborsteld brons, 86×86 mm, CE.",
+    "description": "Touch door panel: Do Not Disturb, Make Up Room and doorbell. Stainless steel, 86 × 86 mm.",
     "descriptionI18n": {
-      "nl": "Touch-deurpaneel: Niet storen, kamer opmaken en deurbel. RVS in geborsteld brons, 86×86 mm, CE.",
-      "en": "Touch door panel: Do Not Disturb, Make Up Room and doorbell. Stainless steel in brushed bronze, 86×86 mm, CE.",
-      "de": "Touch-Türpaneel: Bitte nicht stören, Zimmer aufräumen und Türklingel. Edelstahl in gebürsteter Bronze, 86×86 mm, CE.",
-      "es": "Panel de puerta táctil: No molestar, arreglar habitación y timbre. Acero inoxidable en bronce cepillado, 86×86 mm, CE."
+      "nl": "Touch-deurpaneel: Niet storen, kamer opmaken en deurbel. RVS, 86 × 86 mm.",
+      "en": "Touch door panel: Do Not Disturb, Make Up Room and doorbell. Stainless steel, 86 × 86 mm.",
+      "de": "Touch-Türpanel: Bitte nicht stören, Zimmer reinigen und Türklingel. Edelstahl, 86 × 86 mm.",
+      "es": "Panel de puerta táctil: No molestar, arreglar habitación y timbre. Acero inoxidable, 86 × 86 mm.",
+      "fr": "Panneau de porte tactile : Ne pas déranger, Faire la chambre et sonnette. Acier inoxydable, 86 × 86 mm."
     },
     "additionalSizes": null,
-    "image": "/products/v/9220.jpg",
+    "image": "/products/veoluno/vl-sw120-01-1.jpg",
     "featured": false,
     "dimensions": "86 × 86 mm",
     "materials": [],
@@ -3610,7 +3656,9 @@ export const catalogProducts: CatalogProduct[] = [
         "colorHex": "#9c8456",
         "sku": "GL-020",
         "images": [
-          "/products/v/9220.jpg"
+          "/products/veoluno/vl-sw120-01-1.jpg",
+          "/products/veoluno/vl-sw120-01-2.jpg",
+          "/products/veoluno/vl-sw120-01-3.jpg"
         ]
       }
     ]
@@ -3621,15 +3669,16 @@ export const catalogProducts: CatalogProduct[] = [
     "slug": "wandspot-led-8w-ip65",
     "sku": "GL-021",
     "short": null,
-    "description": "Buiten-wandspot 8W, 3000K, 680lm, IP65. Aluminium. 60×210 mm, 110–220V.",
+    "description": "Outdoor wall spot 8W, 3000K, 680lm, IP65. Aluminium. 60×210 mm, 110–220V.",
     "descriptionI18n": {
       "nl": "Buiten-wandspot 8W, 3000K, 680lm, IP65. Aluminium. 60×210 mm, 110–220V.",
       "en": "Outdoor wall spot 8W, 3000K, 680lm, IP65. Aluminium. 60×210 mm, 110–220V.",
-      "de": "Außen-Wandstrahler 8W, 3000K, 680lm, IP65. Aluminium. 60×210 mm, 110–220V.",
-      "es": "Foco de pared exterior 8W, 3000K, 680lm, IP65. Aluminio. 60×210 mm, 110–220V."
+      "de": "Außenwandspot 8 W, 3000 K, 680 lm, IP65. Aluminium. 60×210 mm, 110–220 V.",
+      "es": "Foco de pared exterior 8W, 3000K, 680lm, IP65. Aluminio. 60×210 mm, 110–220V.",
+      "fr": "Spot mural extérieur 8W, 3000K, 680lm, IP65. Aluminium. 60×210 mm, 110–220V."
     },
     "additionalSizes": null,
-    "image": "/products/v/9221.jpg",
+    "image": "/products/veoluno/vl-od201-01-1.jpg",
     "featured": true,
     "dimensions": "60 × 210 mm",
     "materials": [],
@@ -3649,7 +3698,9 @@ export const catalogProducts: CatalogProduct[] = [
         "colorHex": "#f2f2f0",
         "sku": "GL-021",
         "images": [
-          "/products/v/9221.jpg"
+          "/products/veoluno/vl-od201-01-1.jpg",
+          "/products/veoluno/vl-od201-01-2.jpg",
+          "/products/veoluno/vl-od201-01-3.jpg"
         ]
       }
     ]
@@ -3697,15 +3748,16 @@ export const catalogProducts: CatalogProduct[] = [
     "slug": "grondspot-led-20w-ip65",
     "sku": "GL-023",
     "short": null,
-    "description": "Inbouw-grondspot 20W, 3000K, 1700lm, IP65. RVS + gehard glas. Ø200×170 mm.",
+    "description": "Recessed ground spot 20W, 3000K, 1700lm, IP65. Stainless steel + tempered glass. Ø200×170 mm.",
     "descriptionI18n": {
       "nl": "Inbouw-grondspot 20W, 3000K, 1700lm, IP65. RVS + gehard glas. Ø200×170 mm.",
       "en": "Recessed ground spot 20W, 3000K, 1700lm, IP65. Stainless steel + tempered glass. Ø200×170 mm.",
-      "de": "Boden-Einbaustrahler 20W, 3000K, 1700lm, IP65. Edelstahl + Hartglas. Ø200×170 mm.",
-      "es": "Foco de suelo empotrable 20W, 3000K, 1700lm, IP65. Acero inoxidable + vidrio templado. Ø200×170 mm."
+      "de": "Bodeneinbaustrahler 20 W, 3000 K, 1.700 lm, IP65. Edelstahl + gehärtetes Glas. Ø200×170 mm.",
+      "es": "Foco de suelo empotrable 20W, 3000K, 1700lm, IP65. Acero inoxidable + vidrio templado. Ø200×170 mm.",
+      "fr": "Spot de sol encastrable 20W, 3000K, 1700lm, IP65. Acier inoxydable + verre trempé. Ø200×170 mm."
     },
     "additionalSizes": null,
-    "image": "/products/v/9223.jpg",
+    "image": "/products/veoluno/vl-od203-01-1.jpg",
     "featured": true,
     "dimensions": "200 × 170 mm",
     "materials": [],
@@ -3725,7 +3777,9 @@ export const catalogProducts: CatalogProduct[] = [
         "colorHex": "#b8bcc0",
         "sku": "GL-023",
         "images": [
-          "/products/v/9223.jpg"
+          "/products/veoluno/vl-od203-01-1.jpg",
+          "/products/veoluno/vl-od203-01-2.jpg",
+          "/products/veoluno/vl-od203-01-3.jpg"
         ]
       }
     ]
@@ -3736,15 +3790,16 @@ export const catalogProducts: CatalogProduct[] = [
     "slug": "grondspot-led-12w-ip65",
     "sku": "GL-024",
     "short": null,
-    "description": "Inbouw-grondspot 12W, 3000K, 1020lm, IP65. RVS + gehard glas. Ø175×125 mm.",
+    "description": "Recessed ground spot 12W, 3000K, 1020lm, IP65. Stainless steel + tempered glass. Ø175×125 mm.",
     "descriptionI18n": {
       "nl": "Inbouw-grondspot 12W, 3000K, 1020lm, IP65. RVS + gehard glas. Ø175×125 mm.",
       "en": "Recessed ground spot 12W, 3000K, 1020lm, IP65. Stainless steel + tempered glass. Ø175×125 mm.",
-      "de": "Boden-Einbaustrahler 12W, 3000K, 1020lm, IP65. Edelstahl + Hartglas. Ø175×125 mm.",
-      "es": "Foco de suelo empotrable 12W, 3000K, 1020lm, IP65. Acero inoxidable + vidrio templado. Ø175×125 mm."
+      "de": "Bodeneinbaustrahler 12 W, 3000 K, 1.020 lm, IP65. Edelstahl + gehärtetes Glas. Ø175×125 mm.",
+      "es": "Foco de suelo empotrable 12W, 3000K, 1020lm, IP65. Acero inoxidable + vidrio templado. Ø175×125 mm.",
+      "fr": "Spot de sol encastrable 12W, 3000K, 1020lm, IP65. Acier inoxydable + verre trempé. Ø175×125 mm."
     },
     "additionalSizes": null,
-    "image": "/products/v/9224.jpg",
+    "image": "/products/veoluno/vl-od204-01-1.jpg",
     "featured": true,
     "dimensions": "175 × 125 mm",
     "materials": [],
@@ -3764,7 +3819,9 @@ export const catalogProducts: CatalogProduct[] = [
         "colorHex": "#b8bcc0",
         "sku": "GL-024",
         "images": [
-          "/products/v/9224.jpg"
+          "/products/veoluno/vl-od204-01-1.jpg",
+          "/products/veoluno/vl-od204-01-2.jpg",
+          "/products/veoluno/vl-od204-01-3.jpg"
         ]
       }
     ]

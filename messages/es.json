@@ -728,64 +728,64 @@
         "name": "Varilla de suspensión 1 m"
       },
       "ventilatorsnelheidsregelaar": {
-        "name": "Regulador de velocidad de ventilador"
+        "name": "Regulador de ventilador"
       },
       "dubbele-dimmer": {
-        "name": "Doble regulador"
+        "name": "Regulador doble"
       },
       "stopcontact-randaarde": {
-        "name": "Enchufe (con toma de tierra)"
+        "name": "Enchufe con toma de tierra 16A"
       },
       "tuimelschakelaar-4-voudig-breed-146": {
-        "name": "Interruptor de palanca cuádruple ancho (146 mm)"
+        "name": "Interruptor de palanca cuádruple ancho"
       },
       "wipschakelaar-4-voudig-breed-146": {
-        "name": "Interruptor basculante cuádruple ancho (146 mm)"
+        "name": "Interruptor basculante cuádruple ancho"
       },
       "hotelpaneel-niet-storen": {
-        "name": "Panel de hotel ‘No molestar / Arreglar / Timbre’"
+        "name": "Panel de puerta para hoteles"
       },
       "tuimelschakelaar-1-voudig": {
-        "name": "Interruptor de palanca 1 elemento"
+        "name": "Interruptor de palanca simple"
       },
       "tuimelschakelaar-2-voudig": {
-        "name": "Interruptor de palanca 2 elementos"
+        "name": "Interruptor de palanca doble"
       },
       "tuimelschakelaar-3-voudig": {
-        "name": "Interruptor de palanca 3 elementos"
+        "name": "Interruptor de palanca triple"
       },
       "tuimelschakelaar-4-voudig": {
-        "name": "Interruptor de palanca 4 elementos"
+        "name": "Interruptor de palanca cuádruple"
       },
       "deurbel-tuimelschakelaar": {
         "name": "Pulsador de timbre de palanca"
       },
       "wipschakelaar-1-voudig": {
-        "name": "Interruptor basculante 1 elemento"
+        "name": "Interruptor basculante simple"
       },
       "wipschakelaar-2-voudig": {
-        "name": "Interruptor basculante 2 elementos"
+        "name": "Interruptor basculante doble"
       },
       "wipschakelaar-3-voudig": {
-        "name": "Interruptor basculante 3 elementos"
+        "name": "Interruptor basculante triple"
       },
       "wipschakelaar-4-voudig": {
-        "name": "Interruptor basculante 4 elementos"
+        "name": "Interruptor basculante cuádruple"
       },
       "deurbel-wipschakelaar": {
         "name": "Pulsador de timbre basculante"
       },
       "wandspot-led-8w-ip65": {
-        "name": "Foco de pared LED 8W IP65"
+        "name": "Foco de pared exterior 8W"
       },
       "grondspot-led-3w-ip65": {
         "name": "Foco de suelo LED 3W IP65"
       },
       "grondspot-led-20w-ip65": {
-        "name": "Foco de suelo LED 20W IP65"
+        "name": "Foco de suelo redondo 20W"
       },
       "grondspot-led-12w-ip65": {
-        "name": "Foco de suelo LED 12W IP65"
+        "name": "Foco de suelo redondo 12W"
       },
       "grondspot-led-ip65": {
         "name": "Foco de suelo LED IP65"

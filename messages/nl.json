@@ -692,22 +692,22 @@
         "name": "Pendelstang 1 m"
       },
       "ventilatorsnelheidsregelaar": {
-        "name": "Ventilatorsnelheidsregelaar"
+        "name": "Ventilatorregelaar"
       },
       "dubbele-dimmer": {
         "name": "Dubbele dimmer"
       },
       "stopcontact-randaarde": {
-        "name": "Stopcontact (randaarde)"
+        "name": "Stopcontact met randaarde 16A"
       },
       "tuimelschakelaar-4-voudig-breed-146": {
-        "name": "Tuimelschakelaar 4-voudig breed (146 mm)"
+        "name": "Tuimelschakelaar 4-voudig, breed"
       },
       "wipschakelaar-4-voudig-breed-146": {
-        "name": "Wipschakelaar 4-voudig breed (146 mm)"
+        "name": "Wipschakelaar 4-voudig, breed"
       },
       "hotelpaneel-niet-storen": {
-        "name": "Hotelpaneel ‘Niet storen / Opmaken / Bel’"
+        "name": "Deurpaneel voor hotelkamers"
       },
       "tuimelschakelaar-1-voudig": {
         "name": "Tuimelschakelaar 1-voudig"
@@ -722,7 +722,7 @@
         "name": "Tuimelschakelaar 4-voudig"
       },
       "deurbel-tuimelschakelaar": {
-        "name": "Deurbel-tuimelschakelaar"
+        "name": "Beldrukker, tuimelmodel"
       },
       "wipschakelaar-1-voudig": {
         "name": "Wipschakelaar 1-voudig"
@@ -737,19 +737,19 @@
         "name": "Wipschakelaar 4-voudig"
       },
       "deurbel-wipschakelaar": {
-        "name": "Deurbel-wipschakelaar"
+        "name": "Beldrukker, wipmodel"
       },
       "wandspot-led-8w-ip65": {
-        "name": "Wandspot LED 8W IP65"
+        "name": "Buitenwandspot 8W"
       },
       "grondspot-led-3w-ip65": {
         "name": "Grondspot LED 3W IP65"
       },
       "grondspot-led-20w-ip65": {
-        "name": "Grondspot LED 20W IP65"
+        "name": "Ronde grondspot 20W"
       },
       "grondspot-led-12w-ip65": {
-        "name": "Grondspot LED 12W IP65"
+        "name": "Ronde grondspot 12W"
       },
       "grondspot-led-ip65": {
         "name": "Grondspot LED IP65"
