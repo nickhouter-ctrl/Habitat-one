@@ -120,9 +120,12 @@ export function Hero() {
           </motion.div>
         </AnimatePresence>
 
-        {/* Alleen onderin donker, waar de tekst staat; erboven blijft de foto vrij.
+        {/* Onderin donker, waar de tekst staat; erboven blijft de foto vrij.
+            Daar overheen een zachte sluier vanaf links: op een lichte dia (de
+            zonnige gevel, de travertijnmuur) viel de witte kop anders weg.
             Plus een nauwelijks zichtbare vignette aan de randen. */}
-        <div className="absolute inset-0 bg-gradient-to-t from-sea-900/85 via-sea-900/25 to-transparent" />
+        <div className="absolute inset-0 bg-gradient-to-t from-sea-900/90 via-sea-900/35 to-transparent" />
+        <div className="absolute inset-0 bg-gradient-to-r from-sea-900/55 via-sea-900/10 to-transparent" />
         <div className="absolute inset-0 [box-shadow:inset_0_0_140px_rgba(0,0,0,0.22)]" />
 
         <motion.div

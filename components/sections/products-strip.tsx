@@ -8,6 +8,7 @@ import { ArrowLeft, ArrowRight, ArrowUpRight, ImageOff } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { kleurOpPositie, kleurStalen, type CatalogProduct } from "@/lib/data/catalog";
 import { productName } from "@/lib/data/catalog-i18n";
+import { isCatalogusMerk } from "@/lib/data/brands";
 import { cn } from "@/lib/utils";
 
 export function ProductsStrip({
@@ -51,7 +52,8 @@ export function ProductsStrip({
           // Flexible Stone (wall-panels) names stay English in every locale;
           // merkproducten dragen Nederlandse catalogusnamen en gaan door het
           // woordenboek.
-          const name = p.brand
+          const catalogus = isCatalogusMerk(p);
+          const name = catalogus
             ? productName(p.name, locale)
             : p.collection === "wall-panels"
               ? p.name
@@ -60,7 +62,7 @@ export function ProductsStrip({
                 : p.name;
           // Merkproducten: om de beurt een andere afwerking, zodat de strook
           // niet één rij chroom is. Vierkante packshots heel tonen.
-          const kleur = p.brand ? kleurOpPositie(p, i) : null;
+          const kleur = catalogus ? kleurOpPositie(p, i) : null;
           const image = (kleur && kleurStalen(p).find((w) => w.value === kleur)?.image) || p.image;
           return (
             <Link
@@ -79,7 +81,7 @@ export function ProductsStrip({
                   filter: dimmed ? "grayscale(0.6)" : "grayscale(0)",
                 }}
                 transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
-                className={cn("relative overflow-hidden", p.brand ? "aspect-square bg-paper" : "aspect-[3/4] bg-sand-100")}
+                className={cn("relative overflow-hidden", catalogus ? "aspect-square bg-paper" : "aspect-[3/4] bg-sand-100")}
               >
                 {image ? (
                   <motion.div
@@ -92,7 +94,7 @@ export function ProductsStrip({
                       alt={name}
                       fill
                       sizes="(max-width:640px) 70vw, (max-width:1024px) 40vw, 22vw"
-                      className={p.brand ? "object-contain" : "object-cover"}
+                      className={catalogus ? "object-contain" : "object-cover"}
                     />
                   </motion.div>
                 ) : (

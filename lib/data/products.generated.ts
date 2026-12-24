@@ -72,7 +72,7 @@ export const catalogProducts: CatalogProduct[] = [
     ],
     "categories": [],
     "collection": "wall-panels",
-    "brand": null,
+    "brand": "flex-surfaces",
     "availability": null,
     "series": null,
     "productType": null,
@@ -141,7 +141,7 @@ export const catalogProducts: CatalogProduct[] = [
     ],
     "categories": [],
     "collection": "wall-panels",
-    "brand": null,
+    "brand": "flex-surfaces",
     "availability": null,
     "series": null,
     "productType": null,
@@ -282,7 +282,7 @@ export const catalogProducts: CatalogProduct[] = [
     ],
     "categories": [],
     "collection": "wall-panels",
-    "brand": null,
+    "brand": "flex-surfaces",
     "availability": null,
     "series": null,
     "productType": null,
@@ -336,7 +336,7 @@ export const catalogProducts: CatalogProduct[] = [
     ],
     "categories": [],
     "collection": "wall-panels",
-    "brand": null,
+    "brand": "flex-surfaces",
     "availability": null,
     "series": null,
     "productType": null,
@@ -385,7 +385,7 @@ export const catalogProducts: CatalogProduct[] = [
     ],
     "categories": [],
     "collection": "wall-panels",
-    "brand": null,
+    "brand": "flex-surfaces",
     "availability": null,
     "series": null,
     "productType": null,
@@ -438,7 +438,7 @@ export const catalogProducts: CatalogProduct[] = [
     ],
     "categories": [],
     "collection": "wall-panels",
-    "brand": null,
+    "brand": "flex-surfaces",
     "availability": null,
     "series": null,
     "productType": null,
@@ -498,7 +498,7 @@ export const catalogProducts: CatalogProduct[] = [
     ],
     "categories": [],
     "collection": "wall-panels",
-    "brand": null,
+    "brand": "flex-surfaces",
     "availability": null,
     "series": null,
     "productType": null,
@@ -569,7 +569,7 @@ export const catalogProducts: CatalogProduct[] = [
     ],
     "categories": [],
     "collection": "wall-panels",
-    "brand": null,
+    "brand": "flex-surfaces",
     "availability": null,
     "series": null,
     "productType": null,
@@ -627,7 +627,7 @@ export const catalogProducts: CatalogProduct[] = [
     ],
     "categories": [],
     "collection": "wall-panels",
-    "brand": null,
+    "brand": "flex-surfaces",
     "availability": null,
     "series": null,
     "productType": null,
@@ -676,7 +676,7 @@ export const catalogProducts: CatalogProduct[] = [
     ],
     "categories": [],
     "collection": "wall-panels",
-    "brand": null,
+    "brand": "flex-surfaces",
     "availability": null,
     "series": null,
     "productType": null,
@@ -716,7 +716,7 @@ export const catalogProducts: CatalogProduct[] = [
     ],
     "categories": [],
     "collection": "wall-panels",
-    "brand": null,
+    "brand": "flex-surfaces",
     "availability": null,
     "series": null,
     "productType": null,
@@ -757,7 +757,7 @@ export const catalogProducts: CatalogProduct[] = [
     ],
     "categories": [],
     "collection": "wall-panels",
-    "brand": null,
+    "brand": "flex-surfaces",
     "availability": null,
     "series": null,
     "productType": null,
@@ -811,7 +811,7 @@ export const catalogProducts: CatalogProduct[] = [
     ],
     "categories": [],
     "collection": "wall-panels",
-    "brand": null,
+    "brand": "flex-surfaces",
     "availability": null,
     "series": null,
     "productType": null,
@@ -851,7 +851,7 @@ export const catalogProducts: CatalogProduct[] = [
     ],
     "categories": [],
     "collection": "wall-panels",
-    "brand": null,
+    "brand": "flex-surfaces",
     "availability": null,
     "series": null,
     "productType": null,
@@ -891,7 +891,7 @@ export const catalogProducts: CatalogProduct[] = [
     ],
     "categories": [],
     "collection": "wall-panels",
-    "brand": null,
+    "brand": "flex-surfaces",
     "availability": null,
     "series": null,
     "productType": null,
@@ -949,7 +949,7 @@ export const catalogProducts: CatalogProduct[] = [
     ],
     "categories": [],
     "collection": "wall-panels",
-    "brand": null,
+    "brand": "flex-surfaces",
     "availability": null,
     "series": null,
     "productType": null,
@@ -999,7 +999,7 @@ export const catalogProducts: CatalogProduct[] = [
     ],
     "categories": [],
     "collection": "wall-panels",
-    "brand": null,
+    "brand": "flex-surfaces",
     "availability": null,
     "series": null,
     "productType": null,
@@ -1100,7 +1100,7 @@ export const catalogProducts: CatalogProduct[] = [
     ],
     "categories": [],
     "collection": "wall-panels",
-    "brand": null,
+    "brand": "flex-surfaces",
     "availability": null,
     "series": null,
     "productType": null,
@@ -1171,7 +1171,7 @@ export const catalogProducts: CatalogProduct[] = [
     ],
     "categories": [],
     "collection": "wall-panels",
-    "brand": null,
+    "brand": "flex-surfaces",
     "availability": null,
     "series": null,
     "productType": null,
@@ -1261,7 +1261,7 @@ export const catalogProducts: CatalogProduct[] = [
     ],
     "categories": [],
     "collection": "wall-panels",
-    "brand": null,
+    "brand": "flex-surfaces",
     "availability": null,
     "series": null,
     "productType": null,
@@ -1324,7 +1324,7 @@ export const catalogProducts: CatalogProduct[] = [
     ],
     "categories": [],
     "collection": "wall-panels",
-    "brand": null,
+    "brand": "flex-surfaces",
     "availability": null,
     "series": null,
     "productType": null,
@@ -1378,7 +1378,7 @@ export const catalogProducts: CatalogProduct[] = [
     ],
     "categories": [],
     "collection": "wall-panels",
-    "brand": null,
+    "brand": "flex-surfaces",
     "availability": null,
     "series": null,
     "productType": null,
@@ -1450,7 +1450,7 @@ export const catalogProducts: CatalogProduct[] = [
     ],
     "categories": [],
     "collection": "wall-panels",
-    "brand": null,
+    "brand": "flex-surfaces",
     "availability": null,
     "series": null,
     "productType": null,
@@ -1535,7 +1535,7 @@ export const catalogProducts: CatalogProduct[] = [
     ],
     "categories": [],
     "collection": "wall-panels",
-    "brand": null,
+    "brand": "flex-surfaces",
     "availability": null,
     "series": null,
     "productType": null,
@@ -1641,7 +1641,7 @@ export const catalogProducts: CatalogProduct[] = [
       "living-room-walls"
     ],
     "collection": "wall-panels",
-    "brand": null,
+    "brand": "flex-surfaces",
     "availability": null,
     "series": null,
     "productType": null,
@@ -1750,7 +1750,7 @@ export const catalogProducts: CatalogProduct[] = [
       "living-room-walls"
     ],
     "collection": "wall-panels",
-    "brand": null,
+    "brand": "flex-surfaces",
     "availability": null,
     "series": null,
     "productType": null,
@@ -2301,7 +2301,7 @@ export const catalogProducts: CatalogProduct[] = [
     ],
     "categories": [],
     "collection": "wall-panels",
-    "brand": null,
+    "brand": "flex-surfaces",
     "availability": null,
     "series": null,
     "productType": null,
@@ -2856,7 +2856,7 @@ export const catalogProducts: CatalogProduct[] = [
     "spaces": [],
     "categories": [],
     "collection": "verlichting",
-    "brand": null,
+    "brand": "veoluno",
     "availability": null,
     "series": null,
     "productType": null,
@@ -2895,7 +2895,7 @@ export const catalogProducts: CatalogProduct[] = [
     "spaces": [],
     "categories": [],
     "collection": "verlichting",
-    "brand": null,
+    "brand": "veoluno",
     "availability": null,
     "series": null,
     "productType": null,
@@ -2934,7 +2934,7 @@ export const catalogProducts: CatalogProduct[] = [
     "spaces": [],
     "categories": [],
     "collection": "verlichting",
-    "brand": null,
+    "brand": "veoluno",
     "availability": null,
     "series": null,
     "productType": null,
@@ -2973,7 +2973,7 @@ export const catalogProducts: CatalogProduct[] = [
     "spaces": [],
     "categories": [],
     "collection": "verlichting",
-    "brand": null,
+    "brand": "veoluno",
     "availability": null,
     "series": null,
     "productType": null,
@@ -3636,7 +3636,7 @@ export const catalogProducts: CatalogProduct[] = [
     "spaces": [],
     "categories": [],
     "collection": "verlichting",
-    "brand": null,
+    "brand": "veoluno",
     "availability": null,
     "series": null,
     "productType": null,
@@ -3676,6 +3676,7 @@ export const catalogProducts: CatalogProduct[] = [
     "spaces": [],
     "categories": [],
     "collection": "verlichting",
+    "brand": "veoluno",
     "variants": [
       {
         "id": 90221,
@@ -3711,7 +3712,7 @@ export const catalogProducts: CatalogProduct[] = [
     "spaces": [],
     "categories": [],
     "collection": "verlichting",
-    "brand": null,
+    "brand": "veoluno",
     "availability": null,
     "series": null,
     "productType": null,
@@ -3750,7 +3751,7 @@ export const catalogProducts: CatalogProduct[] = [
     "spaces": [],
     "categories": [],
     "collection": "verlichting",
-    "brand": null,
+    "brand": "veoluno",
     "availability": null,
     "series": null,
     "productType": null,
@@ -4436,6 +4437,7 @@ export const catalogProducts: CatalogProduct[] = [
     "spaces": [],
     "categories": [],
     "collection": "verlichting",
+    "brand": "veoluno",
     "variants": [
       {
         "id": 95231,
@@ -4530,6 +4532,7 @@ export const catalogProducts: CatalogProduct[] = [
     "spaces": [],
     "categories": [],
     "collection": "verlichting",
+    "brand": "veoluno",
     "variants": [
       {
         "id": 95211,
@@ -4624,6 +4627,7 @@ export const catalogProducts: CatalogProduct[] = [
     "spaces": [],
     "categories": [],
     "collection": "verlichting",
+    "brand": "veoluno",
     "variants": [
       {
         "id": 95631,
@@ -4694,6 +4698,7 @@ export const catalogProducts: CatalogProduct[] = [
     "spaces": [],
     "categories": [],
     "collection": "verlichting",
+    "brand": "veoluno",
     "variants": [
       {
         "id": 95681,
@@ -4764,6 +4769,7 @@ export const catalogProducts: CatalogProduct[] = [
     "spaces": [],
     "categories": [],
     "collection": "verlichting",
+    "brand": "veoluno",
     "variants": [
       {
         "id": 95381,
@@ -4834,6 +4840,7 @@ export const catalogProducts: CatalogProduct[] = [
     "spaces": [],
     "categories": [],
     "collection": "verlichting",
+    "brand": "veoluno",
     "variants": [
       {
         "id": 95341,
@@ -4904,6 +4911,7 @@ export const catalogProducts: CatalogProduct[] = [
     "spaces": [],
     "categories": [],
     "collection": "verlichting",
+    "brand": "veoluno",
     "variants": [
       {
         "id": 95711,
@@ -4974,6 +4982,7 @@ export const catalogProducts: CatalogProduct[] = [
     "spaces": [],
     "categories": [],
     "collection": "verlichting",
+    "brand": "veoluno",
     "variants": [
       {
         "id": 95401,
@@ -5008,6 +5017,7 @@ export const catalogProducts: CatalogProduct[] = [
     "spaces": [],
     "categories": [],
     "collection": "verlichting",
+    "brand": "veoluno",
     "variants": [
       {
         "id": 95421,
@@ -5078,6 +5088,7 @@ export const catalogProducts: CatalogProduct[] = [
     "spaces": [],
     "categories": [],
     "collection": "verlichting",
+    "brand": "veoluno",
     "variants": [
       {
         "id": 95721,
@@ -5124,6 +5135,7 @@ export const catalogProducts: CatalogProduct[] = [
     "spaces": [],
     "categories": [],
     "collection": "verlichting",
+    "brand": "veoluno",
     "variants": [
       {
         "id": 95461,
@@ -5194,6 +5206,7 @@ export const catalogProducts: CatalogProduct[] = [
     "spaces": [],
     "categories": [],
     "collection": "verlichting",
+    "brand": "veoluno",
     "variants": [
       {
         "id": 95511,
@@ -5336,6 +5349,7 @@ export const catalogProducts: CatalogProduct[] = [
     "spaces": [],
     "categories": [],
     "collection": "verlichting",
+    "brand": "veoluno",
     "variants": [
       {
         "id": 95501,
@@ -5382,6 +5396,7 @@ export const catalogProducts: CatalogProduct[] = [
     "spaces": [],
     "categories": [],
     "collection": "verlichting",
+    "brand": "veoluno",
     "variants": [
       {
         "id": 95771,
@@ -5426,6 +5441,7 @@ export const catalogProducts: CatalogProduct[] = [
     "spaces": [],
     "categories": [],
     "collection": "verlichting",
+    "brand": "veoluno",
     "variants": [
       {
         "id": 95571,
@@ -27894,6 +27910,7 @@ export const catalogProducts: CatalogProduct[] = [
     "spaces": [],
     "categories": [],
     "collection": "verlichting",
+    "brand": "veoluno",
     "variants": [
       {
         "id": 98261,
@@ -27985,6 +28002,7 @@ export const catalogProducts: CatalogProduct[] = [
     "spaces": [],
     "categories": [],
     "collection": "verlichting",
+    "brand": "veoluno",
     "variants": [
       {
         "id": 98321,

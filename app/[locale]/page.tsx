@@ -5,6 +5,7 @@ import { Link } from "@/i18n/navigation";
 import { Hero } from "@/components/sections/hero";
 import { CtaBanner } from "@/components/sections/cta-banner";
 import { PinnedStorySection } from "@/components/sections/pinned-story";
+import { BrandRow } from "@/components/sections/brand-row";
 import { TestimonialCarousel } from "@/components/sections/testimonials";
 import { Container, Section } from "@/components/ui/section";
 import { Reveal } from "@/components/ui/reveal";
@@ -121,11 +122,26 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
       {/* ---- What is Habitat One — the one-stop building experience ---- */}
       <Section chapter="Habitat One" className="bg-background py-20 md:py-28">
         <Container>
-          <EditorialHeading
-            eyebrow={t("onestopEyebrow")}
-            title={t("onestopTitle")}
-            text={t("onestopLead")}
-          />
+          <div className="grid items-center gap-10 lg:grid-cols-[1.05fr_1fr] lg:gap-16">
+            <EditorialHeading
+              eyebrow={t("onestopEyebrow")}
+              title={t("onestopTitle")}
+              text={t("onestopLead")}
+            />
+            {/* Deze sectie was een muur tekst. Eén groot beeld ernaast laat
+                meteen zien waar het over gaat: steen, licht en afwerking. */}
+            <Reveal direction="left">
+              <div className="relative aspect-[4/3] overflow-hidden bg-sand-100 lg:aspect-[5/4]">
+                <Image
+                  src="/products/magic/story/curved-wall-lit.jpg"
+                  alt={t("onestopTitle")}
+                  fill
+                  sizes="(max-width:1024px) 100vw, 45vw"
+                  className="object-cover"
+                />
+              </div>
+            </Reveal>
+          </div>
           <div className="mt-14 grid grid-cols-1 gap-x-12 gap-y-10 sm:grid-cols-2 md:mt-20">
             {onestopBlocks.map((b, i) => (
               <Reveal key={b.title} delay={i * 0.06}>
@@ -203,6 +219,8 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
 
 
       {/* ---- Transformations in Jávea/Xàbia — before/after drag slider ---- */}
+      <BrandRow />
+
       <Section chapter="Projects" className="bg-paper py-20 md:py-28">
         <Container>
           <div className="grid grid-cols-1 gap-12 lg:grid-cols-[1fr_1.4fr] lg:items-center lg:gap-16">

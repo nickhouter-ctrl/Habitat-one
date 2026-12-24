@@ -12,7 +12,8 @@ import { BasinQuoteActions } from "@/components/basin-quote-actions";
 import type { BasinAccessory } from "@/lib/data/basin-accessories";
 import { PriceTag } from "@/components/account/price-tag";
 import { PriceMatch } from "@/components/price-match";
-import { brandOf } from "@/lib/data/brands";
+import { brandOf, isCatalogusMerk } from "@/lib/data/brands";
+import { BrandMark } from "@/components/brand-mark";
 import { term, productName } from "@/lib/data/catalog-i18n";
 import { useLocale } from "next-intl";
 import { formatDimensions, repeatsDimensions } from "@/lib/product-dimensions";
@@ -119,7 +120,7 @@ export function ProductDetailLayout({
   const isPot = product.collection === "bloempotten" || product.collection === "verlichting" || product.collection === "schakelmateriaal";
   // Merkproducten (Brauer): packshots, sfeerbeelden en tekeningen in vaste
   // verhoudingen — nooit bijsnijden, altijd heel in beeld op wit.
-  const fitWhole = isPot || product.collection === "doors" || !!product.brand;
+  const fitWhole = isPot || product.collection === "doors" || isCatalogusMerk(product);
   const fitClass = fitWhole ? "object-contain" : "object-cover";
 
   const [variantIdx, setVariantIdx] = useState(0);
@@ -132,9 +133,10 @@ export function ProductDetailLayout({
    * geraakt worden.
    */
   const merk = brandOf(product);
+  const catalogus = isCatalogusMerk(product);
   const locale = useLocale();
-  // Merkproducten dragen Nederlandse catalogusnamen en -keuzes.
-  const naam = merk ? productName(product.name, locale) : name;
+  // Producten uit een merkcatalogus dragen Nederlandse catalogusnamen en -keuzes.
+  const naam = catalogus ? productName(product.name, locale) : name;
   const optionAxes = product.optionAxes ?? null;
   // Ook een merkproduct met één uitvoering (geen keuze-assen) draagt zijn foto's en
   // tekening via één combinatie; de keuzerijen zelf verschijnen alleen bij assen.
@@ -434,13 +436,7 @@ export function ProductDetailLayout({
       {/* ---- RIGHT: sticky info ---- */}
       <aside className="col-span-12 lg:col-span-5 lg:sticky lg:top-28 lg:self-start">
         {merk ? (
-          <Image
-            src={merk.logo}
-            alt={merk.name}
-            width={merk.logoWidth}
-            height={merk.logoHeight}
-            className="h-5 w-auto max-w-[9rem] object-contain"
-          />
+          <BrandMark brand={merk} size="detail" />
         ) : (
           <p className="text-[0.7rem] font-medium uppercase tracking-[0.32em] text-ink-soft">
             {collectionLabel}

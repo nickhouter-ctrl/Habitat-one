@@ -169,7 +169,8 @@
     "ctaTitle": "See, Feel & Experience.",
     "ctaText": "Visita nuestro experience center en Jávea/Xàbia y vive los materiales en persona. Coge inspiración y comenta tu proyecto con nuestro equipo.",
     "ctaButton": "Empieza tu proyecto",
-    "ctaSecondary": "Visita el showroom"
+    "ctaSecondary": "Visita el showroom",
+    "brandsEyebrow": "Nuestras marcas"
   },
   "materials": {
     "eyebrow": "La biblioteca de materiales",
@@ -202,7 +203,7 @@
     "count": "{count} productos",
     "filterAll": "Todos",
     "collectionBathroom": "Baño",
-    "collectionWallPanels": "Flexible Stone",
+    "collectionWallPanels": "Flex-Surfaces",
     "leadCollectionEyebrow": "Nuestro sello",
     "leadCollectionLead": "Flexible Stone es el corazón de nuestra colección — paneles flexibles de piedra natural para paredes, techos, mobiliario y fachadas. El resto de colecciones (baño, puertas, accesorios) lo completan.",
     "viewMagicCollection": "Ver todos los productos Flexible Stone",

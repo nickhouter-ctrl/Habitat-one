@@ -169,7 +169,8 @@
     "ctaTitle": "See, Feel & Experience.",
     "ctaText": "欢迎造访我们位于 Jávea/Xàbia 的体验中心，亲身感受材料的质感。汲取灵感，并与我们的团队探讨您的项目。",
     "ctaButton": "开启您的项目",
-    "ctaSecondary": "参观展厅"
+    "ctaSecondary": "参观展厅",
+    "brandsEyebrow": "我们的品牌"
   },
   "materials": {
     "eyebrow": "材料库",
@@ -202,7 +203,7 @@
     "count": "{count} 件产品",
     "filterAll": "全部",
     "collectionBathroom": "浴室",
-    "collectionWallPanels": "Flexible Stone",
+    "collectionWallPanels": "Flex-Surfaces",
     "leadCollectionEyebrow": "我们的招牌",
     "leadCollectionLead": "Flexible Stone 是我们产品系列的核心——柔性天然石材板，适用于墙面、天花、家具与立面。其余系列（浴室、门、配件）则补全整体方案。",
     "viewMagicCollection": "浏览所有 Flexible Stone 产品",

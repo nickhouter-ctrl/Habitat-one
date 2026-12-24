@@ -8,13 +8,14 @@ import { CtaBanner } from "@/components/sections/cta-banner";
 import { Container, Section } from "@/components/ui/section";
 import { catalogProducts, kleurStalen } from "@/lib/data/catalog";
 import { BRANDS } from "@/lib/data/brands";
+import { BrandMark } from "@/components/brand-mark";
 import { productName, term } from "@/lib/data/catalog-i18n";
 import { meubelOnderdelen } from "@/lib/data/brauer-meubels.generated";
 import { Link } from "@/i18n/navigation";
 import { seoAlternates } from "@/lib/seo/alternates";
 
 export function generateStaticParams() {
-  return Object.keys(BRANDS).map((slug) => ({ slug }));
+  return Object.values(BRANDS).filter((m) => m.catalogus).map((m) => ({ slug: m.slug }));
 }
 
 /**
@@ -32,7 +33,7 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale, slug } = await params;
   const merk = BRANDS[slug];
-  if (!merk) return {};
+  if (!merk?.catalogus) return {};
   // Was "BRAUER bij Habitat One" in elke taal — nu een echte, vertaalde
   // titel en omschrijving met de lokale zoekterm.
   const t = await getTranslations({ locale, namespace: "brands" });
@@ -52,7 +53,7 @@ export default async function BrandPage({
   const { locale, slug } = await params;
   setRequestLocale(locale);
   const merk = BRANDS[slug];
-  if (!merk) notFound();
+  if (!merk?.catalogus) notFound();
   const t = await getTranslations("brands");
 
   const topTypes = Object.entries(
@@ -109,14 +110,7 @@ export default async function BrandPage({
         <Container>
           <div className="grid items-center gap-12 lg:grid-cols-[1.1fr_1fr] lg:gap-20">
             <div className="max-w-3xl">
-              <Image
-                src={merk.logo}
-                alt={merk.name}
-                width={merk.logoWidth}
-                height={merk.logoHeight}
-                className="h-9 w-auto max-w-[14rem] object-contain"
-                priority
-              />
+              <BrandMark brand={merk} size="pagina" priority />
               <h1 className="mt-8 font-display text-3xl leading-[1.05] tracking-[-0.018em] text-ink md:text-4xl">
                 {t("brauerTitle")}
               </h1>

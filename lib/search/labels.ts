@@ -4,6 +4,7 @@
 // en zonder next-intl te testen is.
 
 import { getTranslations } from "next-intl/server";
+import { isCatalogusMerk } from "@/lib/data/brands";
 import type { SearchLabels } from "@/lib/search";
 import { getProductBySlug } from "@/lib/data/catalog";
 import { productName } from "@/lib/data/catalog-i18n";
@@ -21,7 +22,7 @@ export async function getSearchLabels(locale: string): Promise<SearchLabels> {
     productName: (slug) => {
       if (t.has(`i18n.${slug}.name`)) return t(`i18n.${slug}.name`);
       const p = getProductBySlug(slug);
-      return p?.brand ? productName(p.name, locale) : null;
+      return p && isCatalogusMerk(p) ? productName(p.name, locale) : null;
     },
     productShort: (slug) => (t.has(`i18n.${slug}.short`) ? t(`i18n.${slug}.short`) : null),
     collectionLabel: (key) => (t.has(key) ? t(key) : key),

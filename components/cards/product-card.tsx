@@ -7,7 +7,8 @@ import { ArrowUpRight, ImageOff } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { hasColourOptions, type CatalogProduct } from "@/lib/data/catalog";
 import { PriceTag } from "@/components/account/price-tag";
-import { brandOf } from "@/lib/data/brands";
+import { brandOf, isCatalogusMerk } from "@/lib/data/brands";
+import { BrandMark } from "@/components/brand-mark";
 import { productName, term } from "@/lib/data/catalog-i18n";
 import { useLocale } from "next-intl";
 import { cn } from "@/lib/utils";
@@ -63,8 +64,9 @@ export function ProductCard({
 }) {
   const t = useTranslations("products");
   const merk = brandOf(product);
+  const catalogus = isCatalogusMerk(product);
   const locale = useLocale();
-  const name = merk
+  const name = catalogus
     ? // Merkproducten dragen Nederlandse catalogusnamen; die gaan door het
       // woordenboek in plaats van door de per-slug vertaalsleutels.
       productName(product.name, locale)
@@ -100,8 +102,8 @@ export function ProductCard({
       <div
         className={cn(
           "relative overflow-hidden",
-          merk ? "aspect-square bg-paper" : "aspect-[3/4]",
-          !merk && (CONTAIN_COLLECTIONS.includes(product.collection) ? "bg-paper" : "bg-sand-100"),
+          catalogus ? "aspect-square bg-paper" : "aspect-[3/4]",
+          !catalogus && (CONTAIN_COLLECTIONS.includes(product.collection) ? "bg-paper" : "bg-sand-100"),
         )}
       >
         {cardImage ? (
@@ -114,7 +116,7 @@ export function ProductCard({
               "transition-transform duration-[1.1s] ease-out group-hover:scale-[1.04]",
               // Bloempotten-kleurfilter toont de staande pot-foto → heel tonen; verlichting
               // (productfoto op wit) altijd heel; anders vult de 3:4 lifestyle-crop de kaart.
-              merk
+              catalogus
                 ? "object-contain"
                 : product.collection === "verlichting" || product.collection === "schakelmateriaal" || (product.collection === "bloempotten" && imageOverride)
                   ? "object-contain p-4"
@@ -148,13 +150,7 @@ export function ProductCard({
           {merk ? (
             // Het merklogo neemt de plek van het collectie-label in: bij een
             // merkproduct is dát wat de klant herkent.
-            <Image
-              src={merk.logo}
-              alt={merk.name}
-              width={merk.logoWidth}
-              height={merk.logoHeight}
-              className="h-3 w-auto max-w-[5.5rem] object-contain opacity-70"
-            />
+            <BrandMark brand={merk} />
           ) : (
             colLabel && (
               <p className="text-[0.66rem] uppercase tracking-[0.22em] text-ink-soft/65">{colLabel}</p>

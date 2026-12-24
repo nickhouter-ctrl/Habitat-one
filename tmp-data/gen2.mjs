@@ -79,6 +79,17 @@ const COLLECTIONS = new Set([
 const isKkrBadkamer = (p) =>
   !p.brand && /^KKR-/i.test(p.sku ?? "") && p.collection !== "acrylpanelen";
 
+/**
+ * Onze eigen assortimenten dragen sinds 24-12-2026 ook een merknaam: de
+ * verlichting is VEOLUNO, de Flexible Stone-panelen zijn FLEX-SURFACES. Dat is
+ * puur het etiket op de kaart — het CRM blijft de baas: staat daar een merk
+ * bij het product, dan wint dat.
+ */
+const MERK_PER_COLLECTIE = { verlichting: "veoluno", "wall-panels": "flex-surfaces" };
+
+/** Merken met een eigen catalogus (packshots, catalogusnamen, eigen materiaallabels). */
+const CATALOGUSMERKEN = new Set(["brauer"]);
+
 function collectionFor(name) {
   const n = name.toLowerCase();
   // SPC-vloeren eerst — eigen collectie. De herkenning blijft óók op "pvc" en
@@ -154,6 +165,12 @@ const outProducts = products
       cardImage = p.image_url;
     }
 
+    // Een expliciet meegegeven collectie wint van de naam-regex. De whitelist
+    // is niet optioneel: een typefout zou een collectie opleveren zonder
+    // pagina en zonder vertaalsleutel, en dan klapt de render.
+    const collection = COLLECTIONS.has(clean(p.collection)) ? clean(p.collection) : collectionFor(clean(p.name));
+    const brand = clean(p.brand) ? clean(p.brand).toLowerCase() : (MERK_PER_COLLECTIE[collection] ?? null);
+
     return {
       id,
       name: clean(p.name),
@@ -172,14 +189,13 @@ const outProducts = products
         const stripped = sd.replace(/mm|cm/gi, "").replace(/\s+/g, " ").trim();
         return /^[\d\s*x×.,()·/-]+$/.test(stripped) ? clean(sd) : null;
       })(),
-      materials: p.brand ? [] : matSlugs, // merkproducten: geen materiaallabel ("solid surface") uit oude koppelingen
+      // Catalogusmerken: geen materiaallabel ("solid surface") uit oude koppelingen.
+      // Onze eigen producten houden hun materialen — daar filtert de bezoeker op.
+      materials: CATALOGUSMERKEN.has(brand) ? [] : matSlugs,
       spaces: spaceSlugs,
       categories: catSlugs,
-      // Een expliciet meegegeven collectie wint van de naam-regex. De
-      // whitelist is niet optioneel: een typefout zou een collectie opleveren
-      // zonder pagina en zonder vertaalsleutel, en dan klapt de render.
-      collection: COLLECTIONS.has(clean(p.collection)) ? clean(p.collection) : collectionFor(clean(p.name)),
-      brand: clean(p.brand) ? clean(p.brand).toLowerCase() : null,
+      collection,
+      brand,
       availability: p.availability === "stock" ? "stock" : null,
       series: clean(p.series) || null,
       // Het producttype zoals de leverancier het noemt (wastafelkranen,
@@ -283,6 +299,9 @@ function buildFamily(fam) {
     spaces: uniq(members.flatMap((x) => x.p.spaces)),
     categories: uniq(members.flatMap((x) => x.p.categories)),
     collection: first.collection,
+    // Een samengevoegde familie houdt het merk van haar leden — anders raakt
+    // juist de kaart met meerdere uitvoeringen haar merknaam kwijt.
+    brand: first.brand ?? null,
     variants: members.map(({ p: sp, piece, colour }) => ({
       id: sp.id * 10 + 1,
       name: [piece, colour].filter(Boolean).join(" \u2013 ") || null,

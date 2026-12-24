@@ -169,7 +169,8 @@
     "ctaTitle": "See, Feel & Experience.",
     "ctaText": "Bezoek ons experience center in Jávea/Xàbia en ervaar de materialen in het echt. Doe inspiratie op en bespreek je project met ons team.",
     "ctaButton": "Start je project",
-    "ctaSecondary": "Bezoek de showroom"
+    "ctaSecondary": "Bezoek de showroom",
+    "brandsEyebrow": "Onze merken"
   },
   "materials": {
     "eyebrow": "De materiaalbibliotheek",
@@ -202,7 +203,7 @@
     "count": "{count} producten",
     "filterAll": "Alle",
     "collectionBathroom": "Badkamer",
-    "collectionWallPanels": "Flexible Stone",
+    "collectionWallPanels": "Flex-Surfaces",
     "leadCollectionEyebrow": "Onze signatuur",
     "leadCollectionLead": "Flexible Stone is de kern van onze collectie — flexibele natuursteen-panelen voor wanden, plafonds, meubels en gevels. Andere collecties (badkamer, deuren, accessoires) leveren we ter aanvulling.",
     "viewMagicCollection": "Bekijk alle Flexible Stone-producten",

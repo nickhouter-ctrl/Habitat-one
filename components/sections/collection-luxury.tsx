@@ -32,15 +32,16 @@ const collectionKey: Record<string, string> = {
   "spc-vloeren": "collectionSPCFloors",
 };
 
+/** Het regeltje rechtsboven in de hero: het merk waar de collectie onder valt. */
 const identifierPrefix: Record<string, string> = {
-  "wall-panels": "Flexible Stone · Collections",
+  "wall-panels": "Flex-Surfaces · Flexible Stone",
   "backer-boards": "XPS · Backer Boards",
   bathroom: "Brauer · Bathroom",
-  doors: "Flexible Stone · Doors",
+  doors: "Doors",
   accessories: "Brauer · Accessories",
   "door-accessories": "Door details",
   bloempotten: "Garden · Planters",
-  verlichting: "Lighting",
+  verlichting: "Veoluno · Lighting",
   schakelmateriaal: "Switches",
   acrylpanelen: "Solid Surface · Acrylic Panels",
   sfeerhaarden: "Ambience · Water Vapour",
