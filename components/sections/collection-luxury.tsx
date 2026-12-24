@@ -42,7 +42,7 @@ const identifierPrefix: Record<string, string> = {
   "door-accessories": "Door details",
   bloempotten: "Garden · Planters",
   verlichting: "Veoluno · Lighting",
-  schakelmateriaal: "Switches",
+  schakelmateriaal: "Veoluno · Switches",
   acrylpanelen: "Solid Surface · Acrylic Panels",
   sfeerhaarden: "Ambience · Water Vapour",
   "spc-vloeren": "Flooring · SPC",

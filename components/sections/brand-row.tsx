@@ -17,9 +17,9 @@ import { BRANDS } from "@/lib/data/brands";
 const MERKEN: { slug: string; href: string; className: string }[] = [
   // Optisch even zwaar: het Brauer-logo is fijn getekend, het Flex-Surfaces-
   // woordmerk zit in een dik blok, en Veoluno is (nog) gezette tekst.
-  { slug: "brauer", href: "/brands/brauer", className: "h-6 max-w-[11rem]" },
-  { slug: "flex-surfaces", href: "/products/flexible-stone", className: "h-[1.15rem] max-w-[11rem]" },
-  { slug: "veoluno", href: "/products/all?collection=verlichting", className: "text-[0.95rem] tracking-[0.3em] text-ink" },
+  { slug: "brauer", href: "/brands/brauer", className: "h-8 max-w-[15rem] md:h-10" },
+  { slug: "flex-surfaces", href: "/products/flexible-stone", className: "h-6 max-w-[15rem] md:h-7" },
+  { slug: "veoluno", href: "/products/all?collection=verlichting", className: "text-xl tracking-[0.3em] text-ink md:text-2xl" },
 ];
 
 export async function BrandRow() {
@@ -31,7 +31,7 @@ export async function BrandRow() {
           <p className="text-[0.66rem] font-medium uppercase tracking-[0.32em] text-ink-soft/70">
             {t("brandsEyebrow")}
           </p>
-          <div className="mt-8 flex flex-wrap items-center gap-x-14 gap-y-8 border-t border-ink/10 pt-10">
+          <div className="mt-8 flex flex-wrap items-center gap-x-16 gap-y-10 border-t border-ink/10 pt-12 md:gap-x-24">
             {MERKEN.map(({ slug, href, className }) => {
               const merk = BRANDS[slug];
               if (!merk) return null;

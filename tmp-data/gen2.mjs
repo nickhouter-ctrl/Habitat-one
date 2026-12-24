@@ -85,7 +85,7 @@ const isKkrBadkamer = (p) =>
  * puur het etiket op de kaart — het CRM blijft de baas: staat daar een merk
  * bij het product, dan wint dat.
  */
-const MERK_PER_COLLECTIE = { verlichting: "veoluno", "wall-panels": "flex-surfaces" };
+const MERK_PER_COLLECTIE = { verlichting: "veoluno", schakelmateriaal: "veoluno", "wall-panels": "flex-surfaces" };
 
 /** Merken met een eigen catalogus (packshots, catalogusnamen, eigen materiaallabels). */
 const CATALOGUSMERKEN = new Set(["brauer"]);
