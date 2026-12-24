@@ -41,6 +41,11 @@ export const BRANDS: Record<string, Brand> = {
   veoluno: {
     slug: "veoluno",
     name: "VEOLUNO",
+    // Het woordmerk van veoluno.com (zonder de tagline), vrijstaand.
+    logo: "/brands/veoluno.png",
+    logoWidth: 1998,
+    logoHeight: 390,
+    url: "https://veoluno.com",
   },
   "flex-surfaces": {
     slug: "flex-surfaces",

@@ -19,7 +19,7 @@ const MERKEN: { slug: string; href: string; className: string }[] = [
   // woordmerk zit in een dik blok, en Veoluno is (nog) gezette tekst.
   { slug: "brauer", href: "/brands/brauer", className: "h-8 max-w-[15rem] md:h-10" },
   { slug: "flex-surfaces", href: "/products/flexible-stone", className: "h-6 max-w-[15rem] md:h-7" },
-  { slug: "veoluno", href: "/products/all?collection=verlichting", className: "text-xl tracking-[0.3em] text-ink md:text-2xl" },
+  { slug: "veoluno", href: "/products/all?collection=verlichting", className: "h-7 max-w-[15rem] md:h-9" },
 ];
 
 export async function BrandRow() {
